@@ -1,11 +1,20 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-20T22:20:26Z",
+  "attemptedAt": "2026-12-21T01:33:26Z",
   "sectors": {
     "tech": {
-      "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "lastSuccessAt": "2026-12-21T01:33:26Z",
+      "status": "degraded",
       "articles": [
+        {
+          "id": "1502e7ab6d6947452fcf",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-21T01:00:00Z",
+          "image": null,
+          "sector": "tech"
+        },
         {
           "id": "3c8ab643b440952f2cf5",
           "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -25,29 +34,11 @@
           "sector": "tech"
         },
         {
-          "id": "3459a634eab25226dcf6",
-          "title": "Semiconductor and AI Revolution",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5",
-          "publisher": "Press Information Bureau",
-          "publishedAt": "2026-12-20T19:23:57Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
           "id": "5be485cc004f1dd5ce01",
           "title": "The underrated pleasures of an internet radio",
           "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
           "publisher": "TechCrunch",
           "publishedAt": "2026-12-20T18:34:00Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "37e1e7a5e6c1edc75806",
-          "title": "The Banker of 2030: Why Every Finance Professional Must Understand Technology and AI",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGJ3SFJlekhGZTJaTVFpbWhZM3lHcXBDaUQ5V0E0TE8xWkh2Ti1mLUhiblVIVTNHX2F6cmhFNGhidkhSMXVKMy04azBNbUVEQkN3c2Z1anhFMDNkRTFoV2FSd0Q2Q2tvY2E4M3RSVUMwMzVDcmI3b25CcEVIT1RKOW51RjlrdUhYd3pMMWlDLXBaVDFYd2JZRURLWDJUUkV4Slp2VW9QbEtXZVQyejlaRXQ3TGdNV0JlOVNvYnJTeU1GWi1fZ0hIZ0NDTXZMRHVuQkVpV0ExMNIB3AFBVV95cUxQRG9idldwNGxKTFdJN0tyUnZDUXhOemNKdFY4LVFSM1I1UEt4NUN1VVI2T20wNjdvZ1VhRFMzN1hYMnctZjlndnRLWWFyVF9CMUxTb2ZUSHY3YW9UYjBXd3FJWFI2LUI2RGRXRDg3a1JfdnB5a09MZGIza3pkSnNfRUNzZ0lOM29IaUFmZ0Nwa1NPNUJ3Zld6cUR2WV9RQ2dGSEVoOG1MZGVrQ1dyOTA1YU0tYmVaaHVEZVpVWXRpM1ZYRVhNejRpd3kxYkxIRThkbEIzWDFFREtSLXg1?oc=5",
-          "publisher": "bfsi.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-20T18:00:00Z",
           "image": null,
           "sector": "tech"
         },
@@ -75,15 +66,6 @@
           "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
           "publisher": "TechCrunch",
           "publishedAt": "2026-12-20T17:05:00Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "fda508d956ed387d4f8f",
-          "title": "Curricula must keep pace with technology, says former Governor",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzJJNkhqeHVoQVJWOTVRQTZFNk5UQUNuQnh2d2ZvMmVPOTBIUnkxSkM5aVZVd3lWYlhiOWxPREFadVRxZ0VRLVlaVXh1R0d6RzZhZ0diNkhONHRXNjBRMGEwRHlsS0ZpUnlGRGdGVTVWSjlRUE5wb0cyaDE2V01IZmxTU28xOUJYWTRaUFFPZFdfb2VETl91NlJUZUNONjJpMk5ERF8wa1FqN3Q3a002SUJ6allYeGlBdW9qb253c0h5eWVNZ2VhNVpJZnFQMFhk0gHXAUFVX3lxTE5oRGxqVXVGU0M3c001a2J6YVhSM0JHSmpSejBOWnZGTVpZYlU5NmVVa3BJNC10dUR4YlNzYlhaOGFfeHNvMFFLZ0dJcHhTS0lXMDBZajRZQzJyUks2TG1nZ3d4NDMyZnBvZzRBRVJ0Y3dxM0xkSmx2cDVUSk1ZbWU5NDctRHJsU3l1d0EtZDhNbmtJNk9wak5Za0FTaWNXajVObGdZaUc0bkd1Mlc0bk1QTVRrQXFLLWs4VldYZkhEOGk5aVVYbE9KSG1NSlFiMHpBQnFHckZN?oc=5",
-          "publisher": "The Hindu",
-          "publishedAt": "2026-12-20T16:52:26Z",
           "image": null,
           "sector": "tech"
         },
@@ -129,60 +111,6 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
           "publisher": "The Verge",
           "publishedAt": "2026-12-20T11:59:15Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "53ceab06b0213c2db150",
-          "title": "Need scientific breakthroughs, not borrowed technology: Principal Scientific Adviser",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbmxmWW5LT1pQeXh1alJBSDFCdXJGTjJUN0c1c0RmZWZyUThGdm9wcDNYdFU2Rm9tNUVLMlg1by1YZ280TGRKYjVlOGo3TlpEbHNmbTUtSG9Gb2VIa3dJNzdXU2FRWHFhbXBpRHcySEd2RnJweENJdnJYUkdUcTV1WWFYZ2RCUmo3cUZ6czl0Y1hhcHJZUy1BODRucjZvUFR5amJTMnBQVHB6VWRPYjI3Zm5NNkh0ZlFiaHhVdjA5VzJtLXFmYVBIZXYzYzdMaUpwNW9seWFKc05sZ9IB3wFBVV95cUxNSzlCMWpYLU1YOE9uRmtvVmg4d0xDTzFDYXdleXBZWnA2aEI3WHFsbEhQU2JENG5KenRiX2l1ZzdWTjAzNUFVcy1SUnNuTS1uU3JqLVdCYmN4ZTVsV0FLM1NFWU1jelFsNXpyUGk5XzNUSVpLUlBDS1JSVFdlVmhZWXhYeE50OXVRam1jdy0taTNlVjB3YWdPb2hCYU9Lb0JLcGsxQ2NQeUVuR09PdGhxWFZQaUNTRWhzVGlmSDMyVXpWcmV6TUotZmpTNmR6WHZGT0J3eEJMRFIyenJvX3FB?oc=5",
-          "publisher": "The Statesman",
-          "publishedAt": "2026-12-20T11:16:00Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "f15e488096674ef4e845",
-          "title": "Technology Governance Doesn't End With Board Approval",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWklSSmFrTnlzazhhZWV1dTNFZDJBUzBqWkI3eFJ4N3JEWUZBWndYbllGT3M4bUxXeVBlNHdhZlhKV05HLUZVRlhRVlRvMkVvaUY1QTRlR3VManZOWmpiTDZzVWdXSVFUTUVqQUxzNXlwUERqZndwNF9rZWYwWkQwSQ?oc=5",
-          "publisher": "HackerNoon",
-          "publishedAt": "2026-12-20T09:45:52Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "aaa6a6715d34b49c7d95",
-          "title": "After agreements with US, Europre, ECS proposes ‘Global Technology Export Opportunity Map’",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOEE4NUZnblN4ODExbmFNRHNFZlFNVF9OVFJBaHhuTkRVQnFwYU9WYnh5Y05nV21jS0R6Z3NDbHdoaVpWY1JVdWQyQ0V4SWozVTVjZGZyYkdsTFJDU1dGMnZIQ3ZQVXNOYmlTcDdLSXprVlVhZjFGNmtscmcwbjkyY1VNaFhMLTZNWFlsRFYwUlZrZFRhcTNIdHVHTW5VaHdXRnJBLVZ4d203R1k4TjFIV21TUjd1djNDMzVJRVFCZG5SUUxfVXIwYzRnS1l2ZjBEd3M1Nnp1dUh3THJhbkNHLWhB0gHoAUFVX3lxTFB2bkhhRHBaUVFCRThvSkEwZk5TNkVwdmZYVmEzVkZ1bnRpUTJLREV0WHo3Tmk3X0F5NTBBd3NzUGZLcUhIMEUxTHdVNnAtVjdRTVRsYWh0MWY3OWh5NVhzbm9hci1PUVRsalAwRDR4NHV5cWJ4UHhFcTluS2V3VkcwdXpSU2puWlBRX2NkUzA5SW1CZnZGdDNiNFN4QmlVMjhkS2N5NHVhY2lybGpWb3RwaXJrZDc0THVLQmVkNUxCMmZhbnp2cTd3TEtHRzViYzlCQVVlNzR0d25PLUllWGhjbVgxR3hIbzg?oc=5",
-          "publisher": "BusinessLine",
-          "publishedAt": "2026-12-20T09:01:09Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "b6884a091ff8c6adeb28",
-          "title": "Telangama NRI makes mark in next gen battery technology",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUQ4cVdLQUtpVjdHSnRtZnM0NU9IcUdnUlN4V1l6TUJTUzZYMWU4OVh5TVNRZVBmbmFDNDVLSnhQVUczQ3JKQWV5LVN3dWNteC1kYXFSQmVNdUtkWnFDRkowZ0UzR2p5MmpiVEtlRnZrUkNEWVQ2aGlhdVduM01ULUszN3RxejRTZkE?oc=5",
-          "publisher": "Telangana Today",
-          "publishedAt": "2026-12-20T06:06:03Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "e0502ae4f863f313dfb0",
-          "title": "From crop planning to market access: How technology is reshaping Indian agriculture",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ3BJSF9SQ3dFbWxXaUdOd3IwTkJTc2MxYlQ1eDlESmFNUnFZLTY1a2dKeUQzakFkTmpQeGR2VVd1VnNqRGVFajgyWlBjUlN2dHVReFhCUzY5QlZBaE95SHZhbzVYWjBPNkJ1TElOVmpmVktpMTVFcktTanZ4Wjh6T1JTZkwzMWFnUlZJLVNGaFp0MzFmcFktaVZha0NaUVp2MlEtUGZsWUpiV0ZVWnoxM29LazN4bTFHZTdNN0c1aGVheVZtQ1dXOW1GUDltak81WGd3S290cWx5ODdjSWFlVEthbEpIV21QbnZlM0p3alBQUWPSAfoBQVVfeXFMTS11WU5OaGhaTlB1ZmhDeVVtTUJWWW9aM2o0SHBhYlJJRkstMnRBaGhkZVRFeFo2amdpRkktRVJqTVd1blNCR01kNjJJU1RscjI4dVhUeW8ycllTMFAxRUw0dWVHSUNuZDctYjgxNGpncGZqTVlDMWJXYzZWRjhBRUhRaVdCTkxzWGpmQkcwdHRud2NqMmFRWXgxYjN4Z05nOVFzRVBRRDJKQmc1Z3JPdUZteEwtWnpIV0FWSHZBZE0xVWRuanZoZjE5VlpXT3plZy1TWDN2elRvalNHRHdrN1EzOTNEemUtN3JEQlBURFlMbXdJTDBOWkp6Zw?oc=5",
-          "publisher": "BusinessLine",
-          "publishedAt": "2026-12-20T04:30:00Z",
-          "image": null,
-          "sector": "tech"
-        },
-        {
-          "id": "017bdfa7512988d7156b",
-          "title": "From burning to bioenergy: How technology can transform crop residue into a revenue stream for farmers",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOYXVkMnMxc1ZENHItR25CYjNhM09qTkh3UzNjMU9ETmxFQWt2ODhiLTczeE9LSFJwcTgzczJ6UncweDF2RklGRVQ5T3o5SmlzdEpDclNIM3Bocmc4THNwNVF6ZFBHRHhQSG5Qek9NWjV4MFh0ZFBOU3RVdU9QSGNjb25uN2VGS2dPSTZoLWlNZ3hyMFJHV0c4d2pIU3pvR3R2QWE1bDlBbDlvYUpUeDZaMkZ0MHF1bG1yME4xUzZaZ0c1S2ZOWWZONm45d1FfUDNUQWEwMjNRT0U5MXBkcTl0bERhMlJKbDEySlgxZExrZkhnMm5SMWJCcHBUOV9IOGgxNDV0R2xVcGtTSV9q0gGTAkFVX3lxTE1TeFVhQlczY3NZbFFVSEoxOTljRTZpTEw1US1FSER5eTlpNTF6QUVkcnhUUm1wT2R6R2dUT213QkdqcThrdmhfejljeHJGUGt3MmpCMVRrYU1uNmliMzdFd2Q0N05kdTRuZU1wRDliUUtsUXZhMlNOUjZ2OVRTWWVyMHVsU2FBWlJWTUxibW1qaWNZRlhSVDNGaU1fTldHV0M0eVVWS2RUWkFudzBYSmJTVlYwQnZuNlp6U19KOXkyLWgydDlnc0FiWVJ6UkRVemFlMThzNzF4YUctUTBNVG1mVDlLd19rTG94MzMzbV84UDRhUDl4ZTNuRGhTRGk4S3VPSVl3aGVRT0hDNEdySGFQSEV3?oc=5",
-          "publisher": "BusinessLine",
-          "publishedAt": "2026-12-20T03:30:00Z",
           "image": null,
           "sector": "tech"
         },
@@ -268,28 +196,267 @@
           "sector": "tech"
         },
         {
-          "id": "674fc6a60cde307129aa",
-          "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdVlmSEJGeWhpNXVvRE9YNEhUbVkyejV6THZ2enprRnRSSnJSYWdJdy03emstUmVBWGZFOTkyV0ZXWjFEODB3Tjk0ay1iN0pib3VWSnJGUFFaS3J3QVU4d19lcmd5VEE4SldSY3cwX2phRVZBWTRFaUtSb0NhRmpaU3YxZC1odXlhNTFLTUNCbFllQTIxV1ZiVENwUG1pNEwwN3JrTGM4ZU5uRkJVdUs0OThmNGo5SWhLTm14dEplWlJ2SFRGOVJWRTR0TGk5UDZtb0F6VGNR?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "publishedAt": "2026-12-19T16:44:53Z",
+          "id": "6646cf908f01007540e2",
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-19T15:00:00Z",
           "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "a077186f78fc98deaefc",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-19T15:00:00Z",
+          "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "b17f2fbfd07a386d2c3c",
+          "title": "Of course AI can’t make GTA VI",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-19T14:00:00Z",
+          "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "d33c5a1448ac877035e5",
+          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-19T14:00:00Z",
+          "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "b90502634573b200514b",
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "publisher": "The Verge",
+          "publishedAt": "2026-12-19T13:00:00Z",
+          "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "24956d640872dca656ca",
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "publisher": "Ars Technica",
+          "publishedAt": "2026-12-19T12:15:32Z",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+          "sector": "tech"
+        },
+        {
+          "id": "25becf849cd36dac2557",
+          "title": "Cybersecurity leaders are not alright",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-19T02:45:00Z",
+          "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "3dc5165d151c1d7d15c8",
+          "title": "What Colossal didn’t say about its dire wolves",
+          "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-19T01:10:18Z",
+          "image": null,
+          "sector": "tech"
+        },
+        {
+          "id": "bae3f6c690142d015c36",
+          "title": "Tech Now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-19T01:00:00Z",
+          "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
           "sector": "tech"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "finance": {
-      "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "lastSuccessAt": "2026-12-21T01:33:26Z",
+      "status": "degraded",
       "articles": [
         {
-          "id": "c3506aaab74861dabd91",
-          "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
-          "publisher": "FXEmpire",
-          "publishedAt": "2026-12-20T22:16:21Z",
+          "id": "4a5553fe8741d114c1f3",
+          "title": "Soybeans rise for 4th session on Brazilian weather, demand",
+          "url": "https://www.livemint.com/market/soybeans-rise-for-4th-session-on-brazilian-weather-demand-11797816445941.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T01:27:25Z",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "9c7ffa6750c7336cc4d7",
+          "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+          "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-21-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797813901060.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T01:26:24Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/prediction_everyday_1797816306181_QGfA_1797816306286_w3FN_db0e39b9-12c1-4812-819d-90d34aa2f8c4_OYIH.png",
+          "sector": "finance"
+        },
+        {
+          "id": "d68aba570d602153838d",
+          "title": "Sensex today | Stock Market Live: Stock to buy today: GAIL (India) - BUY",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-21T01:24:00Z",
           "image": null,
+          "sector": "finance"
+        },
+        {
+          "id": "6de0c171daa2b77f59f7",
+          "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
+          "publisher": "Markets-Economic Times",
+          "publishedAt": "2026-12-21T01:05:27Z",
+          "image": "https://img.etimg.com/photo/msid-136907714,imgsize-26306.cms",
+          "sector": "finance"
+        },
+        {
+          "id": "b515b6646b00583e8738",
+          "title": "Gold rush has cooled, and lenders have a growth problem coming up",
+          "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T01:00:56Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/INDIA-GOLD--1_1731223780826_1797759604577_YvhA_91d72d3c-bf98-4744-8a7f-619ed4df1f90_Q7Xq.JPG",
+          "sector": "finance"
+        },
+        {
+          "id": "f46c7f84662138b52aa5",
+          "title": "Tata Motors bets on Avinya, new models to capture 20% PV market by FY31",
+          "url": "https://www.thehindubusinessline.com/companies/tata-motors-bets-on-avinya-new-models-to-capture-20-pv-market-by-fy31/article71838158.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-21T01:00:02Z",
+          "image": "https://bl-i.thgim.com/public/incoming/o12ld3/article71838472.ece/alternates/LANDSCAPE_1200/Tata-Motors-to-GI1FBHH38.3.jpg.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "350d13e201b68f45f576",
+          "title": "Tata Motors PV open to more Stellantis-like alliances: Shailesh Chandra",
+          "url": "https://www.thehindubusinessline.com/companies/tata-motors-pv-open-to-more-stellantis-like-alliances-shailesh-chandra/article71838736.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-21T00:58:54Z",
+          "image": "https://bl-i.thgim.com/public/news/u8ga1o/article71838787.ece/alternates/LANDSCAPE_1200/Shailesh%20Chandra.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "76cdab96522747eb273b",
+          "title": "AMNS India targets up to 30% share of automotive steel market by 2030",
+          "url": "https://www.thehindubusinessline.com/companies/amns-india-targets-up-to-30-share-of-automotive-steel-market-by-2030/article71839933.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-21T00:57:00Z",
+          "image": "https://bl-i.thgim.com/public/incoming/ehq5gw/article71839939.ece/alternates/LANDSCAPE_1200/galvanised%20steel%20-%20AMNS.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "970bd62e9e1759df8a61",
+          "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
+          "publisher": "Markets-Economic Times",
+          "publishedAt": "2026-12-21T00:49:54Z",
+          "image": "https://img.etimg.com/photo/msid-136907602,imgsize-242746.cms",
+          "sector": "finance"
+        },
+        {
+          "id": "3e7aacbe63ef8041b0e0",
+          "title": "Pernod Ricard India confidentially files draft papers for proposed IPO",
+          "url": "https://www.thehindubusinessline.com/markets/pernod-ricard-india-confidentially-files-draft-papers-for-proposed-ipo/article71839936.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-21T00:46:59Z",
+          "image": "https://bl-i.thgim.com/public/incoming/t4us2d/article71823823.ece/alternates/LANDSCAPE_1200/SEBI-extends-IPG94GLJTK2.4.jpg.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "0ac022dfc539d6d50291",
+          "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
+          "url": "https://www.livemint.com/market/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-11797814018744.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:46:58Z",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
+          "sector": "finance"
+        },
+        {
+          "id": "7d6530c55e7c2792b55c",
+          "title": "Banks and tech lift Australian shares; NZ hits record high",
+          "url": "https://www.livemint.com/market/banks-and-tech-lift-australian-shares-nz-hits-record-high-11797813774035.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:42:53Z",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "3e77008f0f02c2ae3441",
+          "title": "BSE flexes its pricing power. Is there more steam left?",
+          "url": "https://www.livemint.com/market/bse-flexes-its-pricing-power-is-there-more-steam-left-11797743083205.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:30:56Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/2-0-444417506-BSE-4C--0_1680887093824_1797759758141_Ekxw_458c44c5-1077-42fc-b681-55de55fd6266_dTL2.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "765df9f46f0920b06f85",
+          "title": "Stock recommendations for 21 December from MarketSmith India",
+          "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-21-december-from-marketsmith-india-11797673265212.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:30:52Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/MS_1755693310577_1755693317448_1797673425956_J4h0_5e8a12b5-6179-4cc2-85e5-9445a2a1b7d8_l5mg.png",
+          "sector": "finance"
+        },
+        {
+          "id": "7becae52bfb7622d3caf",
+          "title": "Sebi probes Stockal’s role in alleged US stock account breach",
+          "url": "https://www.livemint.com/market/stock-market-news/sebi-probes-stockal-s-role-in-alleged-us-stock-account-breach-11797757722579.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:30:38Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/INDIA-SEBI-0_1764336404903_1764336415199_1797784393305_6rtW_60d5e59d-45b7-4bad-aafb-db73b0b61ad4_nQJ4.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "53c0ab9b7333b2d8393c",
+          "title": "Investors are cautious, and not discounting risks inadequately, says UBS Securities' Diviya Nagarajan",
+          "url": "https://www.livemint.com/market/stock-market-news/investors-are-cautious-and-not-discounting-risks-inadequately-says-ubs-securities-diviya-nagarajan-11797744055090.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:30:33Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/nddd_1797781659317_U1OF_1797781674477_5Tw7_3ca33851-542c-4f8d-bfb7-3d5d0a3a4de5_Q5bK.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "acc106aa2f5655295487",
+          "title": "Raja Venkatraman recommends three stocks for 21 December",
+          "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-21-december-11797672482579.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:30:30Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/RAJA_IMG1_1733139557630_1773677587730_177845889149_1797672540974_9XnT_1797672541175_U60i_70ff8b40-f26d-47cc-8b6d-a53407fd18b8_Prh2.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "5ff293e34d967e22f70c",
+          "title": "Markets with Bertie | What the temperature ‘feels like’",
+          "url": "https://www.livemint.com/market/what-the-temperature-feels-like-11797764992416.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:30:10Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/Bertie_in_NYC_1797783337505_PwyZ_1797783350751_NQ2c_8fda1f5c-875d-481f-bd45-6dc99d2cf81e_bXak.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "d5bb498e8188df11af50",
+          "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+          "url": "https://www.livemint.com/market/slump-in-china-tech-triggers-record-options-trading-in-hong-kong-11797812760919.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-21T00:26:00Z",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
           "sector": "finance"
         },
         {
@@ -299,15 +466,6 @@
           "publisher": "mint - markets",
           "publishedAt": "2026-12-20T21:16:11Z",
           "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "75a882fe0f64c5a4782d",
-          "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
-          "publisher": "Investor's Business Daily",
-          "publishedAt": "2026-12-20T18:33:00Z",
-          "image": null,
           "sector": "finance"
         },
         {
@@ -365,307 +523,78 @@
           "sector": "finance"
         },
         {
-          "id": "a73aef48765489a8fc6c",
-          "title": "BJP casts itself as a party that takes allies along, calls Congress ‘anarchic’",
-          "url": "https://www.thehindubusinessline.com/news/bjp-casts-itself-as-a-party-that-takes-allies-along-calls-congress-anarchic/article71838906.ece",
+          "id": "0074f234d59aec2c26bf",
+          "title": "Thinking global from day one",
+          "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/thinking-global-from-day-one/article71839101.ece",
           "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T16:39:45Z",
-          "image": "https://bl-i.thgim.com/public/incoming/t33a9v/article71838916.ece/alternates/LANDSCAPE_1200/20261220506L.jpg",
+          "publishedAt": "2026-12-20T17:37:26Z",
+          "image": "https://bl-i.thgim.com/public/incoming/as6us7/article71839103.ece/alternates/LANDSCAPE_1200/BL2112_Spark_QA.jpg",
           "sector": "finance"
         },
         {
-          "id": "08b53674476158d30097",
-          "title": "MCA notifies new accounting standard to overhaul corporate financial reporting from FY28",
-          "url": "https://www.thehindubusinessline.com/news/mca-notifies-new-accounting-standard-to-overhaul-corporate-financial-reporting-from-fy28/article71838416.ece",
+          "id": "77a03bd1a361b48bb569",
+          "title": "Startups training AI to judge clinically",
+          "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/startups-training-ai-to-judge-clinically/article71839097.ece",
           "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T16:12:13Z",
-          "image": "https://bl-i.thgim.com/public/incoming/edesw4/article71838724.ece/alternates/LANDSCAPE_1200/PO02_Accounting.jpg",
+          "publishedAt": "2026-12-20T17:31:49Z",
+          "image": "https://bl-i.thgim.com/public/incoming/4r86r5/article71839098.ece/alternates/LANDSCAPE_1200/BL2112_Spark_Lead_4basecare%20Lab.jpg",
           "sector": "finance"
         },
         {
-          "id": "c0048f7c8bf391593f6a",
-          "title": "ADA moves metformin to third-line therapy in new diabetes guidelines",
-          "url": "https://www.thehindubusinessline.com/news/science/ada-moves-metformin-to-third-line-therapy-in-new-diabetes-guidelines/article71838350.ece",
+          "id": "46645776ab7a4c90ce40",
+          "title": "Unending wait for the promised long-term profitability",
+          "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/unending-wait-for-the-promised-long-term-profitability/article71839086.ece",
           "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T16:05:45Z",
-          "image": "https://bl-i.thgim.com/public/incoming/kiqclb/article71838922.ece/alternates/LANDSCAPE_1200/Keralam-unveilsGMFGT39HT.3.jpg.jpg",
+          "publishedAt": "2026-12-20T17:27:25Z",
+          "image": "https://bl-i.thgim.com/public/incoming/679z1u/article71839091.ece/alternates/LANDSCAPE_1200/BL2112_Spark_Vaithee_Column.jpg",
           "sector": "finance"
         },
         {
-          "id": "40c5b36fdd739ec01a42",
-          "title": "FMCG’s multi-speed consumption year",
-          "url": "https://www.thehindubusinessline.com/specials/corporate-file/fmcgs-multi-speed-consumption-year/article71837809.ece",
+          "id": "ef2c0a6c51c61da6c844",
+          "title": "Delivering propellant in outer space",
+          "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/delivering-propellant-in-outer-space/article71839075.ece",
           "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T16:03:18Z",
-          "image": "https://bl-i.thgim.com/public/incoming/x63yde/article71837810.ece/alternates/LANDSCAPE_1200/BL2112_Corp_Lead1.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "6034f3e2c5df50caba80",
-          "title": "Letters to the Editor dated December 20, 2026",
-          "url": "https://www.thehindubusinessline.com/opinion/letters/letters-to-the-editor-dated-december-18-2026/article71838635.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:52:34Z",
-          "image": null,
-          "sector": "finance"
-        },
-        {
-          "id": "54b070adb26af1b37c2b",
-          "title": "India-EU FTA safeguards apple growers, opens European market for Indian farm products",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-eu-fta-safeguards-apple-growers-opens-european-market-for-indian-farm-products/article71837903.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:46:33Z",
-          "image": "https://bl-i.thgim.com/public/incoming/mdpkst/article71674900.ece/alternates/LANDSCAPE_1200/20261005315L.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "8612d241fb5a236e9853",
-          "title": "BJP resolution targets Leader of the Opposition, links ‘dynastic rule’ to ‘anarchy’",
-          "url": "https://www.thehindubusinessline.com/news/bjp-resolution-targets-leader-of-the-opposition-links-dynastic-rule-to-anarchy/article71838832.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:43:54Z",
-          "image": "https://bl-i.thgim.com/public/incoming/azd4mk/article71838868.ece/alternates/LANDSCAPE_1200/20261220447L.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "a83cc910dfbc4c31da2e",
-          "title": "India to host global FIU meet in Feb 2027",
-          "url": "https://www.thehindubusinessline.com/news/national/india-to-host-global-fiu-meet-in-feb-2027/article71837819.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:37:41Z",
-          "image": "https://bl-i.thgim.com/public/incoming/ds3uhk/article71837834.ece/alternates/LANDSCAPE_1200/PTI09_17_2023_000214A.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "7e69d46a76caaf443605",
-          "title": "Understanding India through battlefields",
-          "url": "https://www.thehindubusinessline.com/books/understanding-india-through-battlefields/article71644541.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:36:30Z",
-          "image": "https://bl-i.thgim.com/public/opinion/cartoons/4486bd/article71644540.ece/alternates/LANDSCAPE_1200/Book%20cover%20main.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "1f3c739f2cc43f9860e5",
-          "title": "Bank of Maharashtra cyber fraud exposes gaps in OTP, transaction approval systems",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtra-cyber-fraud-exposes-gaps-in-otp-transaction-approval-systems/article71837799.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:34:35Z",
-          "image": "https://bl-i.thgim.com/public/incoming/y7tg7u/article71837818.ece/alternates/LANDSCAPE_1200/BL03_Think_malware_phishing.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "0a8e21ce386af037e8e4",
-          "title": "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
-          "url": "https://www.thehindubusinessline.com/companies/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india/article71837763.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:32:42Z",
-          "image": "https://bl-i.thgim.com/public/incoming/lmlj8l/article71837779.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000309B.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "350d13e201b68f45f576",
-          "title": "Tata Motors PV open to more Stellantis-like alliances: Shailesh Chandra",
-          "url": "https://www.thehindubusinessline.com/companies/tata-motors-pv-open-to-more-stellantis-like-alliances-shailesh-chandra/article71838736.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:24:13Z",
-          "image": "https://bl-i.thgim.com/public/news/b0kna2/article71838787.ece/alternates/LANDSCAPE_1200/Shailesh%20Chandra.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "1fc6b64d8d38ce66a3e6",
-          "title": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
-          "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:20:57Z",
-          "image": "https://bl-i.thgim.com/public/incoming/902kh4/article71838778.ece/alternates/LANDSCAPE_1200/Bengaluru-NorthG6EGSM9B5.3.jpg.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "6d210df47159daaef65b",
-          "title": "IndiGo’s board clears deal for 1,000 engines",
-          "url": "https://www.thehindubusinessline.com/economy/logistics/indigos-board-clears-deal-for-1000-engines/article71838124.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:17:46Z",
-          "image": "https://bl-i.thgim.com/public/incoming/ip42c8/article71838167.ece/alternates/LANDSCAPE_1200/2026-12-18T064015Z_1273778598_RC2H99ARKW3P_RTRMADP_3_INDIGO-STOCKS.JPG",
-          "sector": "finance"
-        },
-        {
-          "id": "6310f6824b6faf574774",
-          "title": "IAF to induct indigenous basic trainer aircraft HTT-40 on December 22",
-          "url": "https://www.thehindubusinessline.com/economy/logistics/iaf-to-induct-indigenous-basic-trainer-aircraft-htt-40-on-december-22/article71838707.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:17:06Z",
-          "image": "https://bl-i.thgim.com/public/incoming/embomk/article71838737.ece/alternates/LANDSCAPE_1200/DSC_4061.JPG",
-          "sector": "finance"
-        },
-        {
-          "id": "f52b5219dc71e89c6000",
-          "title": "Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?",
-          "url": "https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html",
-          "publisher": "mint - markets",
-          "publishedAt": "2026-12-20T15:09:21Z",
-          "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/agsh_1797779307923_L5Jr_1797779318324_o8A9_78235357-7579-4423-ad93-73eba15880b9_8cvz.png",
-          "sector": "finance"
-        },
-        {
-          "id": "bb24bacb01744f21e23c",
-          "title": "Lockheed Martin banks on 15-year ties with IAF, Tatas to pitch advanced C-130J-30 for ₹1 lakh crore MTA deal",
-          "url": "https://www.thehindubusinessline.com/companies/lockheed-martin-banks-on-15-year-ties-with-iaf-tatas-to-pitch-advanced-c-130j-30-for-1-lakh-crore-mta-deal/article71838609.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:09:18Z",
-          "image": "https://bl-i.thgim.com/public/data-stories/data-focus/x883up/article71838661.ece/alternates/LANDSCAPE_1200/M26%E2%80%9119164_IndiaMediaVisit_20261214_TDN5371.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "132656946e91c47ec6b8",
-          "title": "SBI Chief Setty tells public to be vigilant on increasing cyber fraud",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/sbi-chief-setty-tells-public-to-be-vigilant-on-increasing-cyber-fraud/article71838029.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:03:04Z",
-          "image": "https://bl-i.thgim.com/public/todays-paper/tp-news/fj5195/article71797226.ece/alternates/LANDSCAPE_1200/SBI-to-set-up-IG48GTL35B.4.jpg.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "87c40309bf4989d6dd6f",
-          "title": "Editorial. Micro management",
-          "url": "https://www.thehindubusinessline.com/opinion/editorial/micro-management/article71837764.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T15:01:10Z",
-          "image": "https://bl-i.thgim.com/public/incoming/hikxk6/article71838420.ece/alternates/LANDSCAPE_1200/bl09-Think1-MidGEPGC4BS4.5.jpg.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "1570aed2829be2e90de7",
-          "title": "Convergence of AI and Math opens up wider opportunities, says DST Secretary",
-          "url": "https://www.thehindubusinessline.com/info-tech/convergence-of-ai-and-math-opens-up-wider-opportunities-says-dst-secretary/article71838059.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T14:33:26Z",
-          "image": "https://bl-i.thgim.com/public/news/tde5h2/article71838062.ece/alternates/LANDSCAPE_1200/3.jpeg",
-          "sector": "finance"
-        },
-        {
-          "id": "7e5532c529fc6a04401f",
-          "title": "High-frequency traders drive trading surge in new 10-year benchmark bond",
-          "url": "https://www.thehindubusinessline.com/markets/high-frequency-traders-drive-trading-surge-in-new-10-year-benchmark-bond/article71830334.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-20T14:30:15Z",
-          "image": "https://bl-i.thgim.com/public/incoming/yfk6dq/article71838572.ece/alternates/LANDSCAPE_1200/IMG_BL02_Government_bond_2_1_Q98EFHHC.jpg",
+          "publishedAt": "2026-12-20T17:19:24Z",
+          "image": "https://bl-i.thgim.com/public/incoming/qrnoho/article71839074.ece/alternates/LANDSCAPE_1200/BL2112_Spark_Anchor_Sakthikumar%20Ramachandran.jpg",
           "sector": "finance"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "health": {
-      "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "lastSuccessAt": "2026-12-21T01:33:26Z",
+      "status": "degraded",
       "articles": [
+        {
+          "id": "bf87dd3a2ff206226b48",
+          "title": "Cocaine addiction recovery like 'wakening from the dead'",
+          "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-21T00:00:06Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg",
+          "sector": "health"
+        },
         {
           "id": "977f2dc219d8185348cd",
           "title": "Slow Horses actor calls for better dementia support",
           "url": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
-          "publishedAt": "2026-12-20T22:09:17Z",
+          "publishedAt": "2026-12-20T22:37:03Z",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
           "sector": "health"
         },
         {
           "id": "062cac4cb7e1f7570f8a",
-          "title": "Slow Horses actor says dementia diagnosis needs more than a leaflet",
+          "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
           "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-20T22:03:12Z",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
-          "sector": "health"
-        },
-        {
-          "id": "e7a0ab3ffb84e8fc1580",
-          "title": "Big-ticket hospital deals returned, healthcare tech funding took a hit",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMnE0X2NxQlhmUE9PMmhFVXEzak5kZVk5S2FLZVZOUnk5N3JQVnhSVEVhUGhDVGxia2FCVHdrdk1TZDF4VWRlTHMzd2NIamNFbUl2TDkxU0VONWt2MERYZHZZY21qb2Mta2NaTmd0YnBIOWFaMnlyMElSWkhDdlhKeVViMTFqQmZ3US1ObmI3LWZrU1FWNFJUdUZOTjZhSnB5UXIyRDltS2ZBQnFNdjh6YnNjc21qYzg5RjJKZ1gycXlxdS1TUktGcnBvSlJXbWxHMlHSAdcBQVVfeXFMT3ZXVnBsSTVCTFc1YzNCd0t2UHRVb2doU2ZtOGFwVFV4QWREczBLX1ZhVnZuSnNJVkN3QV9PVEhpYXhDVEx4WUtYS0licWlQUmJpUE1taFJ2NlJKOVZFbXZOUDlwcVhoNVVuNThYXzBOV1dVQzN4a191Z3oxZWtDOTdUa2I2TzlGY2M1NkQwZ0w5djFTNk16TTFJaXpQTmY4Vi13S0VBM0l0MXFHWjVITUowT1VUUmJxbkZKUHJmRHJwUnFHN1JqeERQQjF6V2tqMW9YN0oycUE?oc=5",
-          "publisher": "Business Standard",
-          "publishedAt": "2026-12-20T17:13:31Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "2b82203f82f1af546f19",
-          "title": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
-          "publisher": "Business Standard",
-          "publishedAt": "2026-12-20T16:24:39Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "51685c9066feade68a6c",
-          "title": "SKK seeks sweeping reforms in schools, healthcare and community governance across Sümi areas",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdnBUTHRvVkRvM3pQTU1xYmIxd1QybFkxa0dtMWVheXhtaDkzMWVXRnQ2dk1SZHFLSzdIRmFQWWtYbzg5X2p3Y25vNEJPR0dPZnpTd0lMS2NyZUhGSHJwRjh1NGF5c1plTjl4NU8xcUpHcHUwUHhLSXZpTWlFSW1PRUFiN1djbUNOREoxNV9oa0Fad0hXbUpaajctQVdGQjFRT3hjRVREdnhGSVJfTjhoaC1lZEpQNGZrdGx3?oc=5",
-          "publisher": "Nagaland Tribune",
-          "publishedAt": "2026-12-20T16:07:37Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "efb29697f6ef406dd019",
-          "title": "Hridayaragam to take preventive healthcare to people’s doorsteps",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNalc3S21PSFRGRENOdExkYzhfX3ZjbE9Rc3Bndnk4dVNDUXNtYzJHVFp6RXpJSGtEUGxlLWY0UnFLZmFUMDItdXBQeHlGVTNxcVFkdER2Vmw4TEgzZTBvenduQl9oMHIzamR6Uk9Da3FOeVQwTUlfWm1jOUpvWG1jcHVRNGdzVFlwVlV3UUtFRVJicl9xOXlwVzZMUk9XMHh2TUZoOG1lSjl4UjI3ZVpKRGpjTHZtZlhicEJQTVpHcWlvSTB1d0VHZ9IBzwFBVV95cUxQWk1xOHY2dHlKWldaZjJ5Y3g4bldPSjBpdmxFWFMwcjE2MGdtNGdpQ1Z6RmRUaFhzX2xQR1oyYWFSaXduT3FHZU5GMmZua2ctNEUyN3gya0txeU9ldUM1VW1peHpvcHJkWmUzRmxWaUlfZEJtYVZDR1JfSTNoTVFfQkJ1aWRGQm9qLUM0TzhOZVFvVG8yb0dlMTNYNWd5cklZZVNWdXA4YmhzZWtsZFJsRzlQaG13MndQRjdRalBEdzdLelRseU8tMUlUVmd5WTg?oc=5",
-          "publisher": "The Hindu",
-          "publishedAt": "2026-12-20T14:05:13Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "d8cec5e84478cc89210d",
-          "title": "MLA inaugurates healthcare centres in four Vizianagaram villages",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDJ0ZE9ZVFpXVnRRVTlwT2diZmQzUUFWNjFROTh5NkR3amhrZmhzdUZHNzhDUTVVaGlQdnFvVERCdFoyRG02d2NHV2o2X2p5dEtMRVVyMkpTMlVUOGlnVGt3VWlJTWhRTGFGNnRrNlpvWWpOMFBOVXBRZDdpX3I1MmZDUi1MdWVKX2lMZEpNY9IBlgFBVV95cUxPNlFOQmxRUjkzemZ3NE5xZHJHVmRNOElxSXNsTTFUNk9UUDRMRTFrRVFQQTlCMk02Q0pxcjRuYk9KTHF4akxHREJHVU1nOFRwVnVHdUJNdktZNUhwZGNEUVNwWExfOEpiQWNRWXZrcGlKLVR2MmRnNkxFVXJqaDk5TE9WbXdlSnZhWWxzQm84am02dFhDVWc?oc=5",
-          "publisher": "The Hindu",
-          "publishedAt": "2026-12-20T13:28:32Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "07082cc17d413df2cdcd",
-          "title": "India Moving Beyond Being ‘Pharmacy Of World’ Towards Global Pharma Powerhouse: Dr Jitendra",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd1VWYm5JYlYtZmx1OXZBRGh4NXNobkd2d3paYmtDNnU5ZnJCVHE3a0NWcTdOMkJFSlNlOHV6MmFqSDlkUkJ2VlB6X3g3T1BZMmVlaW03MXFPandKS2FWczhHN1B0YWREMlFzTk1hcF9nT1gxYUhUcVcxUGZfUDlleVpLM1FJbElpbDUtdDlsSDZMZHJ3eEtqU19sT0tlRWxPUEw1ZWNtSVZ6NmRuQmwwUk1JRThYcmJaT0FjLdIBwAFBVV95cUxNX0h0Mndpam5JeWdydVZraUExc2ozVFRCdTc4U3ZtR1N2cWwzS3F1SjdNazl1VXp3RmNVLTdSQlZlUlAyRS04QW5JQ0NHb1AtR1FpY3d0RHFkblFPODhIWW1NekdkSmpta0Eybk82YWozSEdUc1JBRnc2RTlGanlzZC05LTRkMVlIODJOdUFQT0ZLU3REN0UyRVQ0N1NwSUVaMFdfZWQtdnlRRnNkUG93Q1RzZm9GTFAweEFGTXVpTUk?oc=5",
-          "publisher": "Daily Excelsior",
-          "publishedAt": "2026-12-20T11:30:28Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "21fa7febd4387aa92886",
-          "title": "Ujin Pharma IPO Allotment Status: Check Online on KFIN Technologies, NSE & BSE for Live Updates",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk5DZkd3Q25IQVdCV3JBZ2tDeEZIbTZYRG9pMVY3NWpBczRSMkVkLTlOSl90aHV4a3VIbjlmQ2sydW9VY0tTdXR0c0V4OGRrdS1mZHJzM211bjVjZkktS1ZtOVpIbl9wR3BpWjdCWUlnNUZWZHJPODh6clIyWnRkb3RCR1p2d3Js?oc=5",
-          "publisher": "Kotak Neo",
-          "publishedAt": "2026-12-20T11:30:11Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "0d12e05fcdca06bbd082",
-          "title": "India moving from ‘Pharmacy of the World’ to ‘Global Pharma Powerhouse’: Jitendra Singh",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmJDc1h6UGdGVFVaWlRraUNjaVA3YW1Cc0NJaUo0VXNGeG01NUxreGVTTzNlWllyd3dmRWh4MTVxRDZxRnlUU291Qlo3ejhmblE0TzJUdVd3dDZPOGdzOVQ4SWd1OFFhOG40VmZZc2t5bjE5QXAwSlhQUFRvWlRlR1lUZnhkVEtOSE02UjRzLTRzRXBQem96XzZsOFVjREtEWVk5NnhCdENmb191T3N3cHZUUQ?oc=5",
-          "publisher": "DD India",
-          "publishedAt": "2026-12-20T10:54:37Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "955b6cf127cc894ef8b5",
-          "title": "India Moving from ‘Pharmacy of World’ to ‘Global Pharma Powerhouse’ ; Pharmaceutical Industry Must Partner in Next-Generation Healthcare Innovations: Dr. Jitendra Singh",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYcnRSVmN6MlFMcURuOEhVYjl5YkxpVFpwRzB1SktReWdBT3hKakRtdklJcWJGWk5HQWVsbHlxSk92ZjZNWHFnazBfNXFseUJrcFBxM1JPTklXMm5PeDQ0Ul83OUtPUmlnX2hBVlRzVXFFVjBZcE1IbDV1Yw?oc=5",
-          "publisher": "Press Information Bureau",
-          "publishedAt": "2026-12-20T10:07:00Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "75bc72efb27cd2beb842",
-          "title": "Alembic Pharma Secures USFDA Final Approval for Generic Adempas (Riociguat) Tablets",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdWlQalR6Yl9fQlZ3aWx0VTNjV2h0aW1SQllNY0lPWGxoTGtxNU9iMjBnajd3VnVkejNnMlZKNnVkMGRCWnRnOGJyLW5PdzlfQ29Ea09DaXRkR3czd1dUSFdIRlNOdExUdGR6VVh2Qy1XdHJ4VDhNc2VnLTJ4TDdCWm5KaTNsb2lUSlI0RXJySHk5MUIwdFVscGVaam16OTV5ejNPeXNsRXJ3YkF4WVctYmNPQnhRUW1GeUZueUdicmVUcWhMZllhLUFNY3AxV1owSjF30gHYAUFVX3lxTE83SDY5Z2Mta2hLLTdjZlJtT2lGdXZtZnUyZzR4a2ZYR04yV1hLYll5T2tBUFB4emxSUThlX0EtcHYyNlNMczNsWFp4MnpHSi11S1I3V1MyNlVnbS15Wm5EZGVUOEJfbERNa0ViYnBsczc1S1doRWJLUy1QVE1SXzV2ZXJEVllFSExQVGtSQzU4cnFtWllEaVV4bDE4QU5IcGEybzhIY0hDQnZfWVBtOUFtNUJYSTVzQjNRd1h5NGJQbW91cjN4d0wxVzFsWVV6TGwxNE9RNmJWbw?oc=5",
-          "publisher": "Medical Dialogues",
-          "publishedAt": "2026-12-20T08:30:28Z",
-          "image": null,
           "sector": "health"
         },
         {
@@ -678,102 +607,12 @@
           "sector": "health"
         },
         {
-          "id": "1c5880c7b264f001b7bc",
-          "title": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn | Financial Express Mumbai - newspaper",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjJCcW93RTlDRGNTSEE4c3E1Q2cyUkVGeUpId1ZsRkMwMll1X3FiNF9SeHNiQW9BNjZ3Z1VzNXprUDIzZWRwcEk5NS1aUFl6ZzA4cmNhUzlEVEJUc01hWlRHZHlUczlscWVxcXhfNkJsMlRUTzVTOU5iaGI2QVRQSVplSWhvNGprMHlIY3JnOWdHdVVtQVYtVUZYbVVDcUhjVlpUbVZ0M0tPUDg1S1hLM0JWSTR6ZGRSamxfcw?oc=5",
-          "publisher": "Magzter",
-          "publishedAt": "2026-12-20T05:14:02Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "e454bd19bfed0791e451",
-          "title": "Ernakulam Public Health Lab gets prestigious NQAS accreditation, boosting affordable healthcare for all",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZW5jZlZNMlFISi11eXY5TEZ2Wk1vU3lCWWVael9qekR0YWdidFpJb2ZZQU40OTBVZkt4WHJ4cU55MC1SNzdFcE1qUjM1N0VyRmtXRU9hbUFrVDhHQzRicmtxQTBZTF8wWHhRU2g3WDhLR0pLMWh0R1hBT3lqaUNydjVGck5uZF9GMXMteVplbjNJUjh5el9aejUxSmg3aWd2V1A2V0pDQnM1elkzaTI4cmNfcC1udHQ4UHV4OTg4N08zdHpacVFtdUtvUTAwNFhXQjJJTWgxay1lZktLNlVseHdhZV9CQTJ2OTNNX21NTDN2QdIB_wFBVV95cUxPX0Q5WWE1QzBBY3FoMDZpYWhKTUNPcWFTd2VBZDNHS2RvTG1MUGtDMXdQT2FMTzc1TWVCbkFiQTQ4OVUtbTFLdXpJSG1LMTFTaDZfV29RU0pEbV9xNDJsWEZ5SEZxLVdhcnY0am1ZUXVWLVdoQW5Kb2lONjBIemhDRWJyLWZGZ3hlZ3lZM0hYZmxFNWR3eWhwQUlaRzRRSVhqT3dhajdHOWJBQUhiTjNuOE4xOXZnUFdmM3h3a0xiMVFHNU02cTlJcGJfdkJYWl8wdXU0Wm9mVWdOWjFqTXZHQjczd1hiczB3V2Q4ZVV2bGw5ZkhvLUNRU1V0bTVvM2c?oc=5",
-          "publisher": "The New Indian Express",
-          "publishedAt": "2026-12-20T02:07:35Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
           "id": "6d7bf4e1e85e9b0cea2f",
           "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
           "url": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-19T18:59:36Z",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82fa/live/cb63fb80-fae8-11f1-a992-c729a2a68608.jpg",
-          "sector": "health"
-        },
-        {
-          "id": "908313f58aea0c551d8f",
-          "title": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1F6ZWx6MDFRWUJGdEw0aFgyZTNGRHRGckZDT2JjS1hNY0wzbEgtWGlRcnhHTUVrNWRsdEpTZFZZMFhQMnZIRHZZejVVOXZoVXBOanlpSVdhYTVkaHhGTG96YW1fZkp1Y2VfUVY1Vkp2elB5ck9MYXlKdUpZaE9Pa3pIVlQ3M0Q5d1hqTjRKUWN4c0MxOGNBTThnVWVsbDI3cC1BNldzLUFNbV9rbHhF0gG2AUFVX3lxTE92R0Y5NWxuTWo4TEk5RURDZzZURUlUSzFPaldXVl9EaUlkZ3FMa1dPZGMxMkdvZlpPLUdoTGUzcW12MGtHYlNSWHZXVjhUZFJwaTlUaEVnZ2JUOC11V2V5V1ZMQjg2RjlVMWFTQ0p4bkRoNEZpY3AydTAyLWdRVGhleC11dThxUkRUVHF2SkJCcjVIczItOHdMcEU3MFRLbU01VHRLUE52VFNMenRfaml1VV9Jdml3?oc=5",
-          "publisher": "The Financial Express",
-          "publishedAt": "2026-12-19T18:01:15Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "d1fd9632fff142e05839",
-          "title": "Aurobindo Pharma to Acquire 70% Stake in US Supplements Business for USD 115.5 Million",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEdHSVlLcFhQSkw4Z1RPOXgwbEw3MEdQWk1NLVNhbWJmZ2Z1UW5DWjdPNkllOWJDSTQzWmxvMjY3RXpGTDJJc0xvaVU1clpuaWVfdVZhakFQUWJCUG5qcXQ4RHl2OHJ6bjdhUWdmLW1TaXdkTDk5SlNkVUJxZ2lwRC1FT1B4NlNhel9OSXVOTnUzV0pOQkt6TkRfY3BWQm54TmFKWGZRcF9qeU8tbUpIZ3JMOWVoekh6M0NMSWxvMVdYNTNsd1JmZ1ltZ25ja2tNcDhrN3JqY9IB3AFBVV95cUxOY2lKdHd0bk5xczljczQ1VGVUTERHVWpUUjBFLXFydlpxVDRXTU9aRnV4c3NZN2hVOWVLMkQtdWJmaHVzSlh5WTI2TlBHTC1kMHVqMUU3QUxoYVRUYTYtbjNtanZvTDRvRWcwM0ZEMHE4NzJIWlFOMW45WHIzYVlKOGl6V1JEUjJJazVJTEdKS2JmR2VPUWFJRnU1R29nbUJWZVlwOGhVbWpMdkhDbWhRbHVQMDlOOEU2UFN6OWJLU0VJQ2xaNXNoRlIzQ010OHNrcXFlbVRERnVUdWg2?oc=5",
-          "publisher": "Medical Dialogues",
-          "publishedAt": "2026-12-19T17:13:20Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "cac455669a0069f470d3",
-          "title": "Ecosystem Synapse: India’s Next Healthcare Technology Opportunity",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlZmLUZPbG1vSTRxbnBOc3VVLWV6SGU4N1Q0Y1dpSUFBY1gxdzZGVDRNR3d0eUprYS1tLVpLdmNBVWM2Q2hHV0Yzc1dtZ2V5OFBEcXkybnlENEdFYy1NVkZuVDNfclo2TmJwbUZ3WDRJSmM5dHplbnZtRl9fZng4ODJpbmg3MDlzS3pTa3ZVRmVtLTBIWXQ5b0tubnBYZDI3b1lMZFZHenN4YkFEVlo1OXNfNGgxQlU?oc=5",
-          "publisher": "BioSpectrum India",
-          "publishedAt": "2026-12-19T16:43:34Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "b61ae91ba786663f6fbf",
-          "title": "Aurobindo Pharma’s US Deal Goes Beyond $115.5 Million: What Investors Should Know",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95TmM0NW5qSmIzaE9RT19jWlBWMnJoam9adFNacXo2cGxJTE5VUnlSV2VCR3lBMXZ5U1JGaE9JbTdMT2dDamlHWE1aeFJpWEhQMWROejJaWS1sd3VUSVlGZl9hZXRWR0I4Z0FqUTZhWFJpZ0F6OFhUeWt0aXI?oc=5",
-          "publisher": "NiftyTrader",
-          "publishedAt": "2026-12-19T15:14:11Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "0611149b763897a4d52a",
-          "title": "The HCPFive: Top News for Healthcare Providers from the Week of 12/13",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjVwUnJvaTdNbEFzcjliS1d4WUZUeXdSWldoR0tJcVdzSVl0S1h0VjdKY1JRMk1Pc0ZIWndoTkJLV2FIOG9Tbl83TS1teWJsU0w1OV80cWhMbXpWMzMtendoVnF4Rmtzd1liZC10X0VOMFEzN3JuckR2eDVmRkF2MWNqakhXRE11MlQxMk9B?oc=5",
-          "publisher": "HCPLive",
-          "publishedAt": "2026-12-19T15:03:52Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "cce99463e437a63d5f0b",
-          "title": "Healthcare Spending: A Fiscal Burden or a Driver of Economic Growth?",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGdZbVB4dGdPblc3Wl9zcmNYMEVyS2JFZXp3RkMwbnZva1JGNXdTcUUtY3IxRGxDcTF6VTU2a0gwelY0SFQ5QzU1eVhOeFFQb2VMMmN2bDh2QTB3cllqWDhLOENvTC15NTdwa3U5X3Fsc29MajllN1ZSWTNoXzFORTZBRXFJajBwNzQ0VHF3TlNESXdBYWNvRV9Db3RmYm50bm9oaU1n?oc=5",
-          "publisher": "ASHARQ AL-AWSAT English",
-          "publishedAt": "2026-12-19T14:07:29Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "5b72f8d0551ca6595b49",
-          "title": "India emerging as global destination for affordable healthcare, pharmaceutical innovation: Dr Jitendra Singh",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTZaM0hBSTBaRGROZzBCS2F3UXBRYk9EQk15Xy04RXFNNHpybUgwcHJjUWdEZXhVV0ZCdkhDbl9ibmlmLWZVaHVjclFzMHcybUE5QmV1OHB2d1BNc2MxdFpqUVNxcnBncW52QnVZQjliTDRxTUg5b1BldXk2UFpLanNtRzhaUjlvSWFPbXVhdS1rdUlXX3JWQnJVcmJEc05JYWlkdFcwb1dDaGtmWTZMZ1NYLWFSNk9LVGFoVUJlSVcwX0k0aVpwbXdDWWI?oc=5",
-          "publisher": "DD News",
-          "publishedAt": "2026-12-19T12:05:37Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "d282eb00d39b5c994363",
-          "title": "India’s Pharma Industry Projected to Reach $130 Billion by 2030: Jitendra Singh",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ1NXbnRSaENCazc2a3dLT21OVUxkZDNfMGlMdEVzdFMwdkVsLUkwSHl3WlA1dkVETHlnWXNDMlRWeVpSc1RxR29lNFBaaDJIT3pjVEgxMEFTbWtvSUFscGQyNnNwRUdOVEVfVjJqSkVOeFN5QV9TZjY1MDRtZ3IxY1VfLUp5NkppOERpSGJ2Wk1iSnl0dmVnZ285RXJnZ2RCQ1h0Uw?oc=5",
-          "publisher": "News On AIR",
-          "publishedAt": "2026-12-19T11:56:41Z",
-          "image": null,
           "sector": "health"
         },
         {
@@ -786,15 +625,6 @@
           "sector": "health"
         },
         {
-          "id": "36afe56099a505744af3",
-          "title": "Aurobindo Pharma Buys 70% of US Supplements Firm for $115.5M",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0t2cDRBSmtpT3NpemJhbFdyRkxNVjZJTGNWdkpKTGV2MF9QX2t2aFpwcDI3ck54UzJOLUh6SE1FbEVaRmZETjFLWG42MkZzRVhFdllEcDNsOHlWLUt3NkJyTWx2VHhYaFJUaWM1RTFHZmZhVlVTU1hiSjkxMXBfWE9BMk1pdHhiZmEzUg?oc=5",
-          "publisher": "eHealth Magazine",
-          "publishedAt": "2026-12-19T10:43:17Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
           "id": "c88a2281b686b0b4f514",
           "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
           "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
@@ -804,38 +634,133 @@
           "sector": "health"
         },
         {
-          "id": "d5b9b9f896820576940e",
-          "title": "Data Assessment at Sharp HealthCare Identifies Optimization Opportunities",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdVYxR2xfblRlUjdZdDFSOWVlbFpmUndoREdtOVowUlo0T25YR3UwTjFYZ3k3d19Hc0luV1IxMnI1QnZURTZlVE9XdjA2OC0tXzFlb244d1NaVnEzSGxYcXNQbkFCbnFqejVvaTk1Q29HWGZ2XzRPVnIxT3BjVjhwb0F0S043bkg2T0lKekhTMHhNb1g1a2MySktwSTUyaWNJQk5YRy1yMTVDdmFUQy1vWE5DcnJOb3kySzFQbnk4RXZ3RnljYTlJaXBoMzFwZHR1dUlnaThJRDRLNE1GZUJ6TWNrWF82S1duZHI3S1VuMDRfcVZHcHRPSVBiQQ?oc=5",
-          "publisher": "HCI Innovation Group",
-          "publishedAt": "2026-12-19T09:42:49Z",
-          "image": null,
+          "id": "e6ccdf5c397d5e666712",
+          "title": "'My vape is always in my hand'",
+          "url": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-19T06:26:25Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ac/live/90c59520-fa33-11f1-83aa-1be806eb3ef7.jpg",
           "sector": "health"
         },
         {
-          "id": "8b274141e9fac7d2d7b9",
-          "title": "Dr Habil F Khorakiwala receives OPPI Lifetime Achievement Award 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNF9EUnR1OTZmdjVSRTNoLW5zd3pWSDlrS3o0OVVmZEx4c0RqeWlaNHduVmYtZHg5eWVSSmpTZ2RlR0prMGFZWHNpT1Z5SUp2MFNaY3BtZ3RxV1ByMmpFYmFkbklHSUNMZWszYXVkRUJFNDZkM25TQ0tuQXdRQ056cm9qODFGaVZzbHdodmNSakU3R19VWDRMZTdzVUtFSVk?oc=5",
-          "publisher": "Express Pharma",
-          "publishedAt": "2026-12-19T09:41:23Z",
-          "image": null,
+          "id": "50b3a0211ab55a1d5753",
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-19T00:28:59Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bf1/live/2e6c55f0-fb85-11f1-b462-6bbda1ac84cb.png",
           "sector": "health"
         },
         {
-          "id": "90fbe4d174b346966307",
-          "title": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONG1iSlJJZjJpdE5lOUIxYXZ0VTJ5dXNXeDZodVdQSmpDRC1hT1lja1RQT1ZLdXFweHFNcXJTLXRPX05oeUxUODg1NG9rMXMwNUE3MV9yTU9mTUxwb2Nqay1WNTZVZzFNRVNJdUQzM3BZdTc0Y3A0WnZDdFhYYkJkd01GYmg4QmcxVldsTjNneWNmUDJLdzVId1VoSEkxSl9SZlY4RU10SElwbzdKYUpDbUYtX0Z4cUlUZnh5bGNJWEh1RXAxb0NjNEg4c2ViWHZfTHc3c2VQT09pY2RMeXfSAeQBQVVfeXFMTmZUYzVzeTN4SGROdno4MlpTejUwa2RvRHc1VzNORExfSnk4Y2hoQVhkdVROTzYycWg0T0lXV1U2VF9qdUdERVBMN05QSUdRNlZpX1hYWVFQUWc1LTFrbFhZZVFsNUJpR2FYV2w1enZmT200U1NKdk9CeEV0Z3dIUFFQdHNZVk9SZkVEWTN0WFpvZWZlYXBpLWFDVXAxYkNHdGVnZnhBdlBxLVF4bG9vaENSQjkyYV90dWo3amk5Z05HYTYyeWY4UVJ4RW44aUl6ZVM3UkhRTGxOUmRvOGEwUXJSaklH?oc=5",
-          "publisher": "The Hindu",
-          "publishedAt": "2026-12-19T09:38:30Z",
-          "image": null,
+          "id": "ac295c445e8ec7859d42",
+          "title": "Health strategy to ensure women 'are listened to'",
+          "url": "https://www.bbc.co.uk/news/articles/cmly77yjwxz2o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-18T16:49:22Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58e7/live/a4154600-fb02-11f1-a65e-c357c97eeb8b.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "49fcc4a5035665cbdf22",
+          "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-18T10:22:03Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "c917b8fe428c451bb798",
+          "title": "Should the police be responding to mental health calls?",
+          "url": "https://www.bbc.co.uk/news/videos/cmjeqqk02g4vo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-18T07:48:25Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/647d/live/2e7f00a0-fa32-11f1-83aa-1be806eb3ef7.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "95d775a3d7d3e2b96eb9",
+          "title": "Women urged not to stop contraception over brain tumour fears",
+          "url": "https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-18T06:00:49Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2fa/live/d61fb850-fa40-11f1-9bf3-3358e77b22d3.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "8b23b215b72999079d76",
+          "title": "Flu warning ahead of Christmas parties",
+          "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-17T13:38:04Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "ca4985435aca53cd3f08",
+          "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+          "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-17T03:09:13Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d82/live/2ac0ae00-fa0f-11f1-83aa-1be806eb3ef7.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "917daca1077f96f71c19",
+          "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-17T01:20:21Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "c6ee8c60089f2a7b9d68",
+          "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-16T06:14:06Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "ea34f06ca9be056fe52e",
+          "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-16T05:56:05Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "229a14aa8e92433a16f6",
+          "title": "Nurses and midwives warned against snooping on patient records",
+          "url": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-15T11:00:43Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2651/live/ef7a3390-f863-11f1-a177-cdd300155b36.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "3c48a50806e0d1bf6ab3",
+          "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-15T10:02:22Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
           "sector": "health"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "energy": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "7a430b5716e4fde12479",
@@ -1108,11 +1033,16 @@
           "sector": "energy"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "auto": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "6d08058944e1ed7d5522",
@@ -1385,11 +1315,16 @@
           "sector": "auto"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "realestate": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "dce647bfd8e87c968f35",
@@ -1662,11 +1597,16 @@
           "sector": "realestate"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "agri": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "ab08950b896b8d7a7760",
@@ -1939,11 +1879,16 @@
           "sector": "agri"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "defence": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "f77b27e53de9c8f2a554",
@@ -2216,11 +2161,16 @@
           "sector": "defence"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "retail": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "be6f119688ffcf98f897",
@@ -2493,11 +2443,16 @@
           "sector": "retail"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "telecom": {
       "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "status": "degraded",
       "articles": [
         {
           "id": "5c6ec11a0c0293940dae",
@@ -2770,12 +2725,35 @@
           "sector": "telecom"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "crypto": {
-      "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "lastSuccessAt": "2026-12-21T01:33:26Z",
+      "status": "degraded",
       "articles": [
+        {
+          "id": "301a342073658448c071",
+          "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+          "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-21T00:22:02Z",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/036b8abb4975a22a0780ee5233df4b298af7fa4e-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+          "sector": "crypto"
+        },
+        {
+          "id": "a1603e6fed6be8b39a6c",
+          "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+          "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-20T22:21:27Z",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+          "sector": "crypto"
+        },
         {
           "id": "008fdd6ca06e2fedd8e0",
           "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -2813,30 +2791,12 @@
           "sector": "crypto"
         },
         {
-          "id": "ee6423f60c8c83bb3973",
-          "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE1tNWFRZHJFelBCS3Mwb1hQNjNoZTJtejZHSG54SlFjSlJnZjVWekcxZXJpSmduNjl5QkFvSDBKcWpNMnNPOFczUEV1eGk5ZjJRdUNPZFhjelhEZXBQUHNoZEJqSG9uVGpXdUstUXNRZWg1OXh4TFZiR2hNcVFIdFc2WkljUGFLNlE?oc=5",
-          "publisher": "Nasdaq",
-          "publishedAt": "2026-12-20T10:20:00Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
           "id": "276b5cabdcd9a1cffd28",
           "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
           "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
           "publisher": "Cointelegraph.com News",
           "publishedAt": "2026-12-20T09:05:00Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg",
-          "sector": "crypto"
-        },
-        {
-          "id": "120bf0cebfcd9ad4c38c",
-          "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
-          "publisher": "Blockworks",
-          "publishedAt": "2026-12-20T08:00:12Z",
-          "image": null,
           "sector": "crypto"
         },
         {
@@ -2849,48 +2809,12 @@
           "sector": "crypto"
         },
         {
-          "id": "cdc34f77c606465c5ee5",
-          "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-19T17:08:11Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "7b86ed97724e6962f0ed",
-          "title": "Morgan Stanley Buys Bitcoin (BTC) Amid Crypto Market Downturn",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1ZieURhZGk3UXpwbk9UX0dhX3JJNjdXQnY3aktCWWtxZ0RxYWtpYmxPQkpwby1ab0p4UkF4VHZWV0syWlVTbzR3TjlrS3FybGhBYmhuaHBhM2p4YWl6NkdUN1p0bDJPU0FrVzNUZzc3SjhPZWliTi1Mdy14UzZNUUdPemRYNlJ1RDhWQkxlWGF6b2h5eHhQcjJGVk13R3lmSTVMM3dXMkFlY0kwVUJfUnF4VE1WLXNx?oc=5",
-          "publisher": "TradingView",
-          "publishedAt": "2026-12-19T15:30:06Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
           "id": "f15fb033cc19d72fe48a",
           "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
           "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
           "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
           "publishedAt": "2026-12-19T15:00:00Z",
           "image": "https://cdn.sanity.io/images/s3y3vcno/production/44dbd9510a85f86b1a9b5b4125fa629384ef4076-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-          "sector": "crypto"
-        },
-        {
-          "id": "c8eb993ab3774a12dd98",
-          "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE92WkduWTBQSDJJRHRYWGZXVHRVSlNENFp3UXhwT1IwUnRBelUxZUp3SzJxWV80eDZGeURqWkJyS3ByQlhza2JaWTYzZFFfcU92aUNXOWZRaHdqRzZfemQ4dWJ1bzRoR0s2VE1vUU9VTHRmQTJlVndjSC0yamlvaGxtRnVaRUxON3hHSHZ3eHRYX3R4aGtEMmtNMkVEM0RTblc0Z3lMaWhhZw?oc=5",
-          "publisher": "The Motley Fool",
-          "publishedAt": "2026-12-19T13:00:02Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "349ab1c3178cee262bca",
-          "title": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
-          "publisher": "CoinDesk",
-          "publishedAt": "2026-12-19T13:00:00Z",
-          "image": null,
           "sector": "crypto"
         },
         {
@@ -2912,66 +2836,12 @@
           "sector": "crypto"
         },
         {
-          "id": "8bcea909d8636e42a9c0",
-          "title": "Will Bitcoin Crash in 2027? What the Data Says.",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
-          "publisher": "Nasdaq",
-          "publishedAt": "2026-12-19T12:20:00Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "9b559c88ef338186ddd6",
-          "title": "Bitcoin paper losses top $400 billion after painful rout",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNGhreFhrQTBoOXBPcVpmajFlNkxVX1lfZ2ZqUkMwa3RCckdtbHAycTlRMnE0aXA2cWdhNDNIbzhralh1V2Z4NmhoanFianhVZHVyX1JSekNyTkVBM3dxd3J0aEE3M3VFVmdMZi1wSndFWHJJaVBScThtbUltc2FyZ2tkUUlIZGdTM0RXQkNIOHg3VXFrbnA0eG4zQ3R5ZU9INWVsamQyWllqc2ZqSE9HQW9Wb0lZa2w3am5RN2Fld1VUYTJHR1hYZDlldEpKLUR4OUljR1pn0gHcAUFVX3lxTE5ROWN4em5aSkdEOENLQzdMTGlmbU1fMnVDQzV1cWNRaXNFMFFtdGNySHkzeWRrTVNBVkZEQ1dndkxTNlhmY2RJZ0xOaEQ2M0RNeWljRG9IMEtpSFEzamlEVU9WdE14NUIxT1NuODAzdmpBUEF5bjlEY0JRVGJOUEFQQ3FaZWZOakpfMzdZdzdnWl9ydEhaSTltTU1WYTlHZFBwMFBVRHRDTUQ3N1ZNeHc4VmQ0THlpYkxhXzAyem5rb2F2QS1ZemNhTnJhTjl3R0hSZF9PcEVoTXFxSDM?oc=5",
-          "publisher": "BusinessLine",
-          "publishedAt": "2026-12-19T11:43:29Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "1d3c8312572a1c0a0805",
-          "title": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWxMRFFwV2swcThOWUR4TlgtNGgzZkJxVTEtYzhSVDk1ajIwNW9YQTI0akk2UlV0bncyaWhNZ3Q5V083azFPT0l5cHd6SWZMOEdyQTdGRnpNVG92M19ZbjNsaVp3Y0YtZkhkUGR6aV9qODJrUkJiOHdKYkZJM1M5c2w3R3pxVlAwNFZmVTFrM25SM0NRRHF5ZF9BWXJFYkU?oc=5",
-          "publisher": "Yahoo Finance",
-          "publishedAt": "2026-12-19T11:20:02Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "5bded3e86afa1b69f297",
-          "title": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDNqcEpyZXhPZ2NZYWRQWlJsczQzbjZyTVJtd0hUVVVEWHVhcWdDOUY5cjRHNkQ0Z1dPNVh3THVlNjVkc09GcU1hNXRIVHFyeUhPX3FtdEFYRk52eXNMUzFCMEtMaWFVNkxmemU3a0IzYUVBTXFzOTEwOG5NUEY2RHlCdEthZ1F4MlVjdVVfUnBhQQ?oc=5",
-          "publisher": "Nasdaq",
-          "publishedAt": "2026-12-19T10:20:00Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "ad58c41dd8cd76324be1",
-          "title": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ptUWEtQnZ5NDcyOGxidDY2VG1WWnpWUDZObXZBalc4SFRReVBrODRZUUxsVkhha1YwRkJ1c21iM0U4djhKMFF3MWIzTUlDQWd0S3BrcTZoc2JydnF4dm4wMkVUQmJZNHRkckwzZS1TbU0yRmNESnVMaHQyRnNWVTVmMFI4ZXd2cGpuWGxyR1k5N0w5NWFzWVRORTA2QQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "publishedAt": "2026-12-19T08:41:02Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
           "id": "77e013516f145c367913",
           "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
           "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
           "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
           "publishedAt": "2026-12-18T23:42:28Z",
           "image": "https://cdn.sanity.io/images/s3y3vcno/production/173d3be170a4187444518c3be4f0eb58a4e9fd08-6000x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-          "sector": "crypto"
-        },
-        {
-          "id": "89c2da0bc5b3ae23699a",
-          "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWExGYUNMVXItVVY2SXJLWDJrQ3cwMmVBZGJVSEh0RGVpbDdvR3JZdHJxR2Y5ME90THJNemRMODJVSzZyWnRrbnQ2d0k2S01iakYyUnRqUDJsR29HRUk0R05qYVR4X0ZMRmlxUmhhVG5RTkxUalF0aVZoU0N1YVNIcXlCS1NCLWVWR080YUFRNXVsMnFoams0RHFfdnB2cnJsaWVTanRxWkNheDFJSVZ4NUQ3TUtxdEROQUxialFtdDNOdEwyaFp4clo5a1ZHdnhYLURocWJRRVBuSnc5TlUzSmU3OHlWcHlVenB0QmZXWQ?oc=5",
-          "publisher": "The Motley Fool",
-          "publishedAt": "2026-12-18T22:45:01Z",
-          "image": null,
           "sector": "crypto"
         },
         {
@@ -2990,15 +2860,6 @@
           "publisher": "Cointelegraph.com News",
           "publishedAt": "2026-12-18T21:31:21Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
-          "sector": "crypto"
-        },
-        {
-          "id": "2feb6417b8932e5b330c",
-          "title": "Charts of the Week: The Great Bitcoin Migration Is Distorting Onchain Data",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmg1NmE4bko2d0JBSnZVcU1ZM2tET19iZjkyZUU5dExGQ0hZZ1JSbmpRZDRSWmlxTjR6TlpYSDk1dXVTQjZOa2d1RWQxSy14X2hkWFdOUUhrcElDOTRZOFA3cEFzYVdzUlVjWHFEbjNQU18yd3NMUjdDdlZFdzIxMFl0akJLWmhFbEJJ?oc=5",
-          "publisher": "Galaxy",
-          "publishedAt": "2026-12-18T21:26:53Z",
-          "image": null,
           "sector": "crypto"
         },
         {
@@ -3029,15 +2890,6 @@
           "sector": "crypto"
         },
         {
-          "id": "361e9e6ae0f676ef36cc",
-          "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
-          "publisher": "Reuters",
-          "publishedAt": "2026-12-18T20:26:13Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
           "id": "44e9bee62aa7a37acde7",
           "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
           "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
@@ -3045,275 +2897,127 @@
           "publishedAt": "2026-12-18T19:09:13Z",
           "image": "https://cdn.sanity.io/images/s3y3vcno/production/b34011cfaa53d38c5532f32d0f94249c60ffc8f3-5134x2888.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
           "sector": "crypto"
+        },
+        {
+          "id": "cf0a15c78b09cabf9f01",
+          "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+          "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-18T19:02:37Z",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/d217b8c096d3c2cd243d59b95ce26dacc621c398-3475x1956.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+          "sector": "crypto"
+        },
+        {
+          "id": "82dc7fbae5d810fc5cd5",
+          "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+          "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T17:40:44Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "6fa22da36251d92e279b",
+          "title": "Bitget secures Dubai license for spot and margin crypto trading",
+          "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T14:35:31Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "d1d9f549e18b0b2ebf8e",
+          "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+          "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T13:51:47Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "0506085e1297c3fd79d2",
+          "title": "Bitcoin’s year in summary: More pain, less gain",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-18T12:22:40Z",
+          "image": null,
+          "sector": "crypto"
+        },
+        {
+          "id": "540615a66c56b831f1dd",
+          "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+          "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T12:00:07Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "dffe31a95baa896641c6",
+          "title": "OKX credits regulated derivatives for its European volume surge",
+          "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T11:03:17Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "56bf09ce3191ae656169",
+          "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
+          "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-18T10:37:46Z",
+          "image": null,
+          "sector": "crypto"
+        },
+        {
+          "id": "7a4b8c1283996559ea1f",
+          "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+          "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T09:54:19Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "4c2206c8808a9e1f08aa",
+          "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+          "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-18T07:52:10Z",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/1d87eabe2ada7e5c5fb5014805876879c803feba-3388x2472.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+          "sector": "crypto"
+        },
+        {
+          "id": "2d25d90779824e73f464",
+          "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+          "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below",
+          "publisher": "Cointelegraph.com News",
+          "publishedAt": "2026-12-18T07:24:15Z",
+          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg",
+          "sector": "crypto"
+        },
+        {
+          "id": "fc80c4bc5f0b44cceece",
+          "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+          "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+          "publisher": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+          "publishedAt": "2026-12-18T05:30:56Z",
+          "image": "https://cdn.sanity.io/images/s3y3vcno/production/8527c90ca414af266c959c9ac4185d9a616d524a-1152x648.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+          "sector": "crypto"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     },
     "bollywood": {
-      "lastSuccessAt": "2026-12-20T22:20:26Z",
-      "status": "ok",
+      "lastSuccessAt": "2026-12-21T01:33:26Z",
+      "status": "degraded",
       "articles": [
-        {
-          "id": "952f0e796db4a018ea2f",
-          "title": "\"Isse zyada aur kya maang sakta hoon\": Abhay Verma overwhelmed after Dubai visit with SRK and 'KING' team",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWlhVdmM0SGpVTHFIREJDOVozTVdBRFpVZ2x4aEFrLWZaSGVIdEcyUzl3R0Z1SG9LbHdkNVhHdTNZUkRzRTQtRzZnV1VlZk1pdVJVWXF2ZlUyYmJ5dkFOSEZES3VaQ3VZZTkyRWxSVW85SzVRMG1iOS0za1RkRjNEa3diZ3VzeE9QRTdMdk9KTzgteDNzdWhqV3hGVU1QM1ZWYmtQeThFeUxvdnRwYTZLU2pwOWhpX19jSVJhRC1xaVdYV2VLQi0tQnEwVE5MNG5GZVJPNFN2cjMwTU96YmlGaGJ6elNhMHN5blJERldNTXM5X2VNN3NLOWRMLXFXRlk?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T17:30:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "a18c51097a5a8ea95895",
-          "title": "Is Salman Khan bidding goodbye to Bigg Boss? Actor leaves fans guessing at finale",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONEtZR0xDT3Z4Wk44U0EybkduVGJyUldOblllYmdsM3d0cHhsdkY5SEstNTh3MlEyNVlrT0hLdDU0NFVTVFBocmF0OHFuLVI3eHJPcDR3Q2hpNFpfaUNXNVk3U084MmxxbURuWEI2djhDbUt0YmUtQUhmQVZjT3ZvcVF4N3hPU0xha1luajBta0Z1NnljSDdYVE1ORWxlNktfZ0c5Nk91TTlRWTYzQS1Jd2FZeWpPNEVENGhpVFVwUVF6bUZJUl9majRkRnVyNGdIUi16SURlaURlT1dka2Vldw?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T16:45:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "37b03f370367dc26f880",
-          "title": "\"Proud parents to our 10-year-old boy\": Kareena shares adorable picture with Saif on Taimur's birthday",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWjhPTkd5NnV1N0p5SE9yUndWVkY3VE0yLVVFTVlnUUFZNzQxdVZOR0xfSzVnYkdlQ1JJMWZjY21QMVE3bzV0SFFIX1Y5S2tlbUR6WmJZanUybmRLYTVJN1ZEZjZXY2YyeDhna2FaRTIzVzdET0E1SEt2SFM4REphUGtET1VhWHZNUWdqUjVOMllFdW5UR1VaM0wxQjFvZVIwMjlkNXBNcV9tdlBrS25KSkc0ampIUW5RWnBPVWZYSWFzLTRMdkwxSkk4aHBNeVUxMXZZUUtRRENIcjdlVV9IbEV2blhXYzVJeUNUdU9fQkRFdTY0RjlqXw?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T15:36:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "18a747da9db6f6b5b6fa",
-          "title": "From ‘Dhurandhar 2’ to ‘Ramayana’: Bollywood films that made big box office waves in 2026",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1pKdTJHVHJJNDlFdlVZRmJLVUV4MXUxWDVyUDdqUy1FRUtPNkgwaEhmRTF1TFEyZS1xbzBKS2tDWWhNZkgwZXVVZWl0SHlDbUlfbjg4YURqNHZwWFdFbGRsWGdfTXJraWZzOXpKdS1sVkx1TjhjRzM5QmRkZEJpbXZIQmdjMkV1U3JSRmVlNHhJQVY1MFBhM2FiWlkyOTg4VTAxb3hPTHdiRmxXT3QwS3NMOGpTc2RpQ3Jna3kyMzNuVm8wVDYyOE53?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T15:23:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "571a74be327c9fd642e2",
-          "title": "\"Kabhi koi 20 wala 40 saal wale aadmi ko buddha na kahe\": Qazi's age-positive message during 'Bigg Boss 20' finale",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXRrMEtHWVJYR2k3VEFPeXQ1MUR3b3hiNld6RlFQdGM3em5DelNBY2FtTWtQaGljTWZRdmEydzBrQXpXU0lFSGZhLUxKMUgyYUNTMnNTOTc5c1lPU2xHSWJJU1N1VXlhX2dpYlhZclVJOVFPWDVPY3VCSGJDR2hKMGRhdlptbzh1RFpFZ0pXZFdTbWpDLVEwakJhS3o0aDJXbUl2N1pTVGxCYzlzY1RlaGR0SEJZb21uUTZRUk9QRkktTW5IalVKeC1ocVU0bG9pUnlpRjB1R3dlcS1kUU9GMDZ1cGZucWFzUlJfQmY0NmVETUwzNWNFVHZTOGRLX0wtNXN0MHRR?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T12:47:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "5bf380966812f894d6c8",
-          "title": "Ajith Kumar sports rugged, fearless look in 'Dare Devil' first-look poster",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWlpDcjFFWURlc2RVcVZHVVNyd3JFQkdBanM2VU9PS3RwaVRKWmlObEJoaHJ2YkxSNW5WeFNWR1dqMEoyY0hybEdQWmswZ19SODZfeHAzWDVZa0F1eUM1VXpwbFEtcjZlUEw1LUFweTd6a28tTHJReWhaNjBfRWlHZW1nUDFLa1hnVGZUYURTRjR2Qjdyd1hRQlVlODM5OXhGVE50MjQwcHN5M1d0dGlCWklXbjlzNXN0Zi1jWTZlR1NaWUZjMjdNR29MM3doME5HTUVfVg?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T12:36:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "6c0f1c6ee3f52c522f98",
-          "title": "From Ranveer Singh’s Don 3 fallout to Kareena Kapoor Khan’s Diwali pendant row: Bollywood’s 5 biggest controversies of 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNlRySm1xRms3V050aDhsSDVubkdMZFBMSmtPOXZldzV4NFZmWlJTc1hyTnBoN0tqZWpWOHZlQ2w5eXNXTmx0SWZ2WWtCbEszZ2FfNi1BeWloUDFYNVR6VE1aUzV5R0tsdjZmSjFkdnRqcmVQMXZoS21nZDQ3VnBwWkdtZGxiR2pVeDVoSmlqcXlraWVjOHlaSlRkeXprcjNabjJJOWJaeS12cjZSUnc3MlRlNHIyZjljakZKMnhYLU1yU0lHdlF4X2xUclBoT0ZheWNCc1FxWUZhVUx0akpoVFBuV2RBYjBzaWNQaXdSNFdVZzBreklFdWRFc2o5X0hjcWJQM1JpN3VQbTdtRnFz0gGcAkFVX3lxTFA5Y2t5NU5SYjhjWWllMlh4N3dfcWJOc0J2Yl90eVpzWks1UEJKRnRTNGtzRHVwSWFrV3U0NjZyRGtHQ1RPYVQxM2VQTUladXZISjRFM2RZQjJhYkFYV3VuV0RMN1ZZWFREb0VvWm5lNVZyckREX2N3X2lPZ3A2NkhUeHZNTmVzd2VLZ3BqTDQxYkd5cFFiRDF2ejRFZjJKVi1IakU4WTJSQ3JLMzh3anA5WW1zTkg0Yk5samk2ZWYtZE9PQXVVWjlXcWhPWWlMaUNSUEtCSng2eWFfSk9hYXlaWnoxSE5xaVIxYUI4UXFWdEQ0RmlLekVEbXFRd0FzamtBUHB5d1M0R3V2bnp1T0lVYW1ZZVVJMk5icHhG?oc=5",
-          "publisher": "Indulge Express",
-          "publishedAt": "2026-12-20T12:00:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "a612caab7cf77bea4f6e",
-          "title": "Bigg Boss 20 finale: Kanika Mann joins finalist Gullu for a special performance",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWQwT245QlBwVnBfOUdRRjBzSnU1SlJqSDM5VnZYdHZYUmhXd2dZSFdIODAzeU1adFlvWW1nQUowZDJDZmNqV0RiT05hb3hCSmxldW1FWlE5bmpNU0gtTEd5YklJcFNmVmt6blg0dmtwdDNYTGNndnlIOXZqbzlkbWtjYl91R2t0SzFyUURFVW9NT2JSb1dfZ05JZ3dmTUFTNlZuLWpsYjRDWkRCOUx0a0F3bXZHZlJQanV6Ylc4MVBvUFZkU2hRUzdweTBPY1VEUElYbkNZcElUam9UbmRWLWd3?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-20T11:50:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "22b208b36f5d3959f50b",
-          "title": "Madame Tussauds London unveils K3G experience featuring six Bollywood stars",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLW5vWl9Lbm1HVEh6OG5mY1kzdGZZVDJvYk9ZQWdFeFBrMWNNeXNyTHF6bmV5V01fUm16MDdDNHlXWkNYUzdDeTdRckd2ZHYyeFJZcllWWnhwMVU1bVVWUHZYemp2MEowNjJyZGFGRmFmZDkzRXlTTFluUC1yR2F1bk82bXA0MnFxcVd3dndrcVJiZ2VJeHRZT3ZRTjJGQ181SXdyYWtid0xmbEZKcGR0S25malg3bjI1NVVIM1l3UkNBc0NDVEJVYmVQeTF6R1JwTy14SVVvanRGY0NLNmI1TDNiVzVZSXNqaFRN0gHwAUFVX3lxTFBtLXlLYVFTeHpQdDJjRHQzell5Q3NVZGRMZ3B1SjFqWTBISkpRZWlOSENIWlJSSEpuUWlZM2JaLWcxN0ZMNUNLX2hpU0FhOWtaMEo1UXdOdGFrOG9VbzZQb2xqc3VYeXJra3NnNTctRU1oZzlrWHNwMlE3RW9IckNENEp0SnhGNlBZeFBqaEF6b1p2WTZhdFpQQS1sWEhzZV9ZNGo0S1dUVngzWFI4MHZacWRBNk5GVDI4Tkt6OG96UEtLRThpMzk3aWtSeEFqdTQ5XzdQRGw5TDBia2hyYTlZWmZFRTBjR01UMno3aFBGQw?oc=5",
-          "publisher": "ET TravelWorld",
-          "publishedAt": "2026-12-20T10:04:17Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "4622153ffdae80e5d1a4",
-          "title": "Award in hand, young OTT director Aryan Khan calls Bollywood an “incredible industry”",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGNPakduWng1M21peHNWd2NGOGx5dC1xWnJ6blFEOGx2OUdmZVQ5QW1kcUNwUDdPUDBNazdUSFFCajNNcGtISG53c1NKMjNzSk00Vnk5Tm9nWXlRRktmLVU0SVBDVUVmNWFBeUZTNDRPMlhlMjhLVmVCbkMySk5zck5aOVBuSTRORndEdy1rSV95djZJdnNMTDNVcmRvRTFPUV94dmY3SEFQRGQ1cnk5Y0V6bjFZVUE?oc=5",
-          "publisher": "Connected to India",
-          "publishedAt": "2026-12-20T08:13:53Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "ad344cf7a0e6d7f73d8c",
-          "title": "Bollywood controversies of 2026: From A R Rahman’s remarks to Guru Randhawa firing",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmwyN0pMeFpoUzVMTE5TMnp0UGZ2LVUtcVVWTW51MWc0dFJlVmVrUDZ6dVRFUW96RjY5M1hoMEw4WVVHLU5xWTdpWWJpSmR3WTRKVFItcjRkUHpVUTgwWG0xOXQxMVFMV3YwU0NmNFdOd243TWk0R040MWFXNmxSTGV1b1piVGxIaEdhZlJEVnlqaWgyR2VaQjNqelRJbi1UNngyQm16cWM3S240?oc=5",
-          "publisher": "Telangana Today",
-          "publishedAt": "2026-12-20T07:16:32Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "bbd6036d92261a5d5fb9",
-          "title": "Bollywood's Biggest Controversies Of 2026 That Kept Celebrities In The Headlines",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXEwOG12OTQxSnhxTnU2WGloN21OU2ZSMVBycG1pLW1zd0ZLTkJLQ3lZRE1FUVExVUNWVk04MkVkeGVjenQ5UHdwaHdiOE0wY2tSdjVWa1ZZWExpci11bHdscVliYmhWa1JJd3VuTS16dVlfSTRnSndkR1J6Mmp2ZWIzbHc4N0FKQ0NDU1JLUTgtMUxjeTNLWDc3LXZRRWU4aUx6UXdvd3FZbTJ3MHRlalVQakpKa3cwSy1NeDFjcVpVelpCZnZNVmdmcFJqWk51bWc3dDRHbFBHeWdjanppekRjMkFZR2vSAewBQVVfeXFMTlFEai1IX0xTNm5YelZhZGp2SnF2WElWY2Zud01VR3FncWl2UGx0LXZ0YnQ4clhCcWhDMWxabWpLQlZYOEpjWjZ1REx6bkhLc3daWnVoUFFOMkdwN1pFS0Q2M2pfT1I0NDh6ajBmVk0yR2tXUk80VVdJak80dHpkcHpZUDhseVBvX0RjakRZZzdhS3ZEQ2lfRUgtS1hzeWg2QzFBaTM2Sk5qaDVOQmlDMDA3UFV6ZG1GV3hJYU01ZW9TWW5NMF9ybVRWeXB0Nk5VVW1JSWFrb2xyNV9id3NvZzNuaDRTWnV3R243U0I?oc=5",
-          "publisher": "Mathrubhumi English",
-          "publishedAt": "2026-12-20T07:08:31Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "5f2d773f34f4f9dec4bb",
-          "title": "Isha Jain (@ishajain): \"What bollywood means to me.\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVd2RlS2FLY3RJYXZXZTF3bk9GbjdtQk9GeEpsaFpFZE90SUVFX0MxaE1NQk5JZmNkMlZlTVJ0ZGkzRXFubzZhYlYxbUlvUGhrNmphcU91N0NmM1U?oc=5",
-          "publisher": "Substack",
-          "publishedAt": "2026-12-20T06:25:58Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "fa3bf4384cb05985069b",
-          "title": "When Bollywood met Zubeen Da: Shreya Ghoshal turns Guwahati concert into an emotional musical night",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmJjck90SnlPMUYtV2paX3NRM1UxSzJfRzRkYVpHQ2p5eV9FVHV5eFh0NUhBdk5ETmw1T0dLbnZKd1dhN29fMWo1NTl4aHllVENMX2IyX3M5dlJiMU45a2x4bnp4MlBHMUF4R3V6NGpiX2k0bkZCdXk4TVpjd3dpQkx4azZlY01jRWRxZTEycFlianI5TUtNSHo5OXJJREZEdFZpbDB3a2EyUlBrUEdfeVNHaXVfcHE5a1lJcEtR?oc=5",
-          "publisher": "Hub News",
-          "publishedAt": "2026-12-20T06:03:31Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "f2e248ba81686d647556",
-          "title": "50 Best On-Screen Friendships of Bollywood",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sX3JTNkExbVR3ZUpraVh5QXBrd2w1NWo3RWU1SEJDY29PUjAtY0FYc3lWaGxsWVk3QVRyUG1adm9CazQtbDNBbWZaTW4tN1lIb1dRbXVfQ09iRDBYQlF1WmYzTTV6bnpacTkzVFFVYzYwcUc3?oc=5",
-          "publisher": "IMDb",
-          "publishedAt": "2026-12-20T05:54:51Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "6bf3196002c9e5ee6898",
-          "title": "Yearender 2026: Bollywood movies that ruled the box office, Ramayana, Dhurandhar 2, Hanuman Ansh and more",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaldXdUhMYXpRNEtZRUFsRS1qTHpfa3BiR2Jyd1NkN29ZM1dITU5uTWRWa01yWks4enVhUk5sV09zeVVwTVRmWXNyN2V2Um42aWhROEhZS0lydE5zZHZRakJyM0FCNVd4bDlHZDA2NFczY3d5dkF5bDdLbTJnSXBIVTVOQ2U0TUFYX01URzlRMmlKdjE0WlZRb0VfNFdDVWEwT216anhFLWFDSzBnSW1FVk44bEpLT3RTWlpBbGVyR2xEank3WnlQU2l6eDctckRna05ydkNnMXhBLUpWV0k0?oc=5",
-          "publisher": "WION",
-          "publishedAt": "2026-12-20T05:16:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "4f074b6a1892fd7812f2",
-          "title": "2 of 82",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMDRYVEtVRHF3UnZzZFZzcy0xX1JiRkQ1UFVSSXhOMG5aQkpiUE12Y3NHRGZfSFpuSVpPNy1KZ2hXY2ZYUDY1MEVwRktwUmZBYl9lMDN4LXJCem9GWFJvNDhWUnJfV2hUX05hdHoxdW1WM3VCd0lEblg1QzlHU2NDTg?oc=5",
-          "publisher": "IMDb",
-          "publishedAt": "2026-12-20T01:48:55Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "6457a92a7f8245ca7e14",
-          "title": "‘King’ trailer lights up Burj Khalifa, SRK strikes his signature pose in front of world’s tallest building",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcG5UZ2pSZjR0SHBUOTM4Rm9Sbkd4MFdLSFJRYjNOVkNyaXRFUDdEMVJpQ01fX3ZRZzY2ZWc5MzhQd2NzRlRGcEhMLXV1SGVSUHdJZGRua3dCY0w4QU9USjRXUzFMRlMtQXBxLVFzOHVMckx5VmhucGMxbENMYk91U0JKUTZaUmpPX3dieHVobW4xTkNqRGJEZVBDRFo0amJOUlB5ZjhYdUV5VjF3R0l1N2lNM1pCZkJzNExUT29uallpYnZCejdxQ1VaZ1hPSmhtY2N3NEJEOWc2enVuRFRVbXlhcGlUdHJlTUpTZENsblk4RHBkUkd2VE5UdkdsUi1rd1hzaHJZbHllb3Vrd3c?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T20:53:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "fa33a4db1ea4aeb8c655",
-          "title": "KING: SRK arrives in Dubai with Abhishek, Jackie Shroff, daughter Suhana, Jaideep Ahlawat, Raghav, Abhay",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOV0RRSU0td0pNR2JVMy04SGNzb0VMaHF3Qkx2b2ZWNjBOUmZydk9BZVF0M1dMeUt4djltMThGSDdEQzBZN1BrbE1yQ0FoR1VRemY3WGhzTkZ4TWVUdW9rbU8yRDlnTW5PNkd2TDVIeThnZ3dHRWM2S29QQkk2dG1LNU9RTk9lZzRIejZWaWJZNVVLZExkdVg5QzNPaHFETXo3NUxzemFGZVE1YkdmNFNlUTdZN3l0Ml8xN05jd3drS1huaUdRajNwOUtINWs0aGxkdjdzNktuTTdtcGtGR1dVLTJoRTE4MXpzNlM4VnRvR3hfM2twN3dXM0JVWVU?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T16:34:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "b8bae0ec2695e8db3d37",
-          "title": "Ibrahim shares throwback picture with dad Saif Ali Khan, recalls how he taught him to ski at age four",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMWNXT25hTGhWaUJqeS1yaUF1MnBZeTdTNUI1QXRzclpyNTVJOHctYV9ETlhocUlvYW9hUW4zTDFpTnY4eVpkbDZJV191NVdTUlhoRTJoV0dNYWlXNVNVRmV3cm5fejdtS3ZIb0JBMk9hdlN0WG1rQ25MQkVDS2FzM3BEekRuR3lZbERMRWZFSUpndHZ5OS1NRHpzNHY4WXJjMDJ6OFBKR1Z2dHJLUHN6eEIxYVA1R3hEOVlKMHl1b2VGVDYtNzBXM1VlMlVCWDRZNFpsVlJJSllzTG9PMnJrdWt2bF82OUp1bW5lU2htcEVLZ2w0Rkd4cXRTQQ?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T16:13:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "dea4af61b588edad32cb",
-          "title": "From sci-fi, drama to horror: 10 Bollywood actresses to watch out for in 2027",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMm43TUJHS2VBWWFDY1g3b3oxNGJpdUY4RFBDODRGeHRhSHJ4X21JTzRUa2o2NXlscTZ3TUFqVDlGSU4zNjBtdFpqX0syMjlxMVBLNFlncmJVVV9TTGE4Qk16YjVTM3JXMW5razF6TTVFNFZ0dnlLejFYYWp4RE5nVW9tbFF1ZW9MTjVSem5ZWVphakZaMURpb2IzMHNIbU9MXzlwdVdNMmxiRG1qNEVyUjdtZVFodVNNQ0l0N3p1emtTeDhUbHNvdDFfRTJzQ2FDbXplMdIB4gFBVV95cUxQR2htUWl1YjdhbGlMajdLUTRvSENNWEJTRXZ3TjI2U00wTjlxNnFxSEpfTWFsbEhDOHpLYUdSbXZyOGJQb21lcERkZ05qZExYUkRpTnRiQWpaVkpFX29tY1AybkhWUTdlTXZGQkI0bnBFUDZJUFp3dWo1MWQzWk5uRG82TEFVaHA0TUJscUVyRjdROS1KVVVHUHNsN0d6cW9jalJSRDJTOFV0M3ViRlljTlBobUVMb2pjaVB3d1RJc3pNdTRhNUtDWnE3LUtoNk9Fb3BBaVNQR244elRGM29QbGln?oc=5",
-          "publisher": "Indulge Express",
-          "publishedAt": "2026-12-19T16:06:22Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "5e0805ae3ce0f10d670d",
-          "title": "Heavy security deployed at Salt Lake stadium for Diljit Dosanjh's concert in Kolkata",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUUw1cVEya3E0a2E4cDlxclpNTVVxV3JEaTRCclVUbTZpbGxBQ2lXZXFZWVB5RWszNTZkc2dfekwtNXFIeGNlUUs3RHFwZDN2azIxZnFwd25kUTk1S0JUU2hvZFdrbVN4SFo1empQRkNDVy01N3BKSTdyeGZUZDdfRVdTRksxMi11b2ZZNWp5blhzY1YxV0Q1RzBEUzFpczY2bHd3cHoxMEpCc2FiU3hCY1B2SjkwSGNRZjBGeXlZdXV3SDRiZGVja1R1RGVzeXBhSWg4Z0t2MUpRejdLQ3pnSHVIX1V2UTdN?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T15:41:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "a49ae39006a3475d4727",
-          "title": "50 Greatest Villains in Bollywood History",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGhPdndYdUdpblU0UlAxWkpTb3pfTE9FallTOUpwajJhRFFkamR6VlVqcDVBaHp3T1VKT1RiQ0ROUlRvT2tnY0ZIWVh5eURVMFd1NDdfcUlmV1hRQ3BfbTBlSkpHNndXNVN5U292NXBUenBIVUlLZkVOWkRtcXFxU1Nn?oc=5",
-          "publisher": "IMDb",
-          "publishedAt": "2026-12-19T15:31:49Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "c865bb5e5c186515ccae",
-          "title": "\"Accused are not technical experts\": Mumbai Court rejects 14-day custody, cuts to Dec 24 in Balaji Telefilms firing case",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQS1gyM21GNVNRaWFCZjlUVGtINVQ3c2UwZFpfekxHTFpYaE0zWDI1TmVOYUtUQ0F6YmphYjlRbmF2emltaXVYQVZta0F2SHZ1SlVhLVU2UjNqSGtFTUNGOHc1NkloZGlqSmRwNXJlQ0hkVGNVSDdud0ZUSWRDaGVrbzRvLUNvb3hEdjVrbWxRejVyUEk5eUs4b0c5ODFRalQtNzhWUmJZM096NFBiRmxCVHZlT04waTA3aW52bTYzR2NNNjdSVC1jaU1YTXJTRXpFaUluSGk5dUFvSlBQc2xVdE8wSHl3cFB1UTduR1A0RHdMRXotTzRYV1V2RWFJSUxKZHpfV3hPenVWcldmbkZ2NEtzNUU?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T15:27:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "b59c2e5f788f11f97593",
-          "title": "Rs 200 crore extortion case: Sukesh Chandrasekhar opposes plea of Nora Fatehi for recording of statment virtually",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYUttUTB2TjhOUUpFRENOelRXYUpoVVc4bWV6VWVVaExHY2JYd0dBVEJ1Z1VPT0g0cHpySVZMSzNxLUFUaEkzVEE3NlBCTEZJaE5ZVEZNb0l2X3FOY05PanBtRnYxTnZwYXhqVks5RVl2S09sWWhtc2xId1lybzZHZ3FZZEotR3BnRnB5NkxWNnljSVM5RHQtbndocDI2NEFfUzJqbWVpV0pSUXNHQ2JfcnlRLV94aXN3R2V2dzJOQ1BSWG96OW4xYnZlYU02eGlCY04wRENraHg0eHQ3cTJIOVIzLVpRMHZQc0EzR0hqRHA2Rllac09sUU8yMEFpRGZlZ0hyS3VwR2M4MjFXWDZV?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T14:57:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "1fe50ed8d6281a25837a",
-          "title": "'Aspirants' fame Naveen Kasturia, wife Shubhanjali Sharma blessed with baby girl",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZURlNHRwOEZCaXJaTnRVVU9jMlVMQldGTTR2dkFZazhNaUItUE1xOXRZaXBwS2R2dEotc2l1VnVaYzREMXN1NTdrSWp4TG85QmVaUUFzVkgtMk9mc2JZUy1yTHNUZGxQLW0zUVBFTjlhSkhaRUdoUXVvUE9kY3VfRXJBaTBuM2JvcHctQnFHb0MtY20zMWd1d1ZqOEsxSk5QMVVRTU40NG5lSUtLZndjM25ITGJBd1k4ZlNHQXpkY05La2xJQ0EtSmQzd1VxeWdVOHdSNGZvaHQxeUhuQ1ZuXw?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T14:45:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "52b8e113a31904f3559a",
-          "title": "Lights, camera, delay: Hollywood and Bollywood films face setbacks | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVVqbjRuRWlGSEdYaEgtdUNCWTRUX1lYREhhb2pETXU5VnZNa1prRW5OOE91dGM1Nl8yMElBNXRYX25yS3I3RlN4eGZHN2NVX2Q5ZW5ISVJMRS1pZV8yMVB3VHlzMlczaWQ4Zmg1UUdPbzJ1LS0yX3VrVjJlR2lnMWtMbVBtalhnUEM3VE03ckRiN1dOck9tSTdTQVgzSG85TFZaM2pvVVhvRnZZUThyVmtSTXcyOFk3dE9DdnRrQ0x3QmxNVmtYWdIBzgFBVV95cUxPRjZsaGhOMlYtSWZiTzFycWNld3I4VTNTVFVWc2JlS3gxZHk3MW5ncnpCZmh2REtjUVljMWRSRjYyNmtyNU1YVWhGS1lCc2JCOTNQZGlBOGNKLVUzcVZIUjJjWmhVOW1WZHBDLWUwdVZrTlpWQzFmVU03NVh2S2I2bUxIZGJlS3hUTk1iTGhUR245aWpabkw3dW5qQnBVUjFLT3l0bWtNSjB2UzJhWVVrSHR1MXlOaVVsZ3I3ZGczOFpwVTFZdEV6UmdJYVJDUQ?oc=5",
-          "publisher": "Hindustan Times",
-          "publishedAt": "2026-12-19T14:14:52Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "80a900a41ab56c55fc5a",
-          "title": "Book ‘Pushkar Singh Dhami: Pahar Ke Paryay’ launched in Haridwar",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWUdicGxxbUZIWU03RjZRc1NxSXh3VVRIYW9XS3pjVzcyN3dsZlJ4TlFuaFcwWUVrUm1RUmVYb01RS01uTm5senNZaWllWFp2Vk9OMzduMlFjVUx1cEJ5ei1JTE53bkJkczdDRk1VRlhJc0NmODNtRzM2eXFONEY0LXRDRFZUZjlpT2ZzRE81QXkzYzNqZDk2RVNXa0FSd3BUVG1Nd2JoZjVUaE5hMmp2RWI2OEl2Yk9PX2N2bWg5MENBV1dVcVh3WGdKZEZYamxIeTV5QzhB?oc=5",
-          "publisher": "ANI News",
-          "publishedAt": "2026-12-19T13:10:00Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "21c083963df7e663a15b",
-          "title": "Top 10 Highest-Grossing Bollywood Actors Of 2026 At The Box Office: Ranveer Singh Rules, Ranbir Kapoor & Yash Tie, Diljit Dosanjh Finds A Spot!",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02ZE9kRlhKMW5ZNFMzVjZUY1ZiaTg3bG5Rdl92MnMydmpySDQwdV9CRlB1cUpKd2E0ZDdsRHJ5cEYxemotMEdNTVJMVUV0UQ?oc=5",
-          "publisher": "IMDb",
-          "publishedAt": "2026-12-19T12:42:49Z",
-          "image": null,
-          "sector": "bollywood"
-        },
         {
           "id": "5d8e9a921cd8c0818772",
           "title": "Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry”",
@@ -3322,9 +3026,275 @@
           "publishedAt": "2026-12-19T12:25:33Z",
           "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Guru-Randhawa-breaks-silence.jpeg",
           "sector": "bollywood"
+        },
+        {
+          "id": "a13e267726b38be43c41",
+          "title": "Eetha Box Office Day 15: Shraddha Kapoor film defies Avengers: Doomsday tsunami; collections grow 14% on Friday to Rs. 3.36 crores",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/eetha-box-office-day-15-shraddha-kapoor-film-defies-avengers-doomsday-tsunami-collections-grow-14-on-friday-to-rs-3-36-crores/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-19T08:46:22Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Eetha-Box-Office-Day-15.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "778a3afcac582c2a788b",
+          "title": "Varun Dhawan partners with Mokksh Sani to launch VICE, targets Rs 150 crore revenue by FY2027-28",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-18T15:39:10Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Varun-Dhawan.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "6c2ebfb4f67bc5122a26",
+          "title": "Guru Randhawa’s family gets police protection after firing outside his ancestral home in Punjab; FIR registered",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/guru-randhawas-family-gets-police-protection-after-firing-outside-his-ancestral-home-in-punjab-fir-registered/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-18T14:52:35Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-4.50.56-PM.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "2695bf7e89b89e173d6f",
+          "title": "Hungama's BrandLoreIQ brings a new micro drama led storytelling approach to brand communication, turning briefs into Stories in 24 Hours. Takes it to Screens and brings virality via Share too",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/hungamas-brandloreiq-brings-a-new-micro-drama-led-storytelling-approach-to-brand-communication-turning-briefs-into-stories-in-24-hours-takes-it-to-screens-and-brings-virality-via-share-too/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-18T13:40:53Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Hungamas-BrandLoreI-2.jpg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "ee8b4969ce19583b91de",
+          "title": "Goldy Dhillon claims responsibility for firing outside Guru Randhawa’s Punjab residence in viral Instagram story; threatens singer and Prem Dhillon",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/goldy-dhillon-claims-responsibility-for-firing-outside-guru-randhawas-punjab-residence-in-viral-instagram-story-threatens-singer-and-prem-dhillon/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-18T11:06:55Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Guru-Randhawa.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "10fbd11d2f2f3548dc2b",
+          "title": "EXCLUSIVE: Firoz A. Nadiadwallah plans MEGA film Mahabharata from Lord Krishna's point of view; Avengers: Doomsday second unit director, action and creative teams shortlisted",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-firoz-a-nadiadwallah-plans-mega-film-mahabharata-from-lord-krishnas-point-of-view-avengers-doomsday-second-unit-director-action-and-creative-teams-shortlisted/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-18T08:00:40Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Firoz-A.-Nadiadwallah-1.jpg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "0012f8e6d8d009c0a6cd",
+          "title": "EXCLUSIVE: 22 seconds of footage in Shah Rukh Khan’s King gets CENSORED; religious reference, violent scenes and ‘obscene’ gesture come under CBFC scanner",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-22-seconds-of-footage-in-shah-rukh-khans-king-gets-censored-religious-reference-violent-scenes-and-obscene-gesture-come-under-cbfc-scanner/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-17T21:20:10Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-23.13.18.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "628618b0b4698c32f846",
+          "title": "Laxman Utekar questions multiplexes for reducing Eetha shows for Avengers: Doomsday and Dune: Part Three; says, “It is a matter of shame”",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/laxman-utekar-questions-multiplexes-for-reducing-eetha-shows-for-avengers-doomsday-and-dune-part-three-says-it-is-a-matter-of-shame/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-17T19:08:52Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Laxman-Utekar-questions-multiplexes-for-reducing-Eetha-shows-for-Avengers-Doomsday-and-Dune-news.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "c2c52b6ee0ead4eb7d99",
+          "title": "Dhurandhar The Revenge to release in Japan on April 9, 2027; makers share Japanese poster",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/dhurandhar-the-revenge-to-release-in-japan-on-april-9-2027-makers-share-japanese-poster/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-17T13:10:36Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/620-21.jpg.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "17da57713df10fea8d1f",
+          "title": "EXCLUSIVE: Distributors of Shah Rukh Khan's King demand ALL shows in single screens and 6 out of 7 screens in multiplexes; opt for Ramayana-style ticket pricing; 6 am shows permitted",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-distributors-of-shah-rukh-khans-king-demand-all-shows-in-single-screens-and-6-out-of-7-screens-in-multiplexes-opt-for-ramayana-style-ticket-pricing-6-am-shows-permitted/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-17T11:03:24Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Shah-Rukh-Khans-King.jpg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "078785744855e93ec9bc",
+          "title": "Deepika Padukone to resume film and ad shoots in March 2027 after welcoming second daughter: Report",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T15:11:09Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-5.09.04-PM.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "25c50750dc4fc284fce3",
+          "title": "Shah Rukh Khan to meet fans at Dubai Mall for King promotions; Burj Khalifa to feature film’s Arabic song: Reports",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-to-meet-fans-at-dubai-mall-for-king-promotions-burj-khalifa-to-feature-films-arabic-song-reports/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T14:30:23Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/King-prmotions-in-Dubai.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "eedeec1f9a22516c36da",
+          "title": "Police complaint filed against Sanjay Dutt’s Solaire over alleged unauthorised use of copyrighted music; actor’s team issues clarification",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/police-complaint-filed-against-sanjay-dutts-solaire-over-alleged-unauthorised-use-of-copyrighted-music-actors-team-issues-clarification/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T13:35:02Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-3.29.jpg.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "1f0791c9000cf83575a0",
+          "title": "BREAKING: 77 minutes GONE! Akshay Kumar-Saif Ali Khan starrer Haiwaan gets re-certified with drastically reduced runtime of just 86.57 minutes; Priyadarshan UNAWARE of the new version",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-77-minutes-gone-akshay-kumar-saif-ali-khan-starrer-haiwaan-gets-re-certified-with-drastically-reduced-runtime-of-just-86-57-minutes-priyadarshan-unaware-of-the-new-version/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T13:28:02Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/BREAKING-77-minutes-GONE-Akshay-Kumar-Saif-Ali-Khan-starrer-Haiwaan-gets-re-certified-with-drastically-reduced-runtime-of-just-86.57-minutes-Priyadarshan-UNAWARE-of-the-new-version.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "480ce51282ce529e2b5c",
+          "title": "Oscars 2027: Priyanka Chopra-backed We Were Here among three India-backed shorts on shortlist; Ramayana, Gondhal and Angh miss out",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/oscars-2027-priyanka-chopra-backed-we-were-here-among-three-india-backed-shorts-on-shortlist-ramayana-gondhal-and-angh-miss-out/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T12:28:23Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Oscars-2027.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "e1a7b4a01822aa892627",
+          "title": "Chhoti Si Baat and Kasautii Zindagii Kay actor Nandita Thakur passes away",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/chhoti-si-baat-and-kasautii-zindagii-kay-actor-nandita-thakur-passes-away/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T11:08:04Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-1.00.53-PM.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "f25b310fb3be347bfae2",
+          "title": "EXCLUSUVE: Harshvardhan Rane celebrates Police Company shoot wrap with a striking new look on his birthday",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusuve-harshvardhan-rane-celebrates-police-company-shoot-wrap-with-a-striking-new-look-on-his-birthday/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T10:20:00Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/IMG_2273.jpg.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "830c2aa2ee9cc9057b1d",
+          "title": "Jai Sita: Ram Madhvani joins hands with Collective Historyverse for film on Sita, motion poster unveiled!",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/jai-sita-ram-madhvani-joins-hands-with-collective-historyverse-for-film-on-sita-motion-poster-unveiled/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T09:55:12Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Jai-Sita-announced.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "3ec15f8dac85655e8931",
+          "title": "Nykaa acquires 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crores",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/nykaa-acquires-55-stake-in-deepika-padukones-skincare-brand-82e-for-up-to-rs-40-4-crores/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T07:46:47Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Nykaa-acquires-82e.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "e48dfcad3762fd0cc1d0",
+          "title": "EXCLUSIVE: INSIDE Shah Rukh Khan's GRAND King bash for exhibitors: SRK screens 4 minutes of unseen footage, requests over 18,000 shows a day",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-inside-shah-rukh-khans-grand-king-bash-for-exhibitors-srk-screens-4-minutes-of-unseen-footage-requests-over-18000-shows-a-day/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T07:33:43Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/King-620.jpg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "d40b34c353f14a3c6ecc",
+          "title": "CONFIRMED: Ajay Devgn-Akshay Kumar starrer Golmaal 5 trailer to be unveiled on December 18 in the presence of the ENTIRE star cast; here's what to expect at the GRAND launch event",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/confirmed-ajay-devgn-akshay-kumar-starrer-golmaal-5-trailer-to-be-unveiled-on-december-18-in-the-presence-of-the-entire-star-cast-heres-what-to-expect-at-the-grand-launch-event/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-16T07:21:36Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Golmaal-5.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "a1850339a05aafd6ef12",
+          "title": "Firing outside Ektaa Kapoor’s Balaji Telefilms’ Mumbai office, Lawrence Bishnoi gang member takes responsibility: Reports",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/firing-outside-ektaa-kapoors-balaji-telefilms-mumbai-office-lawrence-bishnoi-gang-member-takes-responsibility-reports/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T20:11:18Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.55.31.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "9ba46d6d2126c8f683d8",
+          "title": "BREAKING: Ajay Devgn-Akshay Kumar starrer Golmaal 5 trailer passed with U/A 16+ certificate; to be a 3-minute-44-second-long laugh riot",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-ajay-devgn-akshay-kumar-starrer-golmaal-5-trailer-passed-with-u-a-16-certificate-to-be-a-3-minute-44-second-long-laugh-riot/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T19:45:01Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/BREAKING-Ajay-Devgn-Akshay-Kumar-starrer-Golmaal-5-trailer-passed-with-UA-16-certificate-to-be-a-3-minute-44-second-long-laugh-riot.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "0fa4c66f8559ed18dfe3",
+          "title": "Sunita Ahuja makes acting debut with son Yashvardhan in Ektaa Kapoor’s Hero Ki Horrorine",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/sunita-ahuja-makes-acting-debut-with-son-yashvardhan-in-ektaa-kapoors-hero-ki-horrorine/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T17:41:34Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-19.30.21.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "c4ff34e3b24accfbf820",
+          "title": "BREAKING: Ajay Devgn and Luv Films’ Ranger to release on May 14, 2027",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-ajay-devgn-and-luv-films-ranger-to-release-on-may-14-2027/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T16:44:39Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/620x450-1512026-20.jpg.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "846368fa023f664a9299",
+          "title": "Hitman release date preponed: Tiger Shroff starrer to arrive in theatres on February 19, 2027",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/hitman-release-date-preponed-tiger-shroff-starrer-to-arrive-in-theatres-on-february-19-2027/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T14:43:07Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/hitman-release-date-changed.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "f9aa508e1fb849236dfb",
+          "title": "EXCLUSIVE: Akshay Kumar and Vipul Amrutlal Shah’s Samuk first look to be shown with Avengers: Doomsday",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-to-be-shown-with-avengers-doomsday/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T13:40:19Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/620x450-1512026-12.jpg.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "f43e2d02701f434f09b5",
+          "title": "Prabhas’ Fauzi gets new release date, set to arrive in theatres on April 14, 2027",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/prabhas-fauzi-gets-new-release-date-set-to-arrive-in-theatres-on-april-14-2027/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T13:24:09Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/Fauzi-gets-new-release-date.jpeg",
+          "sector": "bollywood"
+        },
+        {
+          "id": "1430f1c292eba1b45174",
+          "title": "King trailer out: Shah Rukh Khan and Suhana Khan lead an action-packed showdown against bald Anil Kapoor; Abhishek Bachchan makes a menacing appearance",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/king-trailer-out-shah-rukh-khan-and-suhana-khan-lead-an-action-packed-showdown-against-bald-anil-kapoor-abhishek-bachchan-makes-a-menacing-appearance/",
+          "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
+          "publishedAt": "2026-12-15T10:35:57Z",
+          "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/King-Trailer-out.jpeg",
+          "sector": "bollywood"
         }
       ],
-      "errors": []
+      "errors": [
+        {
+          "source": "news.google.com",
+          "error": "HTTP 503"
+        }
+      ]
     }
   }
 }
