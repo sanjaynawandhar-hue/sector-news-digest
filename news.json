@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-26T22:46:18Z",
+  "attemptedAt": "2026-12-27T01:56:34Z",
   "sectors": {
     "tech": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
         {
@@ -169,11 +169,11 @@
           "sector": "tech"
         },
         {
-          "id": "0d8d102c5b6dc178eb51",
-          "title": "The homegrown technology behind Türkiye’s KAAN fighter jet",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQjh2Z05ZWm5hQmk2YjdDa1Y4R3NhVnY2alNUZ0F2ZzBJZmlHcFdweEtIN25xY1hxYnpGRzVYeGNCeVVWM2NSam1sOUMyRm0xYmhHeWs0VGNfdnh2OEVDMk04SGM5T0NBTDJzOE03eVhHbTNNdFRXVF9WUHV3cFJYakNMQ0kzVWlFVDFHSUNwQkMzcDhmdHh4MDVhbUtJMUE?oc=5",
-          "publisher": "Hürriyet Daily News",
-          "publishedAt": "2026-12-26T04:39:39Z",
+          "id": "5d9532fd8413c15dbc95",
+          "title": "Beyond chips: A new chapter in global technology governance",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkEzaTl0SkFqWGhRWnpMWlhQUndyc1VVdkRFeDVzU3pVa1RITERwck1nWVF6NndZbUxlQUFmZFRQZzBYUHZ2WVEzd1JBZkNsTUtqcGFDRWNwUmQzREpWZFE1UE5xQUlwdFFqQk13dFBjSHljdTc1OGJXTXQyNXJYQ19rN0VsY0xLT0ZYOFVrazJReFN3aFJRZFI3dXZfZEUwbmJHS01ONm9WR2FydjB5Q1Z3QWdGdw?oc=5",
+          "publisher": "CGTN",
+          "publishedAt": "2026-12-26T04:44:45Z",
           "image": null,
           "sector": "tech"
         },
@@ -280,16 +280,34 @@
       "errors": []
     },
     "finance": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
+        {
+          "id": "386d550dd9135c4f52c9",
+          "title": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html",
+          "publisher": "mint - markets",
+          "publishedAt": "2026-12-27T01:48:09Z",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/nvidia_stock_outlook_1798335825326_iJxn_1798335842163_CUV7_382bd703-5127-4d3f-999f-7ea077c0cb43_TKzR.png",
+          "sector": "finance"
+        },
         {
           "id": "d6d3ffb48e5f99b61b3a",
           "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
           "publisher": "Investor's Business Daily",
-          "publishedAt": "2026-12-26T19:48:00Z",
+          "publishedAt": "2026-12-26T23:15:00Z",
           "image": null,
+          "sector": "finance"
+        },
+        {
+          "id": "9eb0bea7bfe7657cb620",
+          "title": "bl.portfolio in 2026: The year it paid to be contrarian",
+          "url": "https://www.thehindubusinessline.com/portfolio/blportfolio-in-2026-the-year-it-paid-to-be-contrarian/article71858889.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-26T18:46:29Z",
+          "image": "https://bl-i.thgim.com/public/incoming/ve7iop/article71859364.ece/alternates/LANDSCAPE_1200/PO27_year%20ender%20final.jpg",
           "sector": "finance"
         },
         {
@@ -299,6 +317,15 @@
           "publisher": "BBC News",
           "publishedAt": "2026-12-26T18:08:04Z",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+          "sector": "finance"
+        },
+        {
+          "id": "7ba0568b0626cec50e37",
+          "title": "RK, his Nvidia shares and the tax bill he nearly missed",
+          "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
+          "publisher": "Business News Today: Latest Business News, Finance News",
+          "publishedAt": "2026-12-26T16:46:56Z",
+          "image": "https://bl-i.thgim.com/public/incoming/madgdm/article71856372.ece/alternates/LANDSCAPE_1200/PO27_income%20tax.jpg",
           "sector": "finance"
         },
         {
@@ -353,24 +380,6 @@
           "publisher": "Business News Today: Latest Business News, Finance News",
           "publishedAt": "2026-12-26T16:36:40Z",
           "image": "https://bl-i.thgim.com/public/incoming/38up91/article71857219.ece/alternates/LANDSCAPE_1200/PO27_santa%20and%20arrow.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "9eb0bea7bfe7657cb620",
-          "title": "bl.portfolio in 2026: The year it paid to be contrarian",
-          "url": "https://www.thehindubusinessline.com/portfolio/blportfolio-in-2026-the-year-it-paid-to-be-contrarian/article71858889.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-26T16:34:45Z",
-          "image": "https://bl-i.thgim.com/public/incoming/ve7iop/article71859364.ece/alternates/LANDSCAPE_1200/PO27_year%20ender%20final.jpg",
-          "sector": "finance"
-        },
-        {
-          "id": "7ba0568b0626cec50e37",
-          "title": "RK, his Nvidia shares and the tax bill he nearly missed",
-          "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-26T16:32:25Z",
-          "image": "https://bl-i.thgim.com/public/incoming/madgdm/article71856372.ece/alternates/LANDSCAPE_1200/PO27_income%20tax.jpg",
           "sector": "finance"
         },
         {
@@ -543,23 +552,32 @@
           "publishedAt": "2026-12-26T14:53:41Z",
           "image": "https://bl-i.thgim.com/public/incoming/pbqy11/article71859713.ece/alternates/LANDSCAPE_1200/IMG_Mr._Shashi_Kumar__CE_2_1_PMEK86PG.jpg",
           "sector": "finance"
-        },
-        {
-          "id": "cbe9357891359ac41a33",
-          "title": "AP govt to implement Sanjeevani programme across state from Jan 23: CM Naidu",
-          "url": "https://www.thehindubusinessline.com/news/ap-govt-to-implement-sanjeevani-programme-across-state-from-jan-23-cm-naidu/article71859524.ece",
-          "publisher": "Business News Today: Latest Business News, Finance News",
-          "publishedAt": "2026-12-26T14:22:51Z",
-          "image": "https://bl-i.thgim.com/public/incoming/2bncrq/article71830841.ece/alternates/LANDSCAPE_1200/vj-cm%203.jpeg",
-          "sector": "finance"
         }
       ],
       "errors": []
     },
     "health": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
+        {
+          "id": "5e9edb3bc7b3c5478725",
+          "title": "It could be another bumpy year for the health service as 2027 approaches",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-27T00:00:09Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ff/live/72754bf0-f96c-11f1-aa4a-73337801dd7a.jpg",
+          "sector": "health"
+        },
+        {
+          "id": "7647dc0e1e6d23877ba4",
+          "title": "56 days in Germany, 1,201 in Romania. Can EU pharma reform close the gap?",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUhGV09ScktBZzVER2wxR1RIc0V1Yk5rZnhuLW9NRzR4SzhlREVtVWlucGFFYnNTUEh3Z2hkVkc0LXBhY2ZhbWhQVDRnMUFvZVJBVktWQUJzSzRvU3JFcThacnoteFp4TG1MUDlZbUU4MGFISnlaeHdvNzZlWWRRdjZvUjNXTGZyWGc?oc=5",
+          "publisher": "EU Perspectives",
+          "publishedAt": "2026-12-26T23:12:28Z",
+          "image": null,
+          "sector": "health"
+        },
         {
           "id": "57e451c5a81c232ff8ab",
           "title": "Strengthening healthcare services key priority of Govt: Dhami",
@@ -615,15 +633,6 @@
           "sector": "health"
         },
         {
-          "id": "41b5c136f5963964ece9",
-          "title": "India Crosses Historic Milestone of 1 Crore HPV Vaccine Doses Administered in Less Than Nine Months, Marking Major Progress in Cervical Cancer Prevention",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16YTItYXZxUmh6NWd6R3N0dzNLVjAwR1lKVmlDcU0xY3Y0bjFkVjEtR3pFQUdidlFkVEdKcThFMzQ1SDlFZG5IM3F1SXN2S3JlcVdCakRBU0JHMEFldExUVW4ycnhnZnZmRElZbFVOYmZ2aVA3NW14aWZmYnJNQQ?oc=5",
-          "publisher": "Press Information Bureau",
-          "publishedAt": "2026-12-25T21:45:41Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
           "id": "13c60fa2d7a235e7a22b",
           "title": "Unannounced inspections of Indian pharma plants by US FDA hit 87%",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVlISk5leG53dGNwcW5Rb2RoM25DcVRSbmFvMzhucWt1YVZLbGZlTi1wbzFjZTFfWmNoSlBHVnJFaFhkZWJKNlhpZ3Q1b2NWemVzakFrZFJHc1N0dm9NcFpGY01YTUdpdjRpU29QbjJGSTBtLWtRSEF5ODBoeHlWbmVCSnE5TDdrQ2RzcTZuR2tLUlc5WVhMWUVSRFFiY3ZESWV5a0RBMU5pNnFsV3BqVEEydHhDWWVrRHJGUXhCWVFFOXk2Yk9jbFVoTmnSAdIBQVVfeXFMTjlwbTFjcENKaldUQnA3WVRMdml2X2dmcFRtLXJJdEhCcVVxWFFhZjFPSUtRWndsOUEwWTNuNDZGcWNPRU1sQUFaU09MdFdrT3NQM1lBeTdBTXhrMi1pMXlhMXg0b0J5WGhDNzNLYTF1MHNmeGFVOEh5di1iZTJYLTZZSldQS3BHU3otN0NDZWVNaXZfY0x1YVdMRjhCYWtoNm5HaHMwcGZkX2todjRvT3o3eGh5cDZ3YWk4UUNoWnZBZHBPNjhxMV9NSnVoTlhaVGJB?oc=5",
@@ -669,6 +678,15 @@
           "sector": "health"
         },
         {
+          "id": "ec2794d7950572eb248b",
+          "title": "India Crosses Historic Milestone of 1 Crore HPV Vaccine Doses Administered in Less Than Nine Months, Marking Major Progress in Cervical Cancer Prevention",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jT0tvVzJGM2lCNU9JazUxOEdKQmV5T0JqaFJsdXM5MW5QQjRyRG5fdWNWV3JYYXhzZTFIMjRscU5helRiS3lOem5sUVRVTDJzYTdFMTdaWjhOOWNyOUdGZzVTU201RVJWY0FralZSTkl1ZHNaZnNDXzJ5Zk96QQ?oc=5",
+          "publisher": "Press Information Bureau",
+          "publishedAt": "2026-12-25T11:28:34Z",
+          "image": null,
+          "sector": "health"
+        },
+        {
           "id": "56a93824283488c66c9e",
           "title": "Infosys Merges Three US Units Into Optimum Healthcare IT",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWFVZQW1vNmJiSmhKMUJfZzJDZE5wZVN2YW4wWVk0emZTYlN3VmFUcWhGOGlwb0NwSmx6ajZsQWpZRHlDcUZsR0tmZklRd0lyejJDNjk3cHJnR1JxZUJtaVVFb2xjaXdGZ2VBTkxkZzNDdm92T1IxTlA4MGhCZDNVcjBSUQ?oc=5",
@@ -683,15 +701,6 @@
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORTZERS1MU05sWXpvY0djdzI4VU1qdGRxYTVxODh1MVl4SDNzdlBsQzRNN3Rnb0VNa2NrRkpxYUoyS1VVNkltOEw3Z0J6Q0hxZk5zdDlvem16QkFoOG04QTd1ZFU3VGowY3VpSWFKWm15ODBiYXFFclpWUGZCNWplOVNhQWRIRUVWTFhwMFF0OHo1TXhERjJBdmZWdmUwVnR5Q21HV05najBHOGpwQS1PUERrVnRSeUdGTXBQMF9JYXQ1cmFlRHB0dVRlbUtPbHpJRVBSd2E4NDZVUVpHTTNRV3JocUNlUdIB5gFBVV95cUxORTZERS1MU05sWXpvY0djdzI4VU1qdGRxYTVxODh1MVl4SDNzdlBsQzRNN3Rnb0VNa2NrRkpxYUoyS1VVNkltOEw3Z0J6Q0hxZk5zdDlvem16QkFoOG04QTd1ZFU3VGowY3VpSWFKWm15ODBiYXFFclpWUGZCNWplOVNhQWRIRUVWTFhwMFF0OHo1TXhERjJBdmZWdmUwVnR5Q21HV05najBHOGpwQS1PUERrVnRSeUdGTXBQMF9JYXQ1cmFlRHB0dVRlbUtPbHpJRVBSd2E4NDZVUVpHTTNRV3JocUNlUQ?oc=5",
           "publisher": "ET Chemicals",
           "publishedAt": "2026-12-25T09:52:28Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "8b7f6cd6c4bc3201bc27",
-          "title": "PCD Pharma Franchise in Hyderabad: Gary Pharma's Guide to Starting a Derma Business in Telangana in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjkwSG4zNWVZOXJ0WmZZSHVMbW4tR1hHR0l3TktMUEY1bm8xWG54V1YxWGhzQ0VBTGVwaE9pOGNxRWRVb1pGUTg3c3BkdEVjTUJmOVdlNEVUS2VZajlqSjdfM2gwYm9VdUJ3cUU4UC1aUDd5aktxRWVabzh0MnBvR3RBUUdRQzRpeEVzOHlNTmpKSldjUjlIRE9Mams2S3hPWmkwU3NfMTB1UnAxWldkNWxOWC1QMDFhWkRXeTFTY09EWlQzLWtqbw?oc=5",
-          "publisher": "Telangana Today",
-          "publishedAt": "2026-12-25T09:43:35Z",
           "image": null,
           "sector": "health"
         },
@@ -759,6 +768,15 @@
           "sector": "health"
         },
         {
+          "id": "821e88021631cae6622f",
+          "title": "The Digital Hospital: Technology Reshaping Patient Care",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHpQUUtNTFprWG9pelBhZUh5TnZTVmg0dm85VHhqLXc3dkRwS2RxZGpEM3IwMnF0TlVDbGF2MDZjRHNPNDNFaGpCaURSOHdUOXl1V1RRTG5oOHZENVFjRXNJV0xfQnFEeDNNb0YyVWM4LVVlcUwtdERJMVVEb3RVOGJMc0RSQkdtc2JMeWJOc0s4XzhrWTZYekpxb3Z5TTZScllLM193?oc=5",
+          "publisher": "BW Healthcare World",
+          "publishedAt": "2026-12-25T05:51:20Z",
+          "image": null,
+          "sector": "health"
+        },
+        {
           "id": "dc0961e9db48dcb0e18a",
           "title": "India’s Shift From Treatment To Early Detection",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVThHZFd6T0I1ZW1mcTR1MHR6cF9mYkJVX3lKQlZSRFlwQkphSVByOWpFUndYNHJjdFJCbDh0UlVNQ253ak9iajIyakVEbEc4VVY3NUl3eXBsZWcxbGMzMjljb21LbkFsaC1IUUlMQzE5NDhLMXF2ejVNV2E3UXhUNVpqNDQ3SnJoOXh2dUpkN3RmSXphSEg1RExLQkQ?oc=5",
@@ -811,47 +829,29 @@
           "publishedAt": "2026-12-24T22:28:24Z",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
           "sector": "health"
-        },
-        {
-          "id": "af2b0512d02ca9a8b3e1",
-          "title": "Singapore healthcare data breach impacts 1.1 million people",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWENSSnFJZUNCbENRS0lDRnNIdktvbjd2SDlCb1dyTFNxaTc1Q0hSQWZWZmx1SmZhbzNUaWV6RE5GeFI5TXZEZ0VQSGtSbHdQQ0dULW5BdG9DcC11QjFWQV91YWZaWERCNHRLa1EzbFZFMlBzUnh5M1FzZnVodmFobUVrMDNuSTNfcEpMMm5FanZPTVY0TGxQOVJFZEZucFBOT3k4TWtHNFB4QQ?oc=5",
-          "publisher": "BleepingComputer",
-          "publishedAt": "2026-12-24T20:35:45Z",
-          "image": null,
-          "sector": "health"
-        },
-        {
-          "id": "77a1462dd79a7bc7660a",
-          "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC News",
-          "publishedAt": "2026-12-24T17:34:32Z",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f5/live/78726b70-fdf7-11f1-aeca-836e7cd560a6.jpg",
-          "sector": "health"
         }
       ],
       "errors": []
     },
     "energy": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
-        {
-          "id": "3985935145ec2da3fdad",
-          "title": "As Saudi Arabia, Iraq gain in China's oil market, can they outlast Iran?",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1pLbmFfaXdpOVJuQlJ6TWd3ZndqckV4TXZZeklKZlFqa2t3RThZX2RBV05Kd044Q3I3V3MxMTlzWkYwZjMxQWVDZ0JFeVF3LXA4RG9xakNYSEJ2QkVVTEc4c3V6SzBzRDEtODhwaWQya21PSTdNZ0x0OUtqRUhick5scGxJNWY2bkQzR0MxQ3J5cDRwclQyd2Znc2ktTlJfcUw1Y3UzUE1wQU0?oc=5",
-          "publisher": "Al-Monitor",
-          "publishedAt": "2026-12-26T07:27:32Z",
-          "image": null,
-          "sector": "energy"
-        },
         {
           "id": "7e9a0da17749df247ab3",
           "title": "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean Energy Transition: Year-End Review 2026 of Ministry of Petroleum and Natural Gas",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SdEpIeV9pbi1tb1c1V3dnbTdyQThOZU02TFFzT0dick9CcUxaZEdnQXJ2V0RieXpkSVc5aGRrSkc1bDEzN0NrQ21UaDhoTDdHRmkwYU1ORGVTX3ZITjdDbmxqQXBWSE9sc2tkWFMwVHFqYjExSTRkbVpR?oc=5",
           "publisher": "Press Information Bureau",
           "publishedAt": "2026-12-26T06:26:00Z",
+          "image": null,
+          "sector": "energy"
+        },
+        {
+          "id": "5a34a580bebe1a136d5a",
+          "title": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5",
+          "publisher": "The Economic Times",
+          "publishedAt": "2026-12-26T04:50:13Z",
           "image": null,
           "sector": "energy"
         },
@@ -928,15 +928,6 @@
           "sector": "energy"
         },
         {
-          "id": "202ea63bf78811c7c898",
-          "title": "Crude Oil Futures",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QktnQjlMV0dtQUE3Ry14c3FrcS13WGVBLTFHdkgzYUN3Q2dnYkdCbGZySTY1WDlpOXRZLXFzOWtsQW4xRkNMekdxTUt6NlB3YXhlVjR5Uk4wUUp1VENmZFFUYXNaZ0NkSlBuMzJuR3pfanBCb2c?oc=5",
-          "publisher": "CME Group",
-          "publishedAt": "2026-12-24T18:44:59Z",
-          "image": null,
-          "sector": "energy"
-        },
-        {
           "id": "ca0cf2e2b8b4f1bb539e",
           "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUs4S05YcHdOSUdNSzFLUVczN3VLOGIyWXpZcW9WRFB6aVVxOWV3Y0VydXBvZlQ1VzUxZ2hjcTBIeXdBbUdneHRoaUMtTXIxSGhfSTZKYVpIUmRRNFhadXV6N0ljTW9RWVNnbmFGT3hGaTVBX2RFeW9NdTNhRmk0SkFQRmhHNFV1azgyNjl0V1E5MF9iM2lTUzg3Nm5CVVE?oc=5",
@@ -955,11 +946,11 @@
           "sector": "energy"
         },
         {
-          "id": "987d25f506233ccdcdb4",
-          "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2NhZU9qNXA2cmhSeXRfX1VwNTZNZG9JNjJhdElPcklaM3B0R2R4cEpwQUNobWZmQkZFYVE0OXdud0Z0cWh4Zjc2aktmbFQtTHpIQXpMcHVyNXhvbzFCTWYzZHN6ejZVWTNOUzlrR0lCOXJxRTlGQWJmQ1pqMFVnU1VmM1UzTmliVzlIWHA1NmZ6eTJyLVhJSll6MUVsT0xBeVFBX3Fn0gGrAUFVX3lxTE1qNk5rT3A0OWRrRktCdVRhbFQ0MEJiMW05Tm5fcVFvc1p2dHhQYWZNNUNtVTBYUTdFWndYaml3YkJLY1B0clc2bmllbWRlNlBoeUxEOUc0ZFlkd2pUdFhWYXdVRnFFMmZJZVhxYy1IYUdneE41ai03OEpCMzdYU3FUdzVoOGplNWxyUEVLdWVoeFVpWVo5Rk54anNrdlB5a09BcV9kODdWdHgzQQ?oc=5",
-          "publisher": "Crude Oil Prices Today | OilPrice.com",
-          "publishedAt": "2026-12-24T15:08:00Z",
+          "id": "202ea63bf78811c7c898",
+          "title": "Crude Oil Futures",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QktnQjlMV0dtQUE3Ry14c3FrcS13WGVBLTFHdkgzYUN3Q2dnYkdCbGZySTY1WDlpOXRZLXFzOWtsQW4xRkNMekdxTUt6NlB3YXhlVjR5Uk4wUUp1VENmZFFUYXNaZ0NkSlBuMzJuR3pfanBCb2c?oc=5",
+          "publisher": "CME Group",
+          "publishedAt": "2026-12-24T14:05:56Z",
           "image": null,
           "sector": "energy"
         },
@@ -982,11 +973,38 @@
           "sector": "energy"
         },
         {
+          "id": "75242016997dae9c2e37",
+          "title": "How Off-Grid Renewables Can Increase Energy Access Where the Grid Cannot Reach",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHU5Vk42RXhya0lEYjZGNVFkYkVrNmJLNWxyLWJvaWZkX2s1TVp5UGd4U2ZuUzZKOVMzVlRYYS1hN3ZkdTVKV084Q3V0RXlFdTJNbzQ3b19oZ2JvN05LMFRBdGxfZWpwSnlNSC1KZVZfSENpd2h0NkNvcUJfRU9ZZVJab2VtSnZncWJtSkRETWg1Y0xNMkozamlhbDFaRzhraGFFZGVCOVZhQ19TTVp6enJFV25YcWJRM0ZFY29IaTU?oc=5",
+          "publisher": "IRENA – International Renewable Energy Agency",
+          "publishedAt": "2026-12-24T08:42:58Z",
+          "image": null,
+          "sector": "energy"
+        },
+        {
           "id": "369924cd30cd8bf6f7c4",
           "title": "Off-grid Renewable Energy Statistics 2026",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVhzQmpMZ0Z2X0xMT3lVblpqNFFNaG5wWU0yd2JWZTNpN09uRDh4NFhQV0Y1emdjVFdocXBWT0JRMEw4a3ZHNVlJUXh1SjVNRE84ZzJqdUEtMHhNTnphSUJYaVNtUEFVam0zU1luSlFKZ2tMY1drcUFyY1JTQTA0TlA4V1VVWlNKYjhwZjdR?oc=5",
           "publisher": "IRENA – International Renewable Energy Agency",
           "publishedAt": "2026-12-24T06:18:35Z",
+          "image": null,
+          "sector": "energy"
+        },
+        {
+          "id": "d319f194fa0c666a361f",
+          "title": "Oil and Gas Federalism in Iraq: An Analysis of the Federal Supreme Court’s Interpretative Decision No. 268/Federal/2026",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdWk5YjVLZ3h4TWI1akVjZ1pMcWRLdExqOUk1bXVZX1RFU0sxMjZhNVN0cmhtZzA3OUxnUTBhVkJETzdMTXF4ZWw3Mmg0YVBhQ1lPMGcwTHJKNmtBbjZ4QmtSSjlqcXByQWVkNmI2NGMtMGVMNkhFYUtHVTZUZ0tuMHM4NHFVb0lab0UweVNsWURFM0p2NHlDMHVSSG9wbndfZHA5anczR0djZ2VoOGRJRXcwQXV2SkxiOERacDJpVHBrSVRUMFVUc3N4S0ptUUM3YXdKcEx6VHczdk1IbHpV?oc=5",
+          "publisher": "www.iconnectblog.com",
+          "publishedAt": "2026-12-24T06:07:09Z",
+          "image": null,
+          "sector": "energy"
+        },
+        {
+          "id": "02a933d45b360440f6c3",
+          "title": "Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2RkZGJPT0JyZXlsQXEwQWx4aDgxVVRrV25kbmozYlE3NnhyLWRpbjNoQUQxYXBTSXpaRzl5ZmdZZ1h0eW1RZklVUHRZNHpXS2FMZFhwX2NMY2d0LVdhbkFDUEp5c1NSWlQwYjZSaWNOdlJBYjlmeGhqcVlwSjZvaURMM0hXY1JQa25SeXcyQUVBR0xQdzVrOHlreUpfZHZYZjhwdWdRVDJiUS1LTnQ5R2cwUk1TcW1GOXVB?oc=5",
+          "publisher": "Energy Connects",
+          "publishedAt": "2026-12-24T06:05:01Z",
           "image": null,
           "sector": "energy"
         },
@@ -1088,30 +1106,12 @@
           "publishedAt": "2026-12-23T20:40:17Z",
           "image": null,
           "sector": "energy"
-        },
-        {
-          "id": "191da8a8549e3bd59248",
-          "title": "Wind Turbines Can Stabilize the Grid",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWJUWDVqRnl1NFRzWlAyM01Wa0hLOGVyMDEzdm83cnpqUy0zYTZFN0FGSWVpVnY2a2dWV1F1cHVBczc0SHoxSnB3dENuZnFPamNIam1YemYzQVpzT3U0eGlka0QyZ01wdGJpOXVrejllbFM0VUpMdUh0S2M1UXhoTHl4Zw?oc=5",
-          "publisher": "Department of Energy (.gov)",
-          "publishedAt": "2026-12-23T20:40:17Z",
-          "image": null,
-          "sector": "energy"
-        },
-        {
-          "id": "0e09b86eb65c5e8b6f17",
-          "title": "4 Workforce Trends in Nuclear Energy in 2026",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tamxjTTlUQnJXRjRkNHVsamQyTDNqdGhmcldZT252RzhueE9Jd0dzUGVrcUJrVGc1R0Q0YXBaNUF3LWVxQk5aSHhQNDdsNm1PSXRSQ2k4MDVZbWtBR1Y1Ykw0Q2NPaWlMazFFcTd5ZTB3ckhNRW42Z1MybTY4UQ?oc=5",
-          "publisher": "Department of Energy (.gov)",
-          "publishedAt": "2026-12-23T20:40:17Z",
-          "image": null,
-          "sector": "energy"
         }
       ],
       "errors": []
     },
     "auto": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
         {
@@ -1147,6 +1147,15 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGJyRnQ5cm81WFNHN2JrMXZwNldVODlVb2oxLUlOSjRhREJRdEstTUJFWkxRMGhRLTQwRVBhXzQ3U3VldnRkQmRzaE41Q3BXanRoSmRidXFlQ2ZZcTgxXzdYenF4LTM5S0RILWE1bFZuaGota2Q2aXJhcThNR19mbDRBV19sRHJyaFhmTk1pNE9LWWowSGJYdU5qVVNEUzY3cmd5WjFUTVBDM0kxZ0hMWlFXb3R4UQ?oc=5",
           "publisher": "Bloomberg.com",
           "publishedAt": "2026-12-26T13:23:41Z",
+          "image": null,
+          "sector": "auto"
+        },
+        {
+          "id": "af2fbb2c09ac50d4f4b3",
+          "title": "'Petrol stations are dangerous for wheelchair users but nobody speaks about it'",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmFzZWdOWWw2QVk0cUUwakF0MW1rS0ZZMWRoM0NZWko1S1ZTcHJPQXpXOW1FNF9PU2dFeC04b2xzamRwVlhXODdEZ1FzdmRrUXJyV1RvVmhVbklEcXZtbHIwOTJYS3QtNlM4T2tMTEFsUHBkVjNSUHVLQ1daandVeHZseTlpNjBtZWNUNkxQMGJ6d1pIcjlDa0VZelVOOGJIdm5v?oc=5",
+          "publisher": "North Wales Live",
+          "publishedAt": "2026-12-26T09:00:00Z",
           "image": null,
           "sector": "auto"
         },
@@ -1223,15 +1232,6 @@
           "sector": "auto"
         },
         {
-          "id": "a8120e96bc7df1d150cf",
-          "title": "Anand Mahindra Drives Flagship Beacon Electric SUV Ahead Of 11th January Launch; Calls It His Christmas Gift",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFVUOU1WbEw5VDRXVXd1ZzRSSmtZcnltNGtSdkozbFRnOVo1UDBpNWI2SmF3aU5VMEg3R3lOUHB4UENSN2VXMERwSlhKVHNoLXZUdFU0MnFpRDV5ekNFQVhrelJIY3VMSjE5SnF1ZDUtQ2lNcWVoNXQ1c1U5a05EdEt3?oc=5",
-          "publisher": "Cartoq",
-          "publishedAt": "2026-12-25T17:40:29Z",
-          "image": null,
-          "sector": "auto"
-        },
-        {
           "id": "557e39db207b93928fec",
           "title": "5 Best EVs You Need to See Before 2027",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzVxU1EtTlFHRTNDY09MM295QWVRQXpDTWxvMWR6TGJaOHhMQ1Z4UzhnaWtlTUhZb0JPb2FPQVlMS0o3dVZlVlgxTVlPSldjdHduYmZYTUxhS1VfWmh6UkVBZUd6RFI5MFBkNGQ1a3dRZm80YW5HX015Qm1mMGxlc0xOWjlHX2tST1FuS3JkSldMdXRO?oc=5",
@@ -1295,9 +1295,9 @@
           "sector": "auto"
         },
         {
-          "id": "f473e1296023e375155b",
+          "id": "de95c32fc9bb4162fbab",
           "title": "Repair and insurance obstacles challenge Chinese EV makers overseas",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzVHQkp1bUpIZlRDa21kdk11SEJNbnNsUUdvT0xVWWJEWUU1QXFidzVkSWdscVZCVGxnNVd4VW1HVTBuUUt1SHdBekJBaDV5Q2NVN0szSko4U0JYdDhTalFPQ0EzTDVZY0pOalJ2ZWFjd3pEMHMzeTlDd3Zvd3ZrWVJiS25zTnRCQ2kxYlh2M2Vha1M0OVY0TDVOSjZoZnpVbElqUXZXUFZNR0szWkJPcDNkV25yLURyaktvamp4dFN6QkVOdFJB0gHHAUFVX3lxTE5ObXRFUGlwLUdRM19sRk5sOEx0S1RYbkV0TzUtTmcxY2YzclVXMW9Vb1dJRHRodGJGNlkxRWVxWUVTUHdNallfUHhTQ0h0YnF0a05CWkozNDZUR0lCT2t3OHNldFUyUnlJSmNzTmtZT1lUMXEzM3lDZmp2WlhMc2J0bXpnUEh6dE43NEtxYVFUNnQ3QXJjczNXNHcyMkVxa25xalV6cTB5c0hYYzZydDUyNnRNdUE5QU9wbEYtWEJNdU1XWkYtR0E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzVHQkp1bUpIZlRDa21kdk11SEJNbnNsUUdvT0xVWWJEWUU1QXFidzVkSWdscVZCVGxnNVd4VW1HVTBuUUt1SHdBekJBaDV5Q2NVN0szSko4U0JYdDhTalFPQ0EzTDVZY0pOalJ2ZWFjd3pEMHMzeTlDd3Zvd3ZrWVJiS25zTnRCQ2kxYlh2M2Vha1M0OVY0TDVOSjZoZnpVbElqUXZXUFZNR0szWkJPcDNkV25yLURyaktvamp4dFN6QkVOdFJB?oc=5",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-25T08:00:11Z",
           "image": null,
@@ -1331,11 +1331,29 @@
           "sector": "auto"
         },
         {
+          "id": "df30f59f7446b196fb8c",
+          "title": "Electric vehicle sales are plummeting. Will they soon become too niche?",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnQ4MU9nSmRuMHRYZHhjbGxEN3BFSTBRZHRYVUlCa2xQZk9fY28zVzhVQnhVQzZRWDZFSWFfUTVvN0NzTDhwUUtJV0ZSRDVwNDRTdEhsbFBYcHN4T3l2R1lrNVJtZUR2Tk53dDVPTDFYTXN6QU8tamVobDNUN0E1NktCYmtmMl80RWpQZlJzb3hRLTBYZExPTm930gGfAUFVX3lxTE1hbE1BZFZUcFQ1Vk9JOExLM3JBY1lLZFNMOTRVR1hJZEVjT0Myenc2dnZOcDBYTU9XNm5uVXUxemtHY0JURnlrbjU0NWZlVVJ2aXZ2VFk1SURhRHBZaDVFaGVjV3dKWFp5Vlowc3BZeHN5QldqNG1jWTNmOE52enB1V2gta1lJcV9ZSmhYVmdVcWhvWGFVUklJNldMRVFtRQ?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "publishedAt": "2026-12-25T01:02:59Z",
+          "image": null,
+          "sector": "auto"
+        },
+        {
           "id": "44d01205b6501f91fd64",
           "title": "Buying a car in 2027? Five upcoming models from Tata, Maruti, Mahindra and others worth watching",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2VGMUM1UGZoZmhYSFJpVXcwMW53eEJpWDNQOFY3Ym1HQTNGV0s1bGU1R1Z5MzQyOEJXczFPNGEyUUtxUDUzTmR5ck5kZ1duazNLakd6RXJ5ZDA4U2VXMHBidF9IdzFObldTTmY2QkY3YmYzUFl2c1M2ZnFLLTlfRDJWMkpSOVNMZFU3OXBDVTJnQWpST3FaRUZtV2p6S21reTRzLUpCd0JfT0dDdEs3bWw2dV9pREdQb0ROQV9oQmlBM0JmQmJ0d3gxRUVPWVo1YVJoQWZyQ1hFZjQ3Y0VtdTRnQWpxZV94ZXJWRDJ30gHuAUFVX3lxTE5vZUYxQzVQZmhmaFhIUmlVdzAxbnd4QmlYM1A4VjdibUdBM0ZXSzVsZTVHVnkzNDI4QldzMU80YTJRS3FQNTNOZHlyTmRnV25rM0tqR3pFcnlkMDhTZVcwcGJ0X0h3MU5uV1NOZjZCRjdiZjNQWXZzUzZmcUstOV9EMlYySlI5U0xkVTc5cENVMmdBalJPcVpFRm1XanpLbWt5NHMtSkJ3Ql9PR0N0SzdtbDZ1X2lER1BvRE5BX2hCaUEzQmZCYnR3eDFFRU9ZWjVhUmhBZnJDWEVmNDdjRW11NGdBanFlX3hlclZEMnc?oc=5",
           "publisher": "Business Today",
           "publishedAt": "2026-12-25T01:00:11Z",
+          "image": null,
+          "sector": "auto"
+        },
+        {
+          "id": "592a9a0d15caa60a5bbc",
+          "title": "Honda approaches Nissan for possible capital tie-up: Report",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTEwSVg0ejUwUklyclFzTmlRSnBVMTdOSXE0WWE0SnItUlpQSHE0MFU5dXFoQzZrSUlfdkhva0lwTFlpSXpWTVdRb1FReDJJRUhIYTBiT09yeDcyVm9YZTlwRmhtUVhHSlVmRjJQX085ZWhlOHdra1B2Z1k4X2t3anhuRE5EaWpWbFFoQUVmd3ZRUGNtRDROd1NTUWdrT01LNmI2ZE5UYW94NndUVUpsT0hPc0ZMYVV3OVM3a3Q4VnB4YzlfRl9CVlBBQnhXUdIB0wFBVV95cUxQZWlxQlV1c0N2dWdtVmt5MDV6Tk5xNDllc0kwcER3NjVBUGRZM0JET0FNd2xQTWIxOFp3RFp2RTRCeTl4ZTdjZlp2aHZLTkNITW9xcU9PVklNOHJMZmU0UGZtV2NfNnh1X3c1eU8tWmNmRUhqTjVMQmpJQzdHWTF3Si02Wk5OOTV5cWpVbW0wb2FOTTF0aXYyeXZFYzktckpxUzg5eGtEd3BBdEgzSlFXVkNydkQzTWZ2WUdvbmJtSGVNTTkwSE1HRlB2MS1XT1hDQzNB?oc=5",
+          "publisher": "ET Auto",
+          "publishedAt": "2026-12-24T20:57:00Z",
           "image": null,
           "sector": "auto"
         },
@@ -1365,30 +1383,12 @@
           "publishedAt": "2026-12-24T18:22:09Z",
           "image": null,
           "sector": "auto"
-        },
-        {
-          "id": "775c20f62d3be8879516",
-          "title": "America's Electric Grid Has a Missing Resource: Millions of EV Batteries",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2k5dzFBeWppV09ZVmlSUXNZLVN5NGhlSEdBUzFaUC02R242VENKQmFuVTZmcWc2MWp3Y0JISHRLd05vUkNyWWEtT0pzY2dIbzBJdEs0bXFqU2t6Mm9VczcwZVBJOGlTb2FVdzh1eXFuaFZ6MUZCSU1IQklZek5RaWlwNXozOXNXVmZLUHUtdXJGRk1HVk04a1l3YURwZTRmNzZSdGtjc0JfM0hTdHp4c3c5aWQ0VHZKa1E?oc=5",
-          "publisher": "EVWORLD.COM",
-          "publishedAt": "2026-12-24T16:59:27Z",
-          "image": null,
-          "sector": "auto"
-        },
-        {
-          "id": "c2d8ecd12fc3777e0c3f",
-          "title": "EMT Electric Minicar Launches Spring 2027 New Eco-Friendly EV",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmI4akVPb2l5SUtISldNVWlMZkFhSm5pYjUxd3F2dXI0Z09Bem5DWXZfLUpGZENia2dLLUdpYmp6d2dqX0ZRRklpWUZPSTh3NWdHWUVLNG85eWtoNE9KeHpoekE4cVFPeUZTdElRd0xLbEc0SzluUk5kazJIcVBhNjRNYTQ0N2VYTHhqdWYtc0RjY3ppSlVWVDhQdE9ERE1QWjd0dHppUEpJcW5HcXNhdVZOaHluQUhoZFdmSmptUW1leVU?oc=5",
-          "publisher": "Fuel Cells Works",
-          "publishedAt": "2026-12-24T15:32:00Z",
-          "image": null,
-          "sector": "auto"
         }
       ],
       "errors": []
     },
     "realestate": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
         {
@@ -1397,6 +1397,15 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1QUNkUndaT2xEanhrWFl6TkV0bjVya3pmTER5Nnc4UkdzLWV2eUFhNFJJRW9NSzN6dzB4MjlqYTdGazBRbHE5UHl0RXZzekhnWXowaEdUcVFuSkJFYnRpaXdnX1FucFZXSkdsNjBSSXdYTkdEaUE?oc=5",
           "publisher": "TradingView",
           "publishedAt": "2026-12-26T16:18:37Z",
+          "image": null,
+          "sector": "realestate"
+        },
+        {
+          "id": "d278161fcf5d1f1988e9",
+          "title": "Singapore couple quit their high-paying jobs after buying a $51,000 American house without visiting it, no",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOVGJuelVDaS0wX0tMMFUwd3Z3cHRUZzhTSGpRUE5kOFBHUDlHQnNJMEZxWms2QTNRbzAwdmRLdS00Wm1nbm01QzVQT2xiUFBJcGJhdmRHX1NDcmliSVlQZjFUakdFYktWY0pEU3EyWXViekktUVVjejJfT1pjdktjbFZUN29ZZ1NuZVdZOTNvOWFRZWdpR3FWb3pCcGxCckJ1SFZiXzh3YnNlR2xFeXJhRy0xbkpsdGRoM01XNjFtWWxuejZDa2xydjcybkRhV1RWM0w0X0tpR2xZNUgyYUFRWmZJM1dOMzR3M3NYa3owcERGaXlYZDJQczB0VlpTRHBETS1XbUdjS0cxZ1FPVXNCaXdGTXpPQzhRODBoTGNjbS1EZGZyRThjQ3hmYjg4SUl0bnpDREhxMkRqRWl0U2xkUXdhTVdnOUtZ0gHOAkFVX3lxTE53U2g2elhWd0QyNklOR1FvYXhGRmsyeXNGd29WX2VzRURrZEdTVF9Mb3lJQmxWSGhoSjNWUVRzOGVJQlZINWRiWHdpWkM2enNaaWlhV2x6Qk1QVWVxMk9MUEdGeWl4SnlUM3NieDdGZVc1Tlo1RmxpX0ZicjNDaVllWFpJX2k5dlU1NUs2dUJrTDRtUlYtdmhnbDh4WnZEbDlRNWtvY1BNalRqN1Z5SERLVm4xY0ppZk5TYnplLTREZFdYRE5WVGsxUDFEQ1k5OHkzdXAtT0pHRGRBamdrTFpzZXBWQXF0V1lZcGxMNllTTk9RUVNjRG5mb3BlUHE4ZWkta0NFLVV2M20wQnAwWm5nSnJHLVh0Y2xRQnNzMWJNeGxnX2t1NXFRVnNIcmp5TjRCZDlqOWgtWjk4NXlqMjFoZEQ5dm95MDV6bmRjQWc?oc=5",
+          "publisher": "The Economic Times",
+          "publishedAt": "2026-12-26T15:30:03Z",
           "image": null,
           "sector": "realestate"
         },
@@ -1545,24 +1554,6 @@
           "sector": "realestate"
         },
         {
-          "id": "a2dacd5b195d2611bfbb",
-          "title": "Kerala civil engineer turned real estate tycoon treats his 15 classmates to luxury Gulf tour 40 years afte",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNYjE5UlBidzdpRFl0ajNNOFI0R3FNR3M2cjdzaFc5Yi1lcFo4clFIRXpEbzdlbWNhd3RJVmFpVHpDRUJ1SmhSS2dudkhrWUFOYVZpMUhJZTdMLW4xbUFtVUYybjVGM1VKX3h6OENWYVE0dVowZWU3WExzbklwQ2FteE9yNDdZMEVucnoxN2lmNC1KTEt0MmVyM2EtbTJBTUFZS1ZOaEtQWjUyZUdoSjZtY1VjMlo3S3hNcGN5ZEpoSGNvR0NLY3BWd3R2amdRYWliNXpYcEluSmF3Q0FKU1ZmT0hlM2tMLWdmZjJfb3Eydk00a1pGdnNQVk9MRFBjOVJjRUN2Wm82SGJJUjA2UHhKMWNNeUNtV2lYU25pc1F4Vlg4enR0WUR0ZUthQ051R2M0VGlIRlBNbXlfMmlDaUtOQtIBxgJBVV95cUxPNUtMbTJ1SFBBekl3Zk9xYXNrSzM4TEhUbDF6YUFXcGxTdDFLbWJUU1NjR1FVQkVhSXIwOWV2cDlEa0J0VU1BWG9tMllKTTFidldIVlBZZGtHcDVIcTUzTjlGcGtPWF83Y1BTNTN0eEx2Rm42aFBDd0JSWVM3SXFCSTJtR1NkLW1yVjdfOGF4cVEzRzItVENsRWFyRE9SdTB2TnE2bEdHVnU0bHdOYmc4Vkdod3cyNmZtbGNJeklmMUZlcXk4V0UzZmUtdGctUm5ZejN4cjFaLUgyekw0S0h4WTlQdU52NU1ha0RVYzRGcVdXVDRPazZpRm9Db2U2WDhKbDBOeF91Sk9KTXBqemx4UEtnbXNtc2FSTDZsaXo0LS1DNFo1amhXeHotanFPQ0w3VFhmME4tWURIYkVyYUwzRGY3aVMxQQ?oc=5",
-          "publisher": "The Economic Times",
-          "publishedAt": "2026-12-25T06:51:18Z",
-          "image": null,
-          "sector": "realestate"
-        },
-        {
-          "id": "04a2547644f2e2ffe371",
-          "title": "Atrium Real Estate Investment Trust Market Cap – MYX:ATRIUM",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yVExjbE0zYVkxY3FmMV9RMGlNc1I4VnlweW5vU3IzUEh0aGQtYm5aQ2t2R083aVpVT0NHRUt3MWNmN3pNX3o1Mi1sU2JzZ2dqQWpBMXBOWU90OFd1OEdvYnA1WUk4XzdxcXA1UllZT0tWN1hWbkVHSg?oc=5",
-          "publisher": "TradingView",
-          "publishedAt": "2026-12-25T06:20:19Z",
-          "image": null,
-          "sector": "realestate"
-        },
-        {
           "id": "93cab059ecb8d4683450",
           "title": "Indian real estate attracts $7 billion in institutional capital in 2026; domestic investments surge 77%",
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMjV5X1JSbm5MbmdTQ3J6LXR4NEpUMVRyTmVGNmxGYzJEbENjUHl0OUM0alFYNTdwZWFwemNnZUR5QjU4RkhuVnJqTFczNFlpRFZUTzJvdHktSHZRUGFSVjk1bHZUcG1uSXZrYl90eWJETlQ5YVY3ZTVoNXNvWXhva1lSQjA5eEh4ZzBuWE8xWXo3RjFyeFZmQkFla0lkUVZxTUVkR21YS1JBUWJZYUxRTEV4Z25zcjZLTlAwZEx3aEdGRHJkMWFZUjRMVUdXR0VlS1BBMHo1ZDNTQUx3d0FKQmo2U09BMzI2c2I3UnZqdzJPeXlHSkh1YWNUU2g4SE1qclpmNDh5czlPUmdvVXZJ?oc=5",
@@ -1660,14 +1651,59 @@
           "publishedAt": "2026-12-24T16:12:14Z",
           "image": null,
           "sector": "realestate"
+        },
+        {
+          "id": "5f71a737fc9d074cba39",
+          "title": "Missed Noida's Property Boom? This City Is Next Big Real Estate Growth Story",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVJPMmhWS2gtNllwRnk3SzdONWV4OHlsSDlmQ09fYjMxOEFuMUZHVFBqTWpCdXdoSHNMM1Rkc1BHVHhiWGpReTExMU1iYmp6VE9qMzVtb0Vtd0U2RktrdXpxRGVhZ2RVSlRZWHY0MHFwY1NicXIyVVc2VFlXcGlxSnJIZmdRcmNicUxyYWxtS0NiUGI1RXRKVVFyRGpjZDgxYlhLaXFwV242WFctMVphdDJSRDFWZ9IBvgFBVV95cUxPR0VvM3F0ODM3eXRjMWs1MS14WUtYZVRCSW4xYkRCWVZEZXZUWk9rZGNkQVFXNlhlSFd4ZGtmN3RVNWk3Ymo4dUpUdnAzblNBcGlsakdhQ05iN0xZdDlaeFFxWWx3ZXYyS29ncjlwVXpJc1pSbmpGSUtBUzRaUGxfYnRNZmZxU1NxQkRjOG9YY0QyX2YxLTcya3ZBZFRWX19tc01aSFRqd2k3azk3cHJ0MjNESEY3UGphOVZYblZB?oc=5",
+          "publisher": "NDTV",
+          "publishedAt": "2026-12-24T14:53:53Z",
+          "image": null,
+          "sector": "realestate"
         }
       ],
       "errors": []
     },
     "agri": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
+        {
+          "id": "76ed12d5c0a040fe1339",
+          "title": "Growing Greens: Vegetable Farming On Over 100 Acres Drives Prosperity In Odisha Village Sagadabhanga",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTAwQnBvZ2gzclc3Sm5wd1kwV2NxcGo1VU1odkRCd2ZhUmdQT3E1ZnFkZ0t0RHptTk0wUzFxOUozLTN3eG5vZTBDTXdIc3pnMFN6RTBfaldDTjdLbGkzZG5xRVZURVNiTXZHVlNONmswTGtOV2VXcDEzWFh1eHFQUGRBQ3lNdHJxLU1nTDVnYmkxdkhlVldHMTJwZk9CSEhLb3dPNlZRTU9DVXJxWmg3dNIBtgFBVV95cUxNbnhWbDFINVFHOWZJd2h5ell2VGZJM2xRa3RpUEhUMXN0aDkxOTI1ZVdWMWtxX1B6cjZtZjlqdXdHdENrdXo2Mm1UUXVpX1NVV0VCTjZhR0FTLTVPc0QxcVZtdXVRTm56cENWdkxXWHpMa2xJcTkzbFFxYlY5U0xIMUdlNXVEYWltaThmSE9Ta1NLWE5UcUg3bGVGb190dnY1SjVxcGRFVnoxaFl1d0FIdHpmR3AyUQ?oc=5",
+          "publisher": "ETV Bharat",
+          "publishedAt": "2026-12-27T01:33:01Z",
+          "image": null,
+          "sector": "agri"
+        },
+        {
+          "id": "5ccf67e23569b03050e7",
+          "title": "Over a third of stubble-management machines not working: Agriculture Ministry assessment",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPV1QtMzFGal9GdjBDaVRYcnp1dzhUVVlyQmZ0ZkYyS0I1OGZjaHMxQ1hnVXE3RWx1T0RmSG1JNmNFTG9lS1hwa0JQazFzOGRyVWZWNzR0ZWZsS2RpRUdtZ21MQjlYbzZWQmRNb3pNVURpVmhYYTRtbVZackhySzU1Und2NXdNWi0wUUxLcDNvakVPV25XMUFRN3ItUy1xd0huUkg3Z21INThaWnktVUxDeWtVZzJ6dm5KVzY5QVAzaklSMXlFR2loUm93OUtaQjJLc2VOcGtoazE5MjljSHA3N0YyM3VPNGpiX1ZyVlRNb2lvSmx2UEN1R3g1cjByQQ?oc=5",
+          "publisher": "Decode Civils",
+          "publishedAt": "2026-12-27T01:30:00Z",
+          "image": null,
+          "sector": "agri"
+        },
+        {
+          "id": "673824f24aa894d3c1c2",
+          "title": "Amritkal agriculture policy sees partial rollout, five schemes still being finalised",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbGloNFJZZHJwa2xLTjM5NjBZOU13S3VPWnh5N2dvYVVtaE1VWmdvM2VOOWhtOV9OYkZIV2tMYWlUcVZBMDhCdzUzWUFDS2F2dmVWdWk1MmYwcjVJdWk4UUdPSjA0dFdmaWpPZ25sVDdrWDlFWkdvTkVtempfZmJfeEdNb3VJOXlQaC1QMWFsTGRHZWRkQjVKOTBOSlREdlZjTld3TWVrMWZ3OXRTNEpGaGlDUnBHMUd2aW5xYTRXcEdjaHhWbVM0TUhQaGtGWUtlN1dnOUllRWNOZkp6dXlMNkp5cWVFalEzUlHSAe8BQVVfeXFMTmw1bV9oaEhoTERRRXBOYURVTlpHUTV5ZWhMZFpIeS1GckhrdkRQMWJpN1g4TDBSTDMyMEU1YnkzUDBEeXNnYWVBYlMxUFA2T1ZiaHF5TUFSeVpjc3VMM2hPejIxMkxlSFhhcEY4VWVIcXVnRFhGZElFVGZTNHlKSmQ2a1NtdzFqajVuZWlGVUNOVTJnWWxaQU5LdFZJdFVaWE1oRThNWkJERkdiM0MwS1ZpZ2pNc0FMX1BuR2FlVHpzd20wb3Z0MGhRbncwZTB1NjVpRXJyWjRwTnJ0NXhoSHVBLWxNbXM1QWRmWGVMTUk?oc=5",
+          "publisher": "The Times of India",
+          "publishedAt": "2026-12-27T00:23:00Z",
+          "image": null,
+          "sector": "agri"
+        },
+        {
+          "id": "c5eef831f8a052c33f38",
+          "title": "Hatta honey, farming fests open together for first time | Gulf Today - newspaper",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmM5RTFaeUI1RjZFRDNPMk45OHRoOGpoZy1EY3EtOENHMVJwREV3enZiT1d3bXEwVUdFaGlvaUVYeFZDTWxPZkpPMkxBRkVnMzd4SmZ4QUZCQXBGNkJ6aDI3cU1sVGFNTTljZlBtUXkxSXNTWVluS1R4M1dZMmhVLWJ3bG9KQVROSjFJWTVPbFEwR2t3RnZFVEhEbXJHdFRTUnJ2RjJWM3dQWjA?oc=5",
+          "publisher": "Magzter",
+          "publishedAt": "2026-12-27T00:16:35Z",
+          "image": null,
+          "sector": "agri"
+        },
         {
           "id": "5a020c299d9acf635ff0",
           "title": "Top 15 stories in Illinois agriculture for 2026",
@@ -1726,17 +1762,8 @@
           "id": "2daaaeb842051fc58983",
           "title": "From 'six seven' to 'aura farming': the youth slang defining 2026",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdXdhbUFJeVJWUE9rZnpzMmw3NzBfZ09FSlBsUkc1V002WTlGQTNVcWxfYVYyQ0xPa1h3SDhtSVFVTmJKVWxDNjUzTENCYnpqaThpN1hLUWVpeTZJOG1IQXFobzRScHpGMExNOU9aekZtTDFWNjBnQUlIc1R4bUVmajNKZngyc1JyaHY4Y3dHZWtXNHBlemtWWlhEcGI?oc=5",
-          "publisher": "Euronews",
+          "publisher": "Euronews.com",
           "publishedAt": "2026-12-26T14:37:58Z",
-          "image": null,
-          "sector": "agri"
-        },
-        {
-          "id": "aaf80d8fb724358c6d45",
-          "title": "Robotics for healthcare, disaster response and agriculture takes centre stage at Amrita conference",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVFN6ai02TXp3a3JsZi1JNlYza29iRi1tckhHRE9mdHNNTDZsT0U2bE5xR3Q5Z1BBdWI0S1JpaWc4akU1Sll1eVpHNkR3R3pOaHF4dGR2akU0SGZkeGRYbWMxU01HemRZT0k2a2xPRzQ4dzc4V0pZT2FpZGFhMk1KOHhsYkljbnJQS2tyelpkR3A5WFkwZC1wT25fdmNhc3VCZzgtN192SlROSUNDQkgzdjBuMjZBUDVJcXkzeDhacDNSREI1anhVMXpTV0MtMUF3OTkxbWNkbXVudnk0eVhfaHlpRjBMa25lWDEwQ1dVXzlXTkt2b2NjRVZlQ3FZcUU20gGGAkFVX3lxTE5ENGZHc2hXMXZBQTN4cjVzNnczQi0yNVltYVVCRmZCQllRM1JzclZrTjBRS29lTnJBLVlwNFJ6OWl4MGFVY1JyYnBya0NIZVNBc0JtbkVOZXJaLXJwLVJNTFl5UE5rYUUtY2N3UGVuRjNubUhEVWl6ZkRXTVduZllhQXR0M1M4RGx6Q0VPblJzRU8zbGFnUV81WXBneDF2c1J2dFFPVHdIZjNOclVSNUE2MWN1ZzQybE5SZFBtakJuSUktcTB1VjZTMlRHOWlqbWtpYTk4QVNkQTBoTVBTcGNYOE9aY1lxNE9SUy1LbHQ5QnEyYVc2ZkNfbzgwVkVkWkw5azdaRUE?oc=5",
-          "publisher": "ET Manufacturing",
-          "publishedAt": "2026-12-26T14:37:30Z",
           "image": null,
           "sector": "agri"
         },
@@ -1795,9 +1822,9 @@
           "sector": "agri"
         },
         {
-          "id": "b92ef7eda2252cada9b6",
+          "id": "e85b2937392748e1dd73",
           "title": "Can Andhra Pradesh’s Natural Farming Model Deliver? The Case for Evidence Before Expansion (Part 2)",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcS1ENWlwSTR4bzZrc0JKUGlvVk5vMVM2TEdHNWRDWFVMY09DR0FuMHFFbGNYMmV6ZWE4TWxVWFo2UFA5RnFhQk1oSjA1c09DRnhXdzY5cWNSYnJMUXY2dC1vWXYtenhxUmJ0dkZqYXVES2kwS0JlVE5sYkYwQlpTUFE0MDJnUUZ0di1TWXprcnUzZFhKbHN0RUU4dDFIOWNVV2lwaUR0bVdaTm5yX3pOX3BTSW9jbkJBdTNTZWRYdzFuTndzS0FwNm9xdGx2cVhLVERjbGlwSFM2V1oyNUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRXBBUUxoX1Z2UThkbHNiRFZWa2doeXlwU09EcmQxMDZnYmpST2JQNFdrSTdPd00xZnZ0b18yUmVwMDd1d0llNUhBZEpmWElJOUNxZ1pYYzRLb3pKdXZWSzdyVk9wTzZuVC14THZ5U0lzVWs3eU1YaDhKS1hWV0k4MGQzVEltZ0M3X0N6bjBTUm5hU1FMTkJPNlJiZ0FURllHUUJmN08wWFMtNlUybHdwQV9QYVd3WnNwMDI2bmd4US1lWjJqbmxsQUIxemhucnhGbHgxbG03SXRoWlpNeWh6M29ZLU1CQ1VEU01IaFhDdUR0UzUtLWJzWWpIbFZ4cGxUV25hMjNOa2o?oc=5",
           "publisher": "Indian Masterminds",
           "publishedAt": "2026-12-26T03:42:00Z",
           "image": null,
@@ -1894,15 +1921,6 @@
           "sector": "agri"
         },
         {
-          "id": "7807ac21ea30f14f5931",
-          "title": "George Washington's Farming Innovations Still Resonate 250 Years Later",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeG5HNFFYMUl4NF82Q2hCMkNERGFlc3NPbVUxYzNGNFU2R0FtckhvSHg4cHdQOVh1SHFVWjFvRnloQ0hUV2dkT1FqY0JGaWpScFEwOXBvQ2lrVUFKR013Y01lUUM4SE1xVHpmOUpVWXlCZ19pdjV2blpTVXpoSUJtM0hSaVE5QXZhV3EyaWdsMGlUbWJFMmlHUUxnSDhBVjh6M0JOLWs5MTVKX3IwSVVLag?oc=5",
-          "publisher": "DTN Progressive Farmer",
-          "publishedAt": "2026-12-25T10:50:00Z",
-          "image": null,
-          "sector": "agri"
-        },
-        {
           "id": "c6689b57cdb1a583e0fc",
           "title": "Three agriculture business opportunities in West Africa",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnlLZlE5M0pPV2F4eFJhb2NQejNiQVZnX3YwLUVGaml1MkdrUXNfWEJ0U25Gemk3VE5EeWxhZElEMmgtc2J2WnZfSHJoQkhta18zOTVSZ3dQWEpOQ0I4bURsSzIzMzdDcnF2dDZVbTc5aGxVMEE0RFNVdXR6ejRUMzUtWWw?oc=5",
@@ -1919,38 +1937,83 @@
           "publishedAt": "2026-12-25T09:01:52Z",
           "image": null,
           "sector": "agri"
-        },
-        {
-          "id": "a8af8666d60ec12fced2",
-          "title": "Manmeet Grewal: California agriculture department to get new secretary",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjNvOVlFVk44TFA4dUFZampLRFZQRmZOeEVZU0kydExBamNUY05qdVpOU3A3LURvU3I5Y0MyUjRaZGpEWDNGUTBfQTR4UjdNc2FtYk1FcWZXb0ZpT2JSTVA1ZW5PMDB1dTBzR1BpckxicGpQcGpPZnc0MFJ0b0VyUU5PLXhYZ2hEUFhUNkFyUEpLRGo5LVlSUmNLS2tNQWFsblB2TldPcVh6YkF2ckppUk5PanBsZlROdHpPWWFhNVZGVU9lb3ZMYWpybExRZGk3Yk5JSWpSWdIB3AFBVV95cUxPUHlSWHJmMThCbUNqQlNGU3UtdTdDZW16M1lwa3VkRHROQkVYUFBPSktvZW1qSm4zeE1MZFZLMUM1WXFSOUdPcXliam80ODZmSlJ1NXo5MFB5NERZTEJvX1BscmRrNnhxLXNMVEpLTDVHXy10a294WXB4NC1ORWFoY3dqVGlnUHJHdkRDZUVyN2hHekRlNUFTeXZ1NVNoRkJDNUo1QWFYcldBQlg4MEl5eFpyTHMwUExqeGlOZzJzQjluWGxTb283VUFDQXc1T0VsY1pRLUxveGVENXhT?oc=5",
-          "publisher": "The Times of India",
-          "publishedAt": "2026-12-25T08:04:00Z",
-          "image": null,
-          "sector": "agri"
-        },
-        {
-          "id": "e0100e7835843bf6318f",
-          "title": "Study Shows Conventional vs. Organic Farming Has Little Effect on AMR in Retail Foods",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLTcxZW1KSGROeFRLdFZ0NjNWUktIb2t4QU9kZFlKLUNia3F1LUt3SWstNE05SkRFUExvTG9IM0FqcFdCQnJCRXg2NUEySnFaMWI0bEk3NXJpT1hCbWZVZkk0WGFLODdmTHVFVzRYSHVuUVR1LXQ1dDlXQ3JKRFJHQ2hCWmw1RGl2LXNJOXVMMEp3My1zcXdaX3VrSzcwRWZxYjdlcGNXYnRIcXdpYzBDSm03MWo1Q181MXlhNkgwd2hrX3cyZXc?oc=5",
-          "publisher": "Food Safety Magazine",
-          "publishedAt": "2026-12-25T07:30:00Z",
-          "image": null,
-          "sector": "agri"
         }
       ],
       "errors": []
     },
     "defence": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
+        {
+          "id": "bb3d6e3c6629c06bffb6",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+          "publisher": "BBC",
+          "publishedAt": "2026-12-27T00:38:41Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "2e8329db0343fa69e217",
+          "title": "Wave of U.S. military aircraft positioning near Cuba",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSUVNwbVllcm1iTkRvT21uMHo4SHFDUkhKNF9GQk5jTHJhRHYwWE5lSlpiVm1ncGhxVjl5ZkhGTEROMlE0d3ZJMTNhb0wwQktwOVRyMkFubW5icTlSbEVjWDJJVDdNVERPZ0pRRWN2ajFKa2FoTXYw?oc=5",
+          "publisher": "The Japan Times",
+          "publishedAt": "2026-12-26T23:03:00Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "1e1b22ef0943dda71613",
+          "title": "Bipartisan US lawmakers warn Trump against military action in Cuba, questions legal basis",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdllld1JPSkZxZzBXNVRELWtsTVY5eVVoZS03VGkzdnZRanRyUU5EMGMtQVhtYXdKTDZ4OUJJbjBQRjV2MnZmTTB1aDZxZXJMdUdKbWdaNWIyRFVqMkJnYUdIMmRIMzVpckNzb0I1WFhXTlotT1RPY0RGSzZhS0VKZjVLMS1jYXAxMHZGTWo1U2dHLWNRMUxHVkhjVGdxalZ0ckw5TTd0M3ZiVUcyRXdnbnkwYXBLSHVkZjg1dS1CVU83NjRlLWc4dW41aXVVc0R4ZFZiSFdtRQ?oc=5",
+          "publisher": "ANI News",
+          "publishedAt": "2026-12-26T22:44:00Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "ca8f8199479150d7e443",
+          "title": "‘Unparalleled courage’: Rajnath Singh lauds Sikh community’s contribution to nation’s defence",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVnZ3UmJIWEVOcF85aGJ0STc5ZTIzZUJuRnQ4T0lnZjZxNWFFcnVJWHY5WEJ5MVJYX25uRDFVMURadEpHWWVWN1dhVXhFekozMi00di1VSWtxVlYxbTlBSzZDQ3kydlFidWtDUXg0TDNjV2VQcENzQ01zR2Z5TlZad2V5dkE5aW9zbHRzOURhV2RTMnc3UVo2eVJsVFh5bFc3Y0RFU1N0RFNIem9S0gGzAUFVX3lxTE84ei1GQ2xJZVVPNUdCYTB3enV6d0JLRWFBSWZwSEhhWkp4Z3dIRDlLOVF2TmhNQnh0cDBTbXdlZVpXd081YjRYUW9kb2dKeU55RjhZekF4Z0wzUG9TckJrVENvdVJrWHM1ZHZ2bjFFQ0dzQ19YM1lIQ3lxYVdaTVBCMFZfa09vZVVhaTZlWTk4T19uVmJGNDY1R3F2YVJGYVkxbjMxT1ZhejBSU0VIeDZKdkpn?oc=5",
+          "publisher": "The Indian Express",
+          "publishedAt": "2026-12-26T22:39:35Z",
+          "image": null,
+          "sector": "defence"
+        },
         {
           "id": "c8e6657694d8bc676cf9",
           "title": "Sikh community’s contribution unparalleled in India’s defence, says Defence Minister",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2tQXzI4UnBJZjR2REdub0dmeTdOeGdQYU1McVY3YnFNVTZzdEE0d2RpZFhJWHZ6S0NxYUVTU3ZNQUZoT2puTm5SRjVhN1JPSEFIZ3FjX1NrWEJLeGRxcjhHMU9wQXBMQ0tQQ3NSWkIybGFfVWRIYVltaTFLMjAxVld0cnJzUEpveWNfNXVHYXE5OWNCeFJmTXZVM2xWOXhMVTFSaGRPdUNZejBpM3ptMWN30gG_AUFVX3lxTE90eFdtREJBZHZTb3liMDNKZ0RHVEU1S1NrTkgwMWZTNVVWeUVoa3N0Qy01UkJuemJDclZxSWNZZGRxbjNKMDlaTHVrc3pUamh2Qk5FN2kzM28ydjhhZmxtakoxT0hLUHUxN25qd1l3Sm41UUV2c29WeFFDaTkxOVFNSlJNZ3FHTkxzclBmMGpneDM4UGR2SFEtbUIyXzBkYjhTSElRdGNxWEFfdVJUblJTQnVxLVl3bmFsOU5JTDhF?oc=5",
           "publisher": "The Pioneer",
           "publishedAt": "2026-12-26T22:34:56Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "27e95ba2c84121e2fb7f",
+          "title": "South Sudan military helicopter crashes on Christmas Day, killing all 15 aboard",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2UwU3dwQ0FQZGxqU1VSaFJTQ21VRHkzcUJfcS1jbW02WjN1N21iRl9VNFJJV3lsM1htRDI5Q1ZMWjFxVndhaUg4ZXN0cTZobUpTTXZKanNlSnFWOElnOHNwbUM1SlNreVNyeXFwZEFyWmc5NVdaTlR2UWgtTDJtZHE4ekV5Wl9GSUcxTFcwdUIwUlRWRzV4WXlRSHFSSUpSYWlURDRSc3JBT3VzV2040gGzAUFVX3lxTE1iOXhaQWl5TnFHdDBkU0xfemR4LTlSM1Zwc05TVExNVmwtcW4zZWgxQzVzR1V3amdFRE1mdkVUSUNZVUptMkx6Vl94Tk9QMjdWMnNKUUNSOHRweUVNUHVGR3I5QnZuUzBzWnJjbjRqQUF0Vk03WlJqNk00R015emZFRW9hd0wzNWxUQndwb3VIZGtEVTYtUWNjNWtlbVg0NjN5YVUwcXd6Qmt2cThRYXRoMEdF?oc=5",
+          "publisher": "Daily Excelsior",
+          "publishedAt": "2026-12-26T22:33:05Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "b57f01f3eef105e11565",
+          "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXBvVlBjNGprSHRRQ19LZFp0Q1NjLW9xY3I5NElXR1dDMnB2X01jR1dvQzZsOFVSN0t3dERPY0tVYy14NUFBbkdQSVhMamdBRFk3SThBWWpLZlB0TnNlY2NmeE1OTHMwSWlHd3hGbHc2VElhRXJTNGRUdVZYMG95c3J0WnBtcmFTalBpb3p4S19fbkFqX2NpV19wYjJHb0lB?oc=5",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-26T22:32:00Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "9d9ab99476632a123ac5",
+          "title": "India's Defence Strength Powering National Security through Self-Reliance",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5",
+          "publisher": "Press Information Bureau",
+          "publishedAt": "2026-12-26T21:55:37Z",
           "image": null,
           "sector": "defence"
         },
@@ -1982,33 +2045,6 @@
           "sector": "defence"
         },
         {
-          "id": "35b8f8b3989224c0ace5",
-          "title": "US military repositions key aircraft near Cuba: AFP analysis | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU214VzRCSVhSdmNJOW8ydFhHQ0VpUXZzMjZ4ZnQ4bm1OcHlTSXhSZXBXMEdTeS0tNERiWFV6WjBwX1pHTXNubXJ3Nk5yTHJBLTVWbXRZZ0xpRWw0WkkxWG9jdEp4bm5WaGdGd2NWaUpLVnFjYzloX1F0WVFNb1hka2RBa2g5bkozQmRTSmM3SjRpTVBnQktQelN0Mk5Od0prY1Yxb0w5cm9PUWJITWpTMDNsOTQwZllpX2EwY2tKdU5aUGJRc2l3bHR30gHPAUFVX3lxTE1Ya09NNldaUXN1MV9feVpPeHBCODdKSFZWR09taElRYnZERG1OcEF6R0VyMklWUVFSVzRrREFBRXppTzBLanNmMTJtLWRTWWNFM05xWnNTSXF6Q2Z2enhTUlFQWlNXU2daeVRLQWVDX0VmTEtfYnA5ejdyTXNoRXlXYm9WOHdZMVdXa1VNcnAxODJBQzc2QW5SUFloUjYzWGxvbDB0ekkxX0Q3UHBTQlZvMk5iOXY0aVhNWnF4aFVmSHJseGNDZzZPcU0zTXAzbw?oc=5",
-          "publisher": "Hindustan Times",
-          "publishedAt": "2026-12-26T19:10:03Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "24da27d08ccc871cd86b",
-          "title": "Democrats, Republicans oppose Trump's possible military action against Cuba | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3dnMnZKOVhkcXBMODNzeVhaSDBaSnRaRGZ1ZU9SOVlZdWs1a3d5eEN6R0FQdEhIZV8xOTRwM1cydUhrR01Gb1dQby15SFRhMUp5WUQ4eFFYQzFDbnpoYmhYTWRQZDVqblEySFBabGQyaER3RGRITTd6MEZrQUFjN2VZM1ZZa1A3Y2ctR3E3a1ZPZWQ2SWdJQV9iWmdSN09UclhkMUxkS3lOX0xGckN6dzhsWGdCUEFsMjEyWVF5Mk9pa3FBM3k4M3oxaU5vdVd5djc4OTFXTFg4T3ct0gHiAUFVX3lxTFA0cGw2RTZwS29XUXRqUFhydXpyazhlbVpDV055TkZhVlFKTnNaODlUdlVuWEt2V2piZlZNQ3JpM094elc5aUREYUhpOEpGekNWdWlaWnZXM19LQW5fNEpUa096NzFvMGZfTW1ub3JibHB6V1pSaVlaclIyYjdXY0N2RkJib3d5SmExVVVDcXNUa0lLWnRkdDUtMTVWam9zemFKTWVOQmk4RjBlMHNUVzVOOXo2OF84czcyOXF6elQyN05JVWw0N25OZ0QtaE84Uk1xclF6TzBULVdyQTE4b1lEZHc?oc=5",
-          "publisher": "Hindustan Times",
-          "publishedAt": "2026-12-26T19:09:08Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "c4d7b0ea0bd5751f35bb",
-          "title": "Israeli forces kill 11, including child, in Gaza: civil defence",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWGhBLXdIYWk2UDNFcG1VTzJVUk9vcWxJUGxsM1hCa3p6cnhIOW96OFJ6NUFUX19VSlNmdFlwekNVcHRMcE9oZXVZOUxLaDRzcTJJc3BVSFVuZDl2VTdZd2M2MnN6UGpCUTFhOC1ZcDZVd1UxcC16SzV6Wl9LNThuanVPUWVPdW0wVjk1N1hPcUVzM2VSbWo0bVl0SjFTV2FXVnhyVg?oc=5",
-          "publisher": "Al-Monitor",
-          "publishedAt": "2026-12-26T18:30:20Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
           "id": "9aec9840da1029cff8f7",
           "title": "U.S. sends warning shot to Cuba, raising fears of military action",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZanZDdm9QWU5mUlItRVlvM01Ob29BeENMVHFSWkNuME5ELU5qQ25QZUxFV1RwQjctS3hEcF9CbVFWa2tMdFhHd3JYSmgtdXlEVFQ5YmhXTnlRRzFQWHVBM3FWWTR4ejNUXzA2S0pTOGhqQQ?oc=5",
@@ -2032,15 +2068,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-26T16:48:25Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "ef14e6b2c3e4fe76bd05",
-          "title": "US warship USS Hershel ‘Woody’ Williams, choppers spotted off Cuba as Trump weighs military action",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdEZBN3AwWkxsZVhYSzNyRi15T050ckpUel9SbFN2dWR4U091TW1HdG1Na05MZnhnMHpTb3RKRTJZemFnQ2xzazQ1djU1OG43Yy1xdHV1UmIyWXRZM2I3YVFhODY1Z3d0Y3paa3hGZ095Rjg3M0RpNlBhbFFxeXdtNXg2bGJ0QmdqeE96U2tpYVVMN3BDekhtYmhicEV2MWRV0gGnAUFVX3lxTE41X2psYi1qUmE5aU5TbVROdHBXTzhVby14T25LemNrRXZ3eUNJTEZ2dDkyZ2VlaF92ZlhQVHNnUjlnb2dlYmplZXRoeEg0aVRFa1RVelJWX3FCWC1lZTFUX3YtcUthQWxKMWh1Z1ViYnZEX3VSU1Q3a0hDR0pHN1FOX2NGaTZMMzFEeURvWFdyMFhGTGExSnlscUpwLW12a0drQUp5S1Zr?oc=5",
-          "publisher": "The Indian Express",
-          "publishedAt": "2026-12-26T15:17:21Z",
           "image": null,
           "sector": "defence"
         },
@@ -2108,6 +2135,15 @@
           "sector": "defence"
         },
         {
+          "id": "bb847f51bd7acdb7c5f5",
+          "title": "US warship spotted heading towards Cuba amid discussions on possible military action",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlE0d0Q0OFM2eElSY2NpQmtSNW5xNXVHSjNwWTZKNTFzZ25LanRtVTdrUDgxZmRDR3BlcFh3QnR4eVpvMFdNbnl1SWF3N0lMMEZkRUVIVEdJcTZwZkRqcFVUcGViTV9IOVl4NFJha3pyRmxwYi00Yi1pSHBxdk9UdE1iRkxqdUw3MlY4TVlQc0lfRUZIZW5kU2thOXZZTkpKOGxoMXFiNmx0czM1RTFOamRaM2RPUzQzaUE?oc=5",
+          "publisher": "Open Magazine",
+          "publishedAt": "2026-12-26T05:14:03Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
           "id": "189442503227a4859172",
           "title": "Japan's defence minister admits failures over soldier's death",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbVpvWlZRZ1ZnNEhSODhRWDBHWFozYWxUbkpvZjFnXy1TXzRvalVhcjFDNmJkamUxUjVSVncwbjRiOVBYMnVGai16TGh6U2hwaWZUOTZVdWowUms?oc=5",
@@ -2121,7 +2157,7 @@
           "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTERDOEZhRmFlUnhJZnhpNFBzUHktQlVWcmNueGtfNzJYWnRmbE1TMzFYbE9VVlVMQXRCVDNFbHVXSDVIYWFkcjBjcXdvTWpOSTlCYlhIZTQ3aGY2SmYtVmd3NTlLN0ZJUTc5TXpfbmJwVzNnb3BHLTFoaTdZaVZOcVBGZWI?oc=5",
           "publisher": "Financial Times",
-          "publishedAt": "2026-12-26T05:05:57Z",
+          "publishedAt": "2026-12-26T05:00:20Z",
           "image": null,
           "sector": "defence"
         },
@@ -2144,6 +2180,24 @@
           "sector": "defence"
         },
         {
+          "id": "352c75793966fff63ab4",
+          "title": "US Warship With Helicopters On It Seen Near Cuba Amid Military Attack Fears",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkt4NEFiLWJxLW5SVTdGVEZLdkgyUUt1RGM3LTUzS1MybXNMN0RudjBSeXBlTEtmX1BFMHA2ZVFpSndIbmF3UWZvVnoySDBNRzl4YjNzSzFSUkNXeU45cTJodl9WMzVoZkNCcC1VdFJDMWJnSUNhTEc1UFg3NHozSG5CbzNBZnB6Q1lyZnQxUG92QkliUjVCd3NOZW81UzhQT1l6QUhDVjVUMkxyelBNZlFrcUJrZ9IBvgFBVV95cUxOM1d3bTBHaDZtLXlJUkpsOFNBT2VGQUVweEJNeFJfdlVPcnY1NmxDd2hIRGlWVFlKcENmYXNRUnRZZ2FHamd4U09MZ1lCYm1CaWhaWGJzSEFPbTBmSVRZRmZHMDVqcHdwWHZIRTNYaUpCd2YydmthZDhpNlIyYUZkbmN1enFyMHgzTU5Ed2FDUnRoSHkySUhwLWN3WXNrelVTSmtuakw2VVd6UEJjdkNnd2ctNWhUd01oZEJnQTln?oc=5",
+          "publisher": "NDTV",
+          "publishedAt": "2026-12-26T01:15:03Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
+          "id": "f471aebf9b50d5a634b2",
+          "title": "Sudan's military and rival RSF battle near Ethiopian border",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-25T21:20:09Z",
+          "image": null,
+          "sector": "defence"
+        },
+        {
           "id": "10ba3a9e971b9a694e09",
           "title": "Russian military aircraft suspected of violating Finnish airspace: Defense Ministry",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnZzVEc5T3d4U3Ryb3U5SzFJNU1SbXRqNnJRZDdTZUttbHV0b1BCODRJVnNrZ0lsOU5EWmp6UVpqNzM4NHl2LVdfb25mU1VKa29LaTY2R2U4WUFQc3YwbG1oLW55MXNiZzhKU0hma2d2OFRZcVZjTUkwd09LUzVYUmkwNlF5WHJqWndaSEtrclgxT1FERWFlbk5RcWloSHU1U2gzQzJCQzRwT2tKYkFOSjg4U000TmFZ?oc=5",
@@ -2160,74 +2214,38 @@
           "publishedAt": "2026-12-25T18:14:44Z",
           "image": null,
           "sector": "defence"
-        },
-        {
-          "id": "5f7db39dbb43920ec494",
-          "title": "Japan approves a record €77.3 billion defence budget",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcERGaHZnZExLamhDbEo1ZnpVSFN0aXFhVEZjWlVHNFFBZFVfRXVhSTJOQzNtdDBFMDRkUDNVWEY4cVMxeW9WWXZ5bDdFMjdfeUlpRnRJYlF5WUZlUTh6M3MwWVh0Uk5KTGV1czZKUUpjZU5QNGFkbGh1ZVNqdkVFNWQyYjB5TkNXSmJlQUFWSQ?oc=5",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-25T16:29:51Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "5768872b30b80fe49b7c",
-          "title": "Skyroot Aerospace lays foundation for Rs 400-crore rocket manufacturing campus in Tirupati of Andhra...",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOHVBWHNtUzVMRUlEOE9ITzRXeTJDQ1g1Z0dBa3pQazdpMnEtcU9oYXJVQkhGbGhzZUxzaG50RzJBcjVDSHFhdURrYzNJZUdyYXJsUVBzdGlrdWZfdlVkd1gxenFhck9OZW54czFXQzgwdEtxYjBBeUx0UjZIelNQcDN2R3NXWjJPcE83QW1lWmxpajRnNlFFZ1djMW5JMVF4OXVOd3JBcDdWUUVsSUdvS0ZKbUlkYUJIbGsxbnNLUWcyZ2JGbUtkTmVuUWhDcGtZb0xaRmVjUVdIWEw5Yno1TUFaT3pFcnU10gHuAUFVX3lxTE14ZUVvSl8tbGJIYjRzLWZVU1ZnMW1tWmtxSFdkaUdwT3R1dzRGem9qa2ZNSFVFNl9sdFRqZ3hDUDFIc2NoNDZZZ1ZVekpSZ1BlSU5NYjBYWVJRd2xNX0JpWGt4aWk2aWlhMWd0aUhfdjgtYVVRY1JqbzJDYU1nd19RTTU3MEFTMnRCSENNazBvVE1yd29ib19lcjZpSkV4N1ZHREhSZ3NpSXU1V3dQeEJydnRrZTFFT3VoSG5YSDJxNVRWcDZDaWxpRm5OVFJsZVFnYW94TlNfbW8ycDZvbjM0STZVMUkzU1pfbU04dGc?oc=5",
-          "publisher": "Moneycontrol.com",
-          "publishedAt": "2026-12-25T12:11:31Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "0c5194bf45004e78ccf9",
-          "title": "Japan OKs record $82.8B defense budget to ramp up military buildup | Daily Sabah",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdW1kemJzSXdEZFJoR1owano2MDU3VDdhUEJ6RjN2bWNsZTJQMk56REtzSGoxdVp2T3JxRkJuNzA2LURET2JEY1l6bV8wZjV5dEJRckNhWHliSjR6TkN1QmdJNnUyM0N6dk53d3hmTnE0aDVibjJKN2xfWXhtVzNxbll4MktIM3dIS1BGX1VXRU92c3NWb0drWGRrMGVvUlRiR1Y5YXZCWl9WaUNk0gGyAUFVX3lxTE1vanRCY1NsbTRBb3QxQnBtRGNMTHdNWXFoSi1BTkxrZXNCUUNvSUpWWXo2MkptYklZZWNXV2Z1bmZ6dFBjNHVWOTdVVkFHeVBSbWk2Q1pvNllzSEZidE1ZWEtySmZNY0psSlVtc25mRG5jR04yM21tR0lZVGhKY0JtX2pHejNhSVZtcGZNZkIzZUR3bW4xcG4tNTVLak13Um96d2R0MV9WMWJhVVJrZ3o2YWc?oc=5",
-          "publisher": "Daily Sabah",
-          "publishedAt": "2026-12-25T12:11:00Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "f471aebf9b50d5a634b2",
-          "title": "Sudan's military and rival RSF battle near Ethiopian border",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-          "publisher": "Reuters",
-          "publishedAt": "2026-12-25T07:30:00Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "fc94e82f10666919db40",
-          "title": "Japan to boost support for US military bases by 50%",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
-          "publisher": "CNN",
-          "publishedAt": "2026-12-25T04:50:00Z",
-          "image": null,
-          "sector": "defence"
-        },
-        {
-          "id": "ace5da7400ff12e5f4e8",
-          "title": "Can Libya overcome its divisions and build a unified army?",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEZPYm41a3VmZkdzajJ3S0FWd1VJcHRNZ3hXbUdWcFpkTmlIbWNkVzlaSGRRQkk3NWsxV2ZuU2REbVFNSlByZllHYWZNRzhZcFhEYWNLUEV0OW40bXZEcUdzYzJhckhxZWdBZ1Rub2l1Z3o2MEthODJacUpvZ2xvVUpsMGVQSFBJelRwc1cxR2oybTRIclVZN0VncHNJVUhZ0gGmAUFVX3lxTE1VaXdyeThrQV84eHBFbDV3MDF5Y1UyM2FkNTZYOVNtQnBGTDc5TnQ5UmlQMjdKU2JlUzh1Qmh2OTZCVXB3NTRMWUxlOXhFWHduOEx2dUNjU0s4LVZZbUd5ZHptZEFVTXNOWklFN08tcGNXR1hBd0F3Y0NvRk43TlFJa012U2ttOTZrc0RGZlEyVHowOVBwd0JnNW56cnNxWUhKcFBvcHc?oc=5",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-25T02:31:26Z",
-          "image": null,
-          "sector": "defence"
         }
       ],
       "errors": []
     },
     "retail": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
         {
-          "id": "2dc29ee1c30f0bc9e805",
+          "id": "17b369f419132d438400",
+          "title": "Gold, silver prices today, 27 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV2x1dThPeGZlOV9kN2lBd014SFEtSmxsYVpYSlNjejc3VEcxbDl2N1I2QXM0cXhrSVp6Zlh4QkVERjlPREpoZDhZRzhBXzJiZ19kTzR5U3daRFdnN09SNnJURWZOaDR4dkg2QzBrTHMtOW1GNmFSaklVbGVaZkk1aFZqd1d2VEJlcC0yeUEzdFVmcGFsVERGQUJKZDM1MjJCWE5ZSy0yQlQ4ZHFGMlV6eXdQam5qeHR3UVN3bVBGRVFaaXVCeGs2Yk9ibllvd0EzUm1rZlJ1UjY3OU5xT0xTQllkNDVoV1hqdGNNNWcxdlZYOVMzVUNIRmNwTm9UaEhNVGhvTUUyaU0yd9IBjwJBVV95cUxNTk1WcDFPUC1YY3Z5ZzNsbDU4OFVteWtpU2ZDM3pCRzQ2MkpGMmYtWVRubXVoYzVFNWU0TUxySFBJS0VPbk9BMWR4RWNOY1JZczZLYnUxVHM5dnhrQ2xKRW9NbWI0c1pwVUF3ZnJnY2RyUThLTU5sR0h4XzlkMDktOEViWjlUZTA4cmlfQTZfRDlYakxROWFKeVNlQWZKNFJZR1Nsblk0RXU5M2EydWJvYWlEZEc3LUJwc1lJeF8xM2Q5Snl3RnRrY1BlTzl4UDRfTWRiX3p4RHB1bkdqdERfbTMxV1dVZUJYN1g1MlVVeDQ4cUw5bGxaY3c3aGtTYThQaDhNcFhuWnBManRGdmhz?oc=5",
+          "publisher": "Livemint",
+          "publishedAt": "2026-12-27T01:13:08Z",
+          "image": null,
+          "sector": "retail"
+        },
+        {
+          "id": "28dbce293d5a6433c7fd",
           "title": "Make retail cyber cover your backup plan amidst digital frauds",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMjl2VDlBcXRDaS1mWE1ISndLekluU05lV0V3cEd2V3N6ZGY4NGpfRkg5TDVST2JhbzBYTjY2ZVFRbmxKMkR1eU5ZVVBhYmpKRGdwZVZ0bktuZjVaa3pvY1hzYVVzV3Z3Zk1SeDZ5R2tSb2lzVlFuMTcxTmVYRVdUWFVuUlVsMVhzZkNrLUlrdWZNYnBrNUlJR0ROcWY1c3BYZkZNSXlpWmp0NXNYblBF?oc=5",
-          "publisher": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMjl2VDlBcXRDaS1mWE1ISndLekluU05lV0V3cEd2V3N6ZGY4NGpfRkg5TDVST2JhbzBYTjY2ZVFRbmxKMkR1eU5ZVVBhYmpKRGdwZVZ0bktuZjVaa3pvY1hzYVVzV3Z3Zk1SeDZ5R2tSb2lzVlFuMTcxTmVYRVdUWFVuUlVsMVhzZkNrLUlrdWZNYnBrNUlJR0ROcWY1c3BYZkZNSXlpWmp0NXNYblBF0gG2AUFVX3lxTFBZR0RtSDMxWWxzVGZ5MFZhZ0tuTnJHM0JuSWs5SXQtVmNPZzJGelhJRXoyZjI2OENkbHpGbEdFZnhhcHo0WHNHVExQVmJFUnlrQjdIaVhMYWp6UDJjeG5rYXpEbDJkR3I2Q3Y5Y19xRjl0MlBsZl9PYnVleTNKa2hWUUlUdjhNSnE5RlpzUzJMc1BKeWtiR0VmR2hjLWhfSlczWUhVblFUWXlzbTUybk1yZm14SGhR?oc=5",
+          "publisher": "The Financial Express",
           "publishedAt": "2026-12-26T18:05:01Z",
+          "image": null,
+          "sector": "retail"
+        },
+        {
+          "id": "3475fe436381e6965a15",
+          "title": "Swiggy’s ₹17 platform fee costs it ₹1.3 lakh: Why Odisha consumer court penalised food delivery giant",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVDFNOGt0elFyVGRXZF9NNTJsTHZjWVhTUWs3YjQ0aDN1ZVZxTlF4WWpEOWlIRDliOEtQTFNWcEtZd1FzTWRHRk9GQktzUjFnOXdQUzh4VkUwb0hET3NPekgzYy1FaUI5OXgxdVFXZ2xVNzZlVk9ncWFOTEwyMms1WEtBOTRyZFM2SHh0ZW5LTUZIRTdabnJ1V0JaR0FUQkhSams3a3F5R05HamJmRmpGV1Nrbjg0Y3RMcFlCX2QyVmIwQ25Cc05lTnZISW9QNHhITFFubGI1eHc4N3VLaXZVb1B30gHnAUFVX3lxTE5yclZSZEo0aTZ4a29ZX09xbjFGZFVMZXNaY3FhY1hSZzdQazdxNGJ2UnNCRnlIa3p0S0FXcTRwWkJfNWpWSUYxeWpqZ09HSzB4bUdEMVdlMC1NRnpDeVVrTnU4anVWQVhwYzA4QVZJSHd1VFN6LXZFLVgwZjdYSjkxUHJUeXNfVEc2azZNdTNaanlSN3BrN3dJazZMUFE3VWJpWWJadmdpZUZUbDRYZnE2eFQ4dkVqZTVjZm85R3BwSE9sUGRuQWw0TzRPVTNjeGdKcFRiLTlJVXdqMWxKT1RCaGZsc09MOA?oc=5",
+          "publisher": "Livemint",
+          "publishedAt": "2026-12-26T17:22:59Z",
           "image": null,
           "sector": "retail"
         },
@@ -2237,6 +2255,15 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGg1XzltdzVBWDJ2enlJeUhGZk1rb0pPUTN2OF9aNlh0ck5lUXJpS0o2N1RUdUVNblVCUFVYV2h6U3labkk5MUc1S0Z0VDZSRzFzLXpPZFNLaG9VT1lNNktXbUhPcXFJQjVDTVdKR2Jxemhid3VBOEVsb1VLa1NqVzNjcnNlaEhPazg3cnJoYkR2dVlJek5YWnhUY1M1Uzh3WGhXbTgtWmdOenc?oc=5",
           "publisher": "Daily News Egypt",
           "publishedAt": "2026-12-26T17:04:36Z",
+          "image": null,
+          "sector": "retail"
+        },
+        {
+          "id": "b9c70a784a3d0bc30132",
+          "title": "OpenAI Is Planning Its Own Retail Stores to Sell AI Devices, Job Listings Reveal",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxHeGZ6SkwzNGN5cm9veVhpRlZBTDFSaFU3aVlKSXRXQTgyak1qTzZVelc4aWxTLWVVRDZJXzBzU2Nvbmhqa0RvMldBSmpBTHRMdjdRTXNDaklTMXU1ZG5wZUMtT1hXSWRTeDFLREZ4SFhhZlZtM25JdlZVcjNha1ItWDdhY2NrTnZRR0lSSlQ5eC1NblI2UGNXaDhOUQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "publishedAt": "2026-12-26T16:44:35Z",
           "image": null,
           "sector": "retail"
         },
@@ -2313,9 +2340,9 @@
           "sector": "retail"
         },
         {
-          "id": "a838e357911d52d5bbc4",
+          "id": "0735d1df48cdace8e86e",
           "title": "Inauguration of Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps, NTH Chennai",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XVThUS05rSk5hMzVWLTBuemdCc190aFBCcUlTcTc5SjZOVXNYZVdMUTI0eWdyMk9vTGFOeXBGbjhBamc2SjByZHdMb0pKaFN0ekViUno2VzhnSl9abDJQaUlpeTB4TWZB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoMGVLajBnQlRobEFUOEwyVTF1WDFFN1k1TkczcktKQkFWekNEQUhwYkMwSWc1TE15bVVla0JoZ3g1X2ZoQUxvUnhCVmFUY1lpNngxUWhySkwtUERXal9mNUw0NjN4RFdRWUdMZ1RpcFk3V2o4cVFQS3BB?oc=5",
           "publisher": "Press Information Bureau",
           "publishedAt": "2026-12-26T06:15:00Z",
           "image": null,
@@ -2464,39 +2491,12 @@
           "publishedAt": "2026-12-25T04:18:00Z",
           "image": null,
           "sector": "retail"
-        },
-        {
-          "id": "7d777746f01376ecdcc3",
-          "title": "The job of running India’s consumer giants is getting harder",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzR1bGNRZjI3Sk5sNkxXVUk1endQN1l5dGg0aG11Q3M5TTZKZk41N2dVYjZwWTVhV0ViTmh4TW9WSXpLY2JnLXctckpHSFJEUzBTWEhOOUE4dEhHQWlNMmtxX3c4QjRQMnFBV0hZdXhmRXRoWGpILW80cFFFWDhxLThXWlhaX3ljZnd5NnYxM05wYURkcVJZV2JtWXlRVnNaQm1NRHcycFpGeFNlQmN1bmQybU_SAboBQVVfeXFMTUlNa2ZOaHlFOUQ1cy1tcUxFV3dJTTlfZzhtNERsVUZxNmZWaGk2a3RxNk0tZ0UtTVZoQUMwNjkzb1p1SmJpRVZPd1R6WVVHQTlKNHU1X2hnbVFhN2RqRW40UWxDWDJBd0lTcFNBZzBOZzNoaUdzOENMRTJOWHVrWWlycDYzM2VNSDlDR0dQaHZMeXBMbTMxWF8wRl9VYjAtQnJlbTVkbjV5YXB6Rm5GZ08xTTJZNFVPR29R?oc=5",
-          "publisher": "Livemint",
-          "publishedAt": "2026-12-25T04:00:00Z",
-          "image": null,
-          "sector": "retail"
-        },
-        {
-          "id": "bfef45d72f23d63a0845",
-          "title": "Business-to-Agent Commerce gets a Real-World Test in Hong Kong Retail",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGxkQkxNdk84XzdsTnd1Y3VqV0hGQlZ5cWkzTDRwQWRHLUZ3SkloWFdNRFlHX2tXclRmYzQ4RkozbWMtOXBBZzBaUjIxa1FQeUh1YjRWNk5BNUdDSVg3YVBnVGR0MkhnT2F3QU1NNGVobHZNWnA4SGN0eTE1VTBTMFZINXBrc0s2UDRYR2pKdHp3RlpvZlRKbHI2V2RpXy1LZUZDTm84R2JHY2c?oc=5",
-          "publisher": "FinanceX Magazine",
-          "publishedAt": "2026-12-25T02:12:25Z",
-          "image": null,
-          "sector": "retail"
-        },
-        {
-          "id": "97bbe97bc40d59b2eb28",
-          "title": "US retail major eyes new growth pillar in nation",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55cEM5emlfMU1mUXM4R3FCYXpyZ3B1aDU4Nzgxd1Z6cDdCWVJkR3lCWmNJeXAydXhmS01zVmM3eGpQcTBzY0xSYWpvb3dsQmtydjZLOHpWQzJ1cEluQnhBYkJSbGxaRFY5ZGZkLTFFSUo1RlQzRmNTSEZNSzBpUQ?oc=5",
-          "publisher": "China Daily",
-          "publishedAt": "2026-12-25T01:30:12Z",
-          "image": null,
-          "sector": "retail"
         }
       ],
       "errors": []
     },
     "telecom": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
         {
@@ -2773,7 +2773,7 @@
       "errors": []
     },
     "crypto": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
         {
@@ -2828,6 +2828,24 @@
           "publisher": "Cointelegraph.com News",
           "publishedAt": "2026-12-26T12:00:00Z",
           "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png",
+          "sector": "crypto"
+        },
+        {
+          "id": "5ff6b186ac484fd269c0",
+          "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE?oc=5",
+          "publisher": "Yahoo Finance",
+          "publishedAt": "2026-12-26T09:23:01Z",
+          "image": null,
+          "sector": "crypto"
+        },
+        {
+          "id": "120bf0cebfcd9ad4c38c",
+          "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+          "publisher": "Blockworks",
+          "publishedAt": "2026-12-26T08:00:12Z",
+          "image": null,
           "sector": "crypto"
         },
         {
@@ -2993,11 +3011,11 @@
           "sector": "crypto"
         },
         {
-          "id": "cc6d3a5dfa4e0b2b70dd",
+          "id": "09fbca3930483a744f81",
           "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnpRWGRGLXRkRWlOQTg2WmlUVVdkZTcwS0E3MjRnVDBTdmZDUzlmWkFWakRhMDNUdzU3VkRqdXN4S3BMcHRqLXZGT1Nvd0xwM3hyQXpMWnJNQklKS1pFaTFBRmFmZmQyQ21MXzRWeER1NTY1Y2djYTd1Tmt2WWR1bERrWUtNNHQxTEtGS1JR?oc=5",
-          "publisher": "Nasdaq",
-          "publishedAt": "2026-12-25T12:20:00Z",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlVWeGsxM05ObHo2cm1hZF9ybzdkZnJhRTFISFBzalNCdjNGcWgxSERxRzZFdzljckNiWGM2T05FYTRNSENfa0p6VG05OFNKSW1wbkRVemZMaHZCNWhtS0RYU1NOWjRzb0ZwVExhQXR3Mk9VZldDUEJpSG8yV0NpdGZBcTF4MVZGYkFSTVFHMmdlY0U5eUVuSV95WHR0d3J6YzhPeU1B?oc=5",
+          "publisher": "Yahoo Finance",
+          "publishedAt": "2026-12-25T12:20:02Z",
           "image": null,
           "sector": "crypto"
         },
@@ -3027,32 +3045,41 @@
           "publishedAt": "2026-12-25T11:21:34Z",
           "image": null,
           "sector": "crypto"
-        },
-        {
-          "id": "cb0858c81eb505a472d4",
-          "title": "Where is Bitcoin price headed now?",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHZYRkdUOHplNGlRQU5DakNaNXVVSGZjV0Y0QUFDaWMwMVlaZ0VNR3l2YnpBR2QzNjlBNzMyTnotT051cndOcTRrTzlBc0xoaGZHdVNMdEdnTDRfUWJWNXM5Qk1MMnh2T1dZZ2w1YkdJSUxfbV9pZjVoM3Atd0s5ME9pQVpzWFU3aFo0d1dDMmkzUlBjTmQwTHVPWkVOUlBiNGFLWmh4MTdzRDIxVDVGMDBpT1p1RGp1b3c?oc=5",
-          "publisher": "FXStreet",
-          "publishedAt": "2026-12-25T10:07:20Z",
-          "image": null,
-          "sector": "crypto"
-        },
-        {
-          "id": "daa021ec5cb9d9af4c33",
-          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-          "publisher": "Cointelegraph.com News",
-          "publishedAt": "2026-12-25T09:42:25Z",
-          "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png",
-          "sector": "crypto"
         }
       ],
       "errors": []
     },
     "bollywood": {
-      "lastSuccessAt": "2026-12-26T22:46:18Z",
+      "lastSuccessAt": "2026-12-27T01:56:34Z",
       "status": "ok",
       "articles": [
+        {
+          "id": "2a95b7d9b273190df265",
+          "title": "Dhurandhar, Ramayana Set Bollywood Box office Ablaze in 2026",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWtqbVQtNXpFVl9yNXpiblhvYTNncUl0ZjNQNWRfMlIzbmN4T3BpX1o5Nk13cUJFbFdvNDBGQWM2cWNtR1ZZRGo0a2RRY1V0SXhESU5yTXMyNThVU3dydnVlaEZVaDR2MkFPc2FBeUptczY1VGQ0bkkxRndiaHRVVXFnZkhPOU9yWlNEeGlsaUlUaWVlY0HSAZoBQVVfeXFMTWFTRGktYzBfaXZub3JNSlhIdzVkaHVQdlVlbzh4cGJ1SDJDeVRUNEg2TE45QWs4c0NxVEduWEFrT0QyWFFHZ1RqVjNlanhpXzZJcm1uaDBPbmNITzg2VGI5cXNsN1U0ckRqakNNWUIxVzZnZWwxTmk1Q2dyUzl1cENkcmlBSHhHRTdzVFVBeTI1LUdFQVI1Vkw1Zw?oc=5",
+          "publisher": "Daily Excelsior",
+          "publishedAt": "2026-12-26T22:59:35Z",
+          "image": null,
+          "sector": "bollywood"
+        },
+        {
+          "id": "40d9f86b403a5e960c8f",
+          "title": "King Box Office Day 2: Creates History With Bollywood’s Highest-Ever Christmas Day Collection!",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nT0JQMkRJQW8tSDZJYmVoc0tHRXlfOGNsMGVqc1JoRjFaemN2QUhMRFFQTVdNNzZRUHZqdFlKTGJPZTR5Z0FiR3lGMjZBR3BGbG9xcDY5M3dmRmhoMFRUeg?oc=5",
+          "publisher": "IMDb",
+          "publishedAt": "2026-12-26T21:22:12Z",
+          "image": null,
+          "sector": "bollywood"
+        },
+        {
+          "id": "275041af8243988659b7",
+          "title": "2026 watchlist: A guide to this year's biggest Hindi language theatrical and streaming hits",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZlVra3JDbVhJc1pHcnNYT0J5Nnc0OHFvdzVndDJnMm92S1V1Z0lLRHZyMi1oNjNTOF9oUjlCR3VyVER2cHpWMzJqdGg0RnVWc3ZRaTNSZF9vU1FPNmpPWGxPMUVMdmpRMGFEX3hySER1bGlLWENvY2xvM3hfN0F4QUJHVTB0bjRfU0dDbVhoblBkbU9VNzlJWXRGbXNBWmZWZVk5bm1fLXA3a2ZtZlV4NE9mNFotS0ZBeWpIdnotTlhkMW1KWkJhazc3SVZJWlZDdVE?oc=5",
+          "publisher": "t2ONLINE",
+          "publishedAt": "2026-12-26T19:00:00Z",
+          "image": null,
+          "sector": "bollywood"
+        },
         {
           "id": "63c4a4e180deb7cf69b0",
           "title": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: “If any part of it has hurt anyone, that matters to us more than anything else”",
@@ -3189,6 +3216,15 @@
           "sector": "bollywood"
         },
         {
+          "id": "562b8e693d104a086947",
+          "title": "Shah Rukh Khan’s King removes Durga Puja fight sequence, cutting out almost nine minutes",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVJTV3k2MjY2bE5RQ1BlZ1dKQ0Yxc3pva0RQenZ4RXUwTmQzbUVqNVpERjhHT3ZPVFYxOURmM0d2TDN4T3BlMlNYQnpCYi15RFZKd1BaWC15SWZ5SHVZdGd4LTM3d3F3N0ZKbEVVTmZzMWdEN2RWeTdSbF9ia21mMVN1elJmR0N3YzB2LUR1ZGJlNHNMVVZEUEJaSHZrU3ZZZjFBejJyLUczcmoxTDRxeGR4dmN0cnNPd3U0eE5lOWoxbEl1NzVsVndhRVVzdw?oc=5",
+          "publisher": "t2ONLINE",
+          "publishedAt": "2026-12-26T12:03:00Z",
+          "image": null,
+          "sector": "bollywood"
+        },
+        {
           "id": "8f6f0c187235ae105a2e",
           "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready",
           "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready/",
@@ -3270,9 +3306,9 @@
           "sector": "bollywood"
         },
         {
-          "id": "f58606a2abad271c9cf9",
+          "id": "2ce8d78f5a5a780d64d6",
           "title": "Janhvi’s Christmas wish disappoints boyfriend Shikhar; Katrina celebrates with sister Isabelle",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZzNjWWd4SF9XV1l4LU9jdFl4eENkN2U2TlpZaFBGaDFOSjhaQ0hkOFhhVzV5Y2U2SnZnbjZMTkQ1NEJSMWxIcnNYa0lPczNHb3M3dDZVa1QtN3FDUVFvSV96ajBuNUk2aWJadFg3VGVDRktRWFhUbjFZRmZhUkt4VmNaNTN2Q010SnJMRnhpN3gwaDVEVjFMdjhTTEc4QlRZV19qYWhrZGtzejV5R2MzZEk4RHFYNnVDMDkxTWNZZXRSZG51RHZUZmxwQ2lmbGZXQ0oyQ1doVGczNnRJbDl0djBRU29mcjJ0TWdrQm5aNGFmNDjSAfoBQVVfeXFMT013QzJDdUdBUWJHelRYaXJObC1KdHRBTExrVEFPbkdfVEJlLVI5Y2FQQ1M5WmRVdDNIVVplTDdxaHdwWFF4OFczbjJfaDZXMmczejlFN2RuV3FzamZHWEZGWkhRbXBob2xpZ1NOMS1rekdaYzAyVXoyX1otUjY2M3ZyaEpkNlp3bjFHd2N0c2NvUU1ibGV4YnNsNmJUM1ZSNEh6cTl6bmxnSERrUTVOQmU4RDRMSFBXeDRfWkVZLVlJVExST2ZCX2JIemIyczBQSHUwSlVCVzVWa0FPUV94dHFWQkZ1ZGJtTWFKTGU5NjQ0WXdxSmZiZU5UZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZzNjWWd4SF9XV1l4LU9jdFl4eENkN2U2TlpZaFBGaDFOSjhaQ0hkOFhhVzV5Y2U2SnZnbjZMTkQ1NEJSMWxIcnNYa0lPczNHb3M3dDZVa1QtN3FDUVFvSV96ajBuNUk2aWJadFg3VGVDRktRWFhUbjFZRmZhUkt4VmNaNTN2Q010SnJMRnhpN3gwaDVEVjFMdjhTTEc4QlRZV19qYWhrZGtzejV5R2MzZEk4RHFYNnVDMDkxTWNZZXRSZG51RHZUZmxwQ2lmbGZXQ0oyQ1doVGczNnRJbDl0djBRU29mcjJ0TWdrQm5aNGFmNDg?oc=5",
           "publisher": "The Indian Express",
           "publishedAt": "2026-12-26T08:55:51Z",
           "image": null,
@@ -3285,42 +3321,6 @@
           "publisher": "Latest Bollywood News | Hindi Movie News | Hindi Cinema News | Indian Movies | Films - Bollywood Hungama",
           "publishedAt": "2026-12-26T08:49:12Z",
           "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-10.37.jpg.jpeg",
-          "sector": "bollywood"
-        },
-        {
-          "id": "c8b03c98f8aa879f3f70",
-          "title": "In Images: From SRK-Suhana to Alia-Ranbir, Bollywood stars celebrate Christmas",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRGVEYzUwZnM3aW5hbE5EUlRtQXNTQm9WT1B4RF94OTJTTGQyVmJHWF9CaVU4ZDlmUG1XOFozNXg0TlJ4N2Q2QjlHWmY3WDhxY0NEVm9EYVlvUEs3QldGeXhmRlQ4YWFEUHZRX3JNNndZVFRMUXBINFNpOWgtemcxa1NsZHIyZTBXTHNIUmVEVm0wSXIzaUNzcUVYUEYyT2pEM09qODRtQ05uQXhDOVFOYncwZDVjYWF4b1dKNXpCaVZ4eDA2?oc=5",
-          "publisher": "Indiablooms",
-          "publishedAt": "2026-12-26T08:41:07Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "bf1f661dc16b75ffcb96",
-          "title": "Neha Dhupia recalls people evaluating pregnancy timeline after wedding to Angad Bedi",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSWwtSDZOZk5Pb01Jcy16TUZYSkRVdld0QVVIR1N3dUc5WnJhTTZNRTFkbjhqVXN1Yi1ndFdPd2RRenRBNGZ1aFJfTlYzaDRsc2NPcmZVZ25WOUxhUGsxZExCZWVZNkExMEl0WmZMaGpvNXBmdUt3dHc1Q19oVG1JRE9qYVNzM28tRHdhUVpkZmtwU2dSaXdfa0JhaGYzSlllYmRzblR5clBucC1jV25hNWxkdVlaYmRad09NdlFCcTI0Q1RkR3V3X0ZwckRMV3RnMTc2MURBTUhyZU3SAeIBQVVfeXFMUFFMREJ3VWZFVTdMOGFtYklnT0k3eVdFT0JXVnM1VU9EM2loSVlaVk9wbDVfSzUwNGs5Wk96UnhuTm42cTRYWVUzZUR0aEE1eWFNeWNCSGlSLVQ1MFVBekcyZGVmNUpWSG5mYVNtNHNDcXhBTWU5S1hwcWwyNHNQdVRsZ0xwaXI1Z3JRZ2ZFdm1sUE16WWZPNks2cWN2RWpTdGZrajFOenJwNUduOXRaM3lpTUpFaXY4R0s0REIwYUdHemVVUHV3ZU1sQU0wemxFUFZPWEp3c3pvSUpMVWpBZEtMUQ?oc=5",
-          "publisher": "The Indian Express",
-          "publishedAt": "2026-12-26T08:29:47Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "50d44503008f7b4b2f26",
-          "title": "Naseeruddin Shah doubles down on Dhurandhar criticism, likens Bollywood's propaganda turn to Nazi-era cinema",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhOFVlSm1RWHF6SFVlUmVqMTJYTm1LTWxHS09oaGY4RGZOWmUzbllQSUE3TWVSaG1ZOTlIV2NlNlFmN3psamtXam85Wko?oc=5",
-          "publisher": "Dawn",
-          "publishedAt": "2026-12-26T08:14:33Z",
-          "image": null,
-          "sector": "bollywood"
-        },
-        {
-          "id": "f77fecdd6f73a44e9483",
-          "title": "Here's how Bollywood celebrities embraced Christmas 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFI3ZVdYVWlMUnd2MUJzNnZiMFhhejBIa2RwTjY3aFViNzhqZ0FDNTAtRkt6aXZiUDZreGozTmZsTC0ydmN4cjdMemc0MG8xanRGZTRkdnNLMV9kb3d2VEpnTXVKR3RVWkpuRDdnQno0akd3MFcwMkJObEp4VXNhb3dnd0YtcUxEYWIyQkRMUWFKQlVNcy0zZmNuRW5oSGozRlpiRFFmOURJUkHSAbgBQVVfeXFMTWc3YmFhV2haSWZwZHhuU083MVFnWTNia2g2YWZ2ZjRZX0dhMHVxaEF3dEplWDBsZ19YV1JCalUxY0VHTUtSYXlFVExqWUVyVjJzTzB2VUE2Q0dLM2t4QXByWmJvczFhejZOVVlwQmlmT2U3MllLemR0VjNwVVB1RlNYUTNHS0lZTlNhTVppUWt0M19vanZONTg3bUdZUDgxbFU4dlA1ZGNZVVVnbWlSalZ5YXpxU3hDaQ?oc=5",
-          "publisher": "IndulgExpress",
-          "publishedAt": "2026-12-26T07:50:37Z",
-          "image": null,
           "sector": "bollywood"
         }
       ],
